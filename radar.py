@@ -126,6 +126,7 @@ def github_search(query, since, extra="", sort="updated", pages=1):
 
 def github_root_files(full_name):
     data = http_json(f"https://api.github.com/repos/{full_name}/contents", gh_headers())
+    time.sleep(0.7)
     if isinstance(data, list):
         return [x.get("name", "") for x in data]
     return []
@@ -235,17 +236,29 @@ def score(item, root_files=None):
     item["eco_min"] = None
     eco_relevant = False
     has_addon_words = any(has_term(text, t) for t in CFG.get("addon_words", []))
+    groups_scored = set()
     for eco in CFG.get("ecosystems", []):
         if eco.get("requires_addon_words") and not has_addon_words:
             continue  # "SketchUp-style modeler" is a clone, not a SketchUp plugin
+        if any(has_term(text, t) for t in eco.get("exclude_terms", [])):
+            continue  # e.g. "photometry" in an astronomy repo, "reverb" in an audio plugin
+        if eco.get("requires_context") and not any(has_term(text, t) for t in SC.get("context_terms", [])):
+            continue  # "SunPath" college app, rooftop-PV sales site: no building context
         if any(has_term(text, t) for t in eco["terms"]):
-            s += eco.get("bonus", 2)
+            grp = eco.get("group")
+            if not grp or grp not in groups_scored:
+                s += eco.get("bonus", 2)
+                if grp:
+                    groups_scored.add(grp)
             flags.append(eco["tag"])
             eco_relevant = eco_relevant or eco.get("always_relevant", False)
             item["always_publish"] = item["always_publish"] or eco.get("always_publish", False)
             if "min_score" in eco:
                 m = eco["min_score"]
                 item["eco_min"] = m if item["eco_min"] is None else min(item["eco_min"], m)
+
+    if groups_scored and any(has_term(text, t) for t in SC.get("research_terms", [])):
+        s -= 2  # thesis code, ML forecasting, remote-sensing projects: research, not tools
 
     ai_files = set(SC["ai_files"]) & set(root_files or [])
     if ai_files or any(has_term(text, t) for t in SC["ai_terms"]):
@@ -309,21 +322,17 @@ def entry_title(it):
     return f"★{it['score']} {tags} {it['name']}" + (f": {desc}" if desc else "")
 
 
+def route(it):
+    """Each item goes to exactly one feed: the first routing rule whose tags it carries."""
+    tags = set(it.get("flags", []))
+    for rule in CFG.get("routing", []):
+        if tags & set(rule["tags"]) and not (tags & set(rule.get("unless_tags", []))):
+            return rule["feed"]
+    return CFG.get("default_feed", "feed.xml")
+
+
 def feed_items(items, spec):
-    inc, exc = set(spec.get("include_tags", [])), set(spec.get("exclude_tags", []))
-    keep = set(spec.get("keep_tags", []))
-    out = []
-    for it in items:
-        tags = set(it.get("flags", []))
-        if keep and (tags & keep):
-            out.append(it)
-            continue
-        if inc and not (tags & inc):
-            continue
-        if exc and (tags & exc):
-            continue
-        out.append(it)
-    return out
+    return [it for it in items if route(it) == spec["file"]]
 
 
 def write_atom(path, title, self_url, items):
