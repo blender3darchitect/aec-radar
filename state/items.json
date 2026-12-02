@@ -1,5 +1,313 @@
 [
  {
+  "id": "gh:sanjay-bhat/cairn",
+  "source": "GitHub",
+  "name": "sanjay-bhat/cairn",
+  "owner": "sanjay-bhat",
+  "url": "https://github.com/sanjay-bhat/cairn",
+  "description": "A language for building AI software: C#-style syntax, Rust-style types, declared permissions, compiled to WebAssembly.",
+  "homepage": "https://sanjay-bhat.github.io/cairn/",
+  "stars": 0,
+  "language": "Rust",
+  "topics": [
+   "agents",
+   "ai",
+   "compiler",
+   "csharp",
+   "language-design",
+   "llm",
+   "programming-language",
+   "rust",
+   "wasm-gc",
+   "webassembly"
+  ],
+  "created_at": "2026-11-29T00:41:45Z",
+  "pushed_at": "2026-12-02T02:12:53Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 7,
+  "flags": [
+   "DEMO",
+   "WEB",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   ".claude",
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:starship1337/astrolabe",
+  "source": "GitHub",
+  "name": "starship1337/astrolabe",
+  "owner": "starship1337",
+  "url": "https://github.com/starship1337/astrolabe",
+  "description": "Open-source TypeScript building blocks for interactive exercises: gaps, closed questions and more, with practice and test modes and accessible web components.",
+  "homepage": "https://astrolabe.starship.education",
+  "stars": 0,
+  "language": "TypeScript",
+  "topics": [
+   "accessibility",
+   "assessment",
+   "e-learning",
+   "edtech",
+   "education",
+   "educational-technology",
+   "interactive-exercises",
+   "quiz",
+   "tiptap",
+   "typescript",
+   "web-components"
+  ],
+  "created_at": "2026-12-01T23:41:40Z",
+  "pushed_at": "2026-12-02T01:30:54Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "DEMO",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   "AGENTS.md"
+  ],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:brahm/project-kit",
+  "source": "GitHub",
+  "name": "brahm/project-kit",
+  "owner": "brahm",
+  "url": "https://github.com/brahm/project-kit",
+  "description": "Starter kit for building software with an AI coding agent: rules, 22 auto-triggered skills, code and security review, and a progress dashboard. For makers and solo devs on Claude Pro/Max.",
+  "homepage": "https://brahm.github.io/project-kit/",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "agent-skills",
+   "agents-md-template",
+   "ai-agents",
+   "ai-assisted-development",
+   "claude-code",
+   "claude-skills",
+   "code-review",
+   "codex",
+   "coding-agents",
+   "developer-tools",
+   "developer-workflow",
+   "documentation",
+   "gemini-cli",
+   "github-copilot",
+   "project-management",
+   "project-template",
+   "security-audit",
+   "solo-developer",
+   "template-repository",
+   "vibe-coding"
+  ],
+  "created_at": "2026-11-16T18:39:22Z",
+  "pushed_at": "2026-12-02T02:15:42Z",
+  "query": "\"climate consultant\" OR \"climate analysis\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "DEMO",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:scydact/revit2print",
+  "source": "GitHub",
+  "name": "Scydact/revit2print",
+  "owner": "Scydact",
+  "url": "https://github.com/Scydact/revit2print",
+  "description": "Revit STL export to cleaned, scaled, bed-sized 3D print parts (Rust CLI, desktop app and in-browser WebAssembly)",
+  "homepage": "",
+  "stars": 0,
+  "language": "Rust",
+  "topics": [],
+  "created_at": "2026-12-01T07:18:28Z",
+  "pushed_at": "2026-12-01T07:18:34Z",
+  "query": "revit",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "WEB",
+   "AI"
+  ],
+  "matched": [
+   "revit"
+  ],
+  "ai_files": [
+   "CLAUDE.md"
+  ],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:ppocass/roomcraft",
+  "source": "GitHub",
+  "name": "ppocass/roomcraft",
+  "owner": "ppocass",
+  "url": "https://github.com/ppocass/roomcraft",
+  "description": "Native macOS Swift 3D floor plan, furniture builder, SH3D round-trip & live MCP editor",
+  "homepage": "",
+  "stars": 0,
+  "language": "Swift",
+  "topics": [],
+  "created_at": "2026-11-29T13:47:47Z",
+  "pushed_at": "2026-12-01T18:50:26Z",
+  "query": "\"floor plan\" editor",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "INTEROP",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   "CLAUDE.md"
+  ],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:moaazsidat/cad-to-bom",
+  "source": "GitHub",
+  "name": "moaazsidat/cad-to-bom",
+  "owner": "moaazsidat",
+  "url": "https://github.com/moaazsidat/cad-to-bom",
+  "description": "BOM checklist and cost tracker for CAD projects: shop listings with alternatives and spec checks, currencies, 3D printed parts from your exports",
+  "homepage": "",
+  "stars": 1,
+  "language": "Python",
+  "topics": [
+   "3d-printing",
+   "bom",
+   "build123d",
+   "cad"
+  ],
+  "created_at": "2026-12-01T18:59:23Z",
+  "pushed_at": "2026-12-02T01:47:47Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   "AGENTS.md"
+  ],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:krtools/regex-extractor-bench",
+  "source": "GitHub",
+  "name": "krtools/regex-extractor-bench",
+  "owner": "krtools",
+  "url": "https://github.com/krtools/regex-extractor-bench",
+  "description": "Single-page tool for building and testing regex extractors against CSV, NDJSON or plain lines",
+  "homepage": "https://krtools.github.io/regex-extractor-bench/",
+  "stars": 0,
+  "language": "HTML",
+  "topics": [],
+  "created_at": "2026-12-02T01:56:55Z",
+  "pushed_at": "2026-12-02T02:06:42Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:poonambilwar18/buildforecast-nz",
+  "source": "GitHub",
+  "name": "poonambilwar18/BuildForecast-NZ",
+  "owner": "poonambilwar18",
+  "url": "https://github.com/poonambilwar18/BuildForecast-NZ",
+  "description": "New Zealand Construction Demand Intelligence Dashboard using Stats NZ data, Python, Time Series Forecasting and Streamlit. Explore historical residential building consents, model performance and future demand forecasts.",
+  "homepage": "https://buildcast-nz-iaavsgursacb96zz292ckr.streamlit.app/",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "data",
+   "data-analysis",
+   "data-science",
+   "data-visualization",
+   "forecasting",
+   "machine-learning",
+   "python",
+   "streamlit",
+   "time-series-forecasting"
+  ],
+  "created_at": "2026-12-02T00:04:09Z",
+  "pushed_at": "2026-12-02T01:38:53Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
+  "id": "gh:simoouahbi/simoouahbi.github.io",
+  "source": "GitHub",
+  "name": "simoouahbi/simoouahbi.github.io",
+  "owner": "simoouahbi",
+  "url": "https://github.com/simoouahbi/simoouahbi.github.io",
+  "description": "🌍 **The official personal website of Mohamed Ouahbi** — Full-Stack Developer, Entrepreneur, and Founder of ECO. Showcasing my journey, projects, technologies, innovations, and vision for building the future through creativity, engineering, and AI. 🚀",
+  "homepage": "https://simoouahbi.github.io",
+  "stars": 0,
+  "language": "TypeScript",
+  "topics": [],
+  "created_at": "2026-11-22T08:11:56Z",
+  "pushed_at": "2026-12-02T01:51:12Z",
+  "query": "\"climate consultant\" OR \"climate analysis\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-02T02:11:14Z"
+ },
+ {
   "id": "gh:pexers/skp-editor",
   "source": "GitHub",
   "name": "Pexers/skp-editor",
@@ -6195,7 +6503,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 8,
+  "score": 7,
   "flags": [
    "AEC",
    "RISING"
@@ -6237,7 +6545,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 8,
+  "score": 7,
   "flags": [
    "AEC",
    "RISING"
@@ -6880,7 +7188,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "RISING"
   ],
@@ -6919,7 +7227,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "RISING"
   ],
@@ -6984,7 +7292,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 6,
+  "score": 5,
   "flags": [
    "AEC",
    "RISING"
@@ -7060,7 +7368,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 6,
+  "score": 5,
   "flags": [
    "AEC"
   ],
@@ -7145,7 +7453,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 6,
+  "score": 5,
   "flags": [
    "AEC",
    "RISING"
@@ -13684,286 +13992,6 @@
   ],
   "matched": [
    "step"
-  ],
-  "ai_files": [],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:louisbunt/formwerk",
-  "source": "GitHub",
-  "name": "LouisBunt/formwerk",
-  "owner": "LouisBunt",
-  "url": "https://github.com/LouisBunt/formwerk",
-  "description": "CAD für den 3D-Druck – Direktmodellieren mit OpenCascade, Export für jeden Slicer",
-  "homepage": "",
-  "stars": 0,
-  "language": "TypeScript",
-  "topics": [
-   "3d-printing",
-   "cad",
-   "electron",
-   "german",
-   "mcp",
-   "opencascade"
-  ],
-  "created_at": "2026-11-27T00:47:34Z",
-  "pushed_at": "2026-11-27T05:53:11Z",
-  "query": "topic:cad",
-  "always_publish": false,
-  "eco_min": null,
-  "relevant": true,
-  "score": 5,
-  "flags": [
-   "AEC",
-   "AI"
-  ],
-  "matched": [
-   "opencascade"
-  ],
-  "ai_files": [
-   "AGENTS.md",
-   "CLAUDE.md"
-  ],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:moominot/ingetrazo-cte",
-  "source": "GitHub",
-  "name": "moominot/ingetrazo-cte",
-  "owner": "moominot",
-  "url": "https://github.com/moominot/ingetrazo-cte",
-  "description": "Extensions CTE per a IngeTrazo (Código Técnico de la Edificación)",
-  "homepage": "",
-  "stars": 0,
-  "language": "Python",
-  "topics": [],
-  "created_at": "2026-11-27T06:52:54Z",
-  "pushed_at": "2026-11-27T06:52:59Z",
-  "query": "ingetrazo",
-  "always_publish": true,
-  "eco_min": null,
-  "relevant": true,
-  "score": 5,
-  "flags": [
-   "INGETRAZO",
-   "AI"
-  ],
-  "matched": [],
-  "ai_files": [
-   "CLAUDE.md"
-  ],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:moominot/ingetrazo-livepath",
-  "source": "GitHub",
-  "name": "moominot/ingetrazo-livepath",
-  "owner": "moominot",
-  "url": "https://github.com/moominot/ingetrazo-livepath",
-  "description": "LivePath for IngeTrazo: walls and repeats as you draw",
-  "homepage": "",
-  "stars": 0,
-  "language": "Python",
-  "topics": [],
-  "created_at": "2026-11-26T23:18:35Z",
-  "pushed_at": "2026-11-26T23:38:16Z",
-  "query": "ingetrazo",
-  "always_publish": true,
-  "eco_min": null,
-  "relevant": true,
-  "score": 5,
-  "flags": [
-   "INGETRAZO"
-  ],
-  "matched": [],
-  "ai_files": [],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:bastelbaus/ingetrazo-sample-house",
-  "source": "GitHub",
-  "name": "BastelBaus/IngeTrazo-sample-house",
-  "owner": "BastelBaus",
-  "url": "https://github.com/BastelBaus/IngeTrazo-sample-house",
-  "description": "Example full house renovation plan with BIM as template for others",
-  "homepage": "",
-  "stars": 0,
-  "language": "",
-  "topics": [],
-  "created_at": "2026-10-29T08:23:52Z",
-  "pushed_at": "2026-11-26T22:46:45Z",
-  "query": "ingetrazo",
-  "always_publish": true,
-  "eco_min": null,
-  "relevant": true,
-  "score": 5,
-  "flags": [
-   "INGETRAZO"
-  ],
-  "matched": [],
-  "ai_files": [],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:arzathprb/parametric-tower",
-  "source": "GitHub",
-  "name": "ArzathPRB/Parametric-Tower",
-  "owner": "ArzathPRB",
-  "url": "https://github.com/ArzathPRB/Parametric-Tower",
-  "description": "AI-Integrated Performance-Driven Parametric Tower | Computational architecture research integrating parametric modelling, generative design, façade optimization, building performance analysisBIM interoperability and AI-driven automation using Rhino, Grasshopper, Python and Revit. Work in progress.",
-  "homepage": "",
-  "stars": 0,
-  "language": "Python",
-  "topics": [],
-  "created_at": "2026-11-27T06:12:27Z",
-  "pushed_at": "2026-11-27T07:11:39Z",
-  "query": "revit",
-  "always_publish": false,
-  "eco_min": null,
-  "relevant": true,
-  "score": 4,
-  "flags": [
-   "AEC",
-   "INTEROP"
-  ],
-  "matched": [
-   "revit",
-   "rhino",
-   "grasshopper"
-  ],
-  "ai_files": [],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:rex-yuheng/bim-mas",
-  "source": "GitHub",
-  "name": "Rex-Yuheng/BIM-MAS",
-  "owner": "Rex-Yuheng",
-  "url": "https://github.com/Rex-Yuheng/BIM-MAS",
-  "description": "BIM-integrated multi-agent sustainable decision support system for material and component options in early building design (master's thesis code, KIT)",
-  "homepage": "",
-  "stars": 0,
-  "language": "Python",
-  "topics": [
-   "bim",
-   "life-cycle-assessment",
-   "life-cycle-costing",
-   "multi-agent-system",
-   "nsga-ii",
-   "revit"
-  ],
-  "created_at": "2026-11-27T03:53:49Z",
-  "pushed_at": "2026-11-27T03:54:00Z",
-  "query": "revit",
-  "always_publish": false,
-  "eco_min": null,
-  "relevant": true,
-  "score": 4,
-  "flags": [
-   "AEC"
-  ],
-  "matched": [
-   "revit"
-  ],
-  "ai_files": [],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:eduhakimov/xona-maydoni",
-  "source": "GitHub",
-  "name": "eduhakimov/xona-maydoni",
-  "owner": "eduhakimov",
-  "url": "https://github.com/eduhakimov/xona-maydoni",
-  "description": "Xona maydoni hisobchisi. Xonalar eksplikatsiyasini tuzish uchun dastur: qavatlar va xonalar, turli shakllar (to'rtburchak, G-simon, trapetsiya, doira, koordinatali ko'pburchak) bo'yicha maydon, perimetr, hajm va devor maydoni. Umumiy, yashash va foydali maydon jami; Excel, PDF, DXF eksport.",
-  "homepage": "",
-  "stars": 0,
-  "language": "Python",
-  "topics": [
-   "architecture",
-   "autocad",
-   "desktop-app",
-   "dxf",
-   "floor-area",
-   "pyside6",
-   "room-schedule",
-   "uzbek",
-   "uzbekistan",
-   "windows"
-  ],
-  "created_at": "2026-11-26T21:57:31Z",
-  "pushed_at": "2026-11-27T04:45:17Z",
-  "query": "autocad",
-  "always_publish": false,
-  "eco_min": null,
-  "relevant": true,
-  "score": 4,
-  "flags": [
-   "AEC"
-  ],
-  "matched": [
-   "autocad",
-   "dxf"
-  ],
-  "ai_files": [],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:skaitch/skaitch",
-  "source": "GitHub",
-  "name": "skaitch/skaitch",
-  "owner": "skaitch",
-  "url": "https://github.com/skaitch/skaitch",
-  "description": "Open source IFC4 BIM editor driven by AI (MCP)",
-  "homepage": "https://skaitch.online",
-  "stars": 0,
-  "language": "TypeScript",
-  "topics": [],
-  "created_at": "2026-11-25T23:11:17Z",
-  "pushed_at": "2026-11-27T07:17:04Z",
-  "query": "bim",
-  "always_publish": false,
-  "eco_min": null,
-  "relevant": true,
-  "score": 4,
-  "flags": [
-   "DEMO"
-  ],
-  "matched": [],
-  "ai_files": [],
-  "found_at": "2026-11-27T08:19:52Z"
- },
- {
-  "id": "gh:zhyzx35607/spatial-asset-hub",
-  "source": "GitHub",
-  "name": "zhyzx35607/spatial-asset-hub",
-  "owner": "zhyzx35607",
-  "url": "https://github.com/zhyzx35607/spatial-asset-hub",
-  "description": "Full-lifecycle spatial asset & workplace management platform with CAD/DXF floorplan parser, quota engine, and approval workflows (FastAPI + Vue 3)",
-  "homepage": "",
-  "stars": 0,
-  "language": "Python",
-  "topics": [
-   "cad",
-   "digital-twin",
-   "dxf-parser",
-   "fastapi",
-   "spatial-asset-management",
-   "typescript",
-   "vue3",
-   "workflow-engine"
-  ],
-  "created_at": "2026-11-27T05:22:15Z",
-  "pushed_at": "2026-11-27T07:04:45Z",
-  "query": "topic:cad",
-  "always_publish": false,
-  "eco_min": null,
-  "relevant": true,
-  "score": 4,
-  "flags": [
-   "AEC"
-  ],
-  "matched": [
-   "dxf"
   ],
   "ai_files": [],
   "found_at": "2026-11-27T08:19:52Z"
