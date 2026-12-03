@@ -2,7 +2,7 @@
   "feed": {
     "title": "AEC Radar: new CAD/BIM repos",
     "site_url": "https://blender3darchitect.github.io/aec-radar/",
-    "max_items": 400
+    "max_items": 1000
   },
   "feeds": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "file": "addons.xml",
-      "title": "AEC Radar: add-ons (IngeTrazo, Blender, SketchUp)"
+      "title": "AEC Radar: add-ons & plugins (Blender, SketchUp, Rhino, Grasshopper, FreeCAD, Revit, IngeTrazo, SolidCraft)"
     },
     {
       "file": "environmental.xml",
@@ -34,7 +34,21 @@
     "exporter",
     "import",
     "export",
-    "toolbar"
+    "toolbar",
+    "add-in",
+    "addin",
+    "add-ins",
+    "addins",
+    "workbench",
+    "workbenches",
+    "macro",
+    "macros",
+    "component",
+    "components",
+    "package",
+    "packages",
+    "script",
+    "scripts"
   ],
   "window_days": 3,
   "min_score": 5,
@@ -117,6 +131,177 @@
         "topic:sketchup-extension"
       ],
       "bonus": 2
+    },
+    {
+      "tag": "RHINO",
+      "min_score": 3,
+      "bonus": 2,
+      "terms": [
+        "rhino3d",
+        "rhinoceros",
+        "rhinoceros 3d",
+        "rhinocommon",
+        "rhino plugin",
+        "rhino plug-in",
+        "rhino plugins",
+        "rhino 7",
+        "rhino 8",
+        "rhino 9",
+        "rhinoscript",
+        "rhinoscriptsyntax",
+        "rhinopython",
+        "rhino python",
+        "rhino.inside",
+        "rhinoinside",
+        "rhino.compute",
+        "rhinocode",
+        "yak package",
+        "food4rhino",
+        "rhino3dm"
+      ],
+      "exclude_terms": [
+        "mozilla rhino",
+        "javascript engine",
+        "jvm",
+        "rhinomocks",
+        "rhino mocks",
+        "rhino-mocks",
+        "rhino etl",
+        "rhino-etl",
+        "servicebus",
+        "rhino security",
+        "nashorn"
+      ],
+      "queries": [
+        "rhino plugin",
+        "rhino3d",
+        "rhinocommon",
+        "rhinoceros 3d",
+        "rhino.inside OR rhinoinside",
+        "topic:rhino3d",
+        "topic:rhinoceros3d",
+        "rhinoscriptsyntax"
+      ]
+    },
+    {
+      "tag": "GRASSHOPPER",
+      "min_score": 3,
+      "bonus": 2,
+      "terms": [
+        "grasshopper3d",
+        "grasshopper plugin",
+        "grasshopper plug-in",
+        "grasshopper plugins",
+        "grasshopper component",
+        "grasshopper components",
+        "grasshopper add-on",
+        "grasshopper addon",
+        "grasshopper definition",
+        "grasshopper definitions",
+        "gh component",
+        "gh components",
+        "gh plugin",
+        "ghpython",
+        "gh python",
+        "ghuser",
+        "gha",
+        "food4rhino",
+        "grasshopper 3d"
+      ],
+      "exclude_terms": [
+        "load testing",
+        "load-testing",
+        "locust",
+        "bdd",
+        "behave",
+        "test framework",
+        "testing framework",
+        "graphql"
+      ],
+      "queries": [
+        "grasshopper plugin",
+        "grasshopper component",
+        "topic:grasshopper3d",
+        "topic:grasshopper rhino",
+        "ghpython OR \"gh python\""
+      ]
+    },
+    {
+      "tag": "FREECAD",
+      "min_score": 3,
+      "bonus": 2,
+      "requires_addon_words": true,
+      "terms": [
+        "freecad"
+      ],
+      "queries": [
+        "freecad workbench",
+        "freecad addon OR \"freecad add-on\"",
+        "freecad macro",
+        "freecad plugin",
+        "topic:freecad-workbench",
+        "topic:freecad-addon"
+      ]
+    },
+    {
+      "tag": "REVIT",
+      "min_score": 3,
+      "bonus": 2,
+      "requires_addon_words": true,
+      "terms": [
+        "revit",
+        "pyrevit",
+        "revit api",
+        "revitapi",
+        "dynamo package",
+        "dynamo packages",
+        "dynamo node",
+        "dynamo nodes",
+        "dynamobim",
+        "dynamo for revit"
+      ],
+      "queries": [
+        "revit add-in OR revit addin",
+        "pyrevit",
+        "revit api",
+        "topic:revit-api",
+        "topic:pyrevit",
+        "topic:revit-addin",
+        "dynamo revit package"
+      ],
+      "exclude_terms": [
+        "privacy policy",
+        "安装包",
+        "下载合集"
+      ]
+    },
+    {
+      "tag": "SOLIDCRAFT",
+      "terms": [
+        "solidcraft"
+      ],
+      "queries": [
+        "solidcraft"
+      ],
+      "window_days": 14,
+      "max_pages": 2,
+      "bonus": 3,
+      "always_relevant": true,
+      "requires_addon_words": true,
+      "min_score": 3,
+      "exclude_terms": [
+        "theme",
+        "fork",
+        "packaging",
+        "homebrew",
+        "copr",
+        "appimage",
+        "feedstock",
+        "docker",
+        "rpm",
+        "rpms",
+        "android port"
+      ]
     },
     {
       "window_days": 30,
@@ -792,7 +977,11 @@
       "setup guide",
       "install steps",
       "pre-installed",
-      "lifetime license"
+      "lifetime license",
+      "安装包",
+      "下载合集",
+      "patch download",
+      "installer download"
     ],
     "context_terms": [
       "building",
@@ -883,7 +1072,12 @@
       "unless_tags": [
         "INGETRAZO",
         "BLENDER",
-        "SKETCHUP"
+        "SKETCHUP",
+        "RHINO",
+        "GRASSHOPPER",
+        "FREECAD",
+        "REVIT",
+        "SOLIDCRAFT"
       ]
     },
     {
@@ -896,7 +1090,12 @@
       "tags": [
         "INGETRAZO",
         "BLENDER",
-        "SKETCHUP"
+        "SKETCHUP",
+        "RHINO",
+        "GRASSHOPPER",
+        "FREECAD",
+        "REVIT",
+        "SOLIDCRAFT"
       ],
       "feed": "addons.xml"
     }
