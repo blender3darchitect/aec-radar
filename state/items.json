@@ -1,5 +1,1919 @@
 [
  {
+  "id": "gh:luispcfialho/scancrop",
+  "source": "GitHub",
+  "name": "LuisPCFialho/scancrop",
+  "owner": "LuisPCFialho",
+  "url": "https://github.com/LuisPCFialho/scancrop",
+  "description": "Cut the building out of the drone scan. Crop WebODM / OpenDroneMap 3D models and export them upright, light and georeferenced for PVsol, SketchUp, Blender, AutoCAD and QGIS.",
+  "homepage": "https://bananaware.xyz/recortar-obj",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "3d",
+   "blender",
+   "drone",
+   "gis",
+   "gltf",
+   "mesh",
+   "obj",
+   "opendronemap",
+   "photogrammetry",
+   "pvsol",
+   "python",
+   "sketchup",
+   "solar",
+   "webodm",
+   "windows"
+  ],
+  "created_at": "2026-12-04T14:33:31Z",
+  "pushed_at": "2026-12-04T15:25:52Z",
+  "query": "sketchup",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 12,
+  "flags": [
+   "DEMO",
+   "AEC",
+   "BLENDER",
+   "SKETCHUP"
+  ],
+  "matched": [
+   "sketchup",
+   "autocad"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:sokigit10/geneva-3d",
+  "source": "GitHub",
+  "name": "sokiGit10/Geneva-3D",
+  "owner": "sokiGit10",
+  "url": "https://github.com/sokiGit10/Geneva-3D",
+  "description": "Ongoing project: a plan-accurate digital twin of a Geneva museum and its city block. 219 Python scripts turn the architect's DXF plans into a Blender model where nothing is invented, checked by ~590 control renders and 1,013 site photos, with an EnergyPlus thermal model on top. Built with Claude Code.",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "3d-modeling",
+   "architecture",
+   "blender",
+   "building-simulation",
+   "claude-code",
+   "digital-twin",
+   "dxf",
+   "energyplus",
+   "geneva",
+   "python"
+  ],
+  "created_at": "2026-12-04T13:02:21Z",
+  "pushed_at": "2026-12-04T16:01:28Z",
+  "query": "energyplus",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 11,
+  "flags": [
+   "AEC",
+   "BLENDER",
+   "ENERGY",
+   "AI"
+  ],
+  "matched": [
+   "dxf"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:andrewluzhets/merger",
+  "source": "GitHub",
+  "name": "AndrewLuzhets/merger",
+  "owner": "AndrewLuzhets",
+  "url": "https://github.com/AndrewLuzhets/merger",
+  "description": "Blender add-on to merge many objects, clean up CAD imports (STEP, IGES, FBX), reduce object count, link identical meshes and split one mesh into parts.",
+  "homepage": "https://superhivemarket.com/products/merger---your-tool-for-simplifying-complex-blender-scenes?ref=8154",
+  "stars": 0,
+  "language": "",
+  "topics": [
+   "3d-modeling",
+   "blender",
+   "blender-addon",
+   "blender-extension",
+   "cad",
+   "cad-cleanup",
+   "cad-import",
+   "hierarchy",
+   "instancing",
+   "join-meshes",
+   "join-objects",
+   "linked-duplicates",
+   "merge-meshes",
+   "merge-objects",
+   "reduce-object-count",
+   "scene-cleanup",
+   "scene-optimization",
+   "step-import"
+  ],
+  "created_at": "2026-12-04T17:52:42Z",
+  "pushed_at": "2026-12-04T17:52:48Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 10,
+  "flags": [
+   "DEMO",
+   "AEC",
+   "BLENDER"
+  ],
+  "matched": [
+   "step"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:arefosco/bim-ai-agents",
+  "source": "GitHub",
+  "name": "arefosco/bim-ai-agents",
+  "owner": "arefosco",
+  "url": "https://github.com/arefosco/bim-ai-agents",
+  "description": "Time de 9 agentes de IA (Claude Code + MCP) para projetos de engenharia BIM + case piloto: residência em Toledo-PR, do briefing ao anteprojeto, com modelo 3D interativo",
+  "homepage": "https://arefosco.github.io/bim-ai-agents/",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "ai-agents",
+   "bim",
+   "claude-code",
+   "engenharia-civil",
+   "ifc",
+   "mcp"
+  ],
+  "created_at": "2026-12-04T14:02:48Z",
+  "pushed_at": "2026-12-04T14:02:59Z",
+  "query": "bim",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 9,
+  "flags": [
+   "DEMO",
+   "AEC",
+   "AI"
+  ],
+  "matched": [
+   "ifc"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:arnavbonigala/beysim",
+  "source": "GitHub",
+  "name": "arnavbonigala/beysim",
+  "owner": "arnavbonigala",
+  "url": "https://github.com/arnavbonigala/beysim",
+  "description": "Design, battle and 3D print Beyblades: CAD, MuJoCo physics battles, FEA, calibration and print-ready export for Metal Saga, Burst and X.",
+  "homepage": "https://arnavbonigala.github.io/beysim/",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "3d-printing",
+   "beyblade",
+   "cad",
+   "design-tool",
+   "fea",
+   "mcp",
+   "mujoco",
+   "physics-simulation",
+   "python",
+   "threejs"
+  ],
+  "created_at": "2026-12-02T03:34:46Z",
+  "pushed_at": "2026-12-04T11:07:23Z",
+  "query": "cad threejs",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 9,
+  "flags": [
+   "DEMO",
+   "WEB",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   "AGENTS.md"
+  ],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:graebertgmbh/ares-mcp",
+  "source": "GitHub",
+  "name": "graebertgmbh/ares-mcp",
+  "owner": "graebertgmbh",
+  "url": "https://github.com/graebertgmbh/ares-mcp",
+  "description": "A guide on how to use the ARES MCP servers",
+  "homepage": "https://help.graebert.com/en/articles/17733690-connect-ares-commander-to-ai-assistants-with-the-ares-mcp-server",
+  "stars": 0,
+  "language": "JavaScript",
+  "topics": [
+   "cad",
+   "dwg-editor",
+   "dwg-files",
+   "dwg-viewer",
+   "mcp",
+   "mcp-server"
+  ],
+  "created_at": "2026-12-02T20:47:41Z",
+  "pushed_at": "2026-12-04T15:10:18Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 9,
+  "flags": [
+   "DEMO",
+   "AEC",
+   "AI"
+  ],
+  "matched": [
+   "dwg"
+  ],
+  "ai_files": [
+   "CLAUDE.md"
+  ],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:flocke224/lochmuster-planer",
+  "source": "GitHub",
+  "name": "flocke224/lochmuster-planer",
+  "owner": "flocke224",
+  "url": "https://github.com/flocke224/lochmuster-planer",
+  "description": "Lochmuster in STEP-, 3MF- und STL-Bauteile schneiden – Waben, Kreise, n-Ecke, Langlöcher, Voronoi. Mit Abstand je Kante, angeschnittenen Randlöchern und exaktem STEP-Export. Läuft komplett im Browser.",
+  "homepage": "https://flocke224.github.io/lochmuster-planer/",
+  "stars": 0,
+  "language": "HTML",
+  "topics": [
+   "3d-druck",
+   "3d-printing",
+   "3d-printing-tools",
+   "3mf",
+   "cad",
+   "honeycomb",
+   "opensascade",
+   "stl",
+   "voronoi"
+  ],
+  "created_at": "2026-12-04T11:05:16Z",
+  "pushed_at": "2026-12-04T11:11:12Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 9,
+  "flags": [
+   "DEMO",
+   "AEC",
+   "WEB"
+  ],
+  "matched": [
+   "step"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:truongbang/vn-mcp-blender",
+  "source": "GitHub",
+  "name": "truongbang/vn-mcp-blender",
+  "owner": "truongbang",
+  "url": "https://github.com/truongbang/vn-mcp-blender",
+  "description": "MCP server giúp AI dựng mô hình nhà 3D trong Blender từ dữ liệu kiến trúc Việt Nam: tường, sàn, cột, dầm, cầu thang, mái. Đọc mặt bằng DXF từ AutoCAD và bóc khối lượng từ chính mô hình.",
+  "homepage": "https://github.com/andyluu98/vn-mcp-blender#readme",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "architecture",
+   "autocad",
+   "bim",
+   "blender",
+   "claude",
+   "dxf",
+   "mcp",
+   "vietnam"
+  ],
+  "created_at": "2026-12-04T14:52:27Z",
+  "pushed_at": "2026-12-04T14:52:40Z",
+  "query": "autocad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 8,
+  "flags": [
+   "DEMO",
+   "AEC"
+  ],
+  "matched": [
+   "autocad",
+   "dxf"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:kareem-sf/charter-qs",
+  "source": "GitHub",
+  "name": "kareem-sf/charter-qs",
+  "owner": "kareem-sf",
+  "url": "https://github.com/kareem-sf/charter-qs",
+  "description": "Chartered-grade Quantity Surveying & Construction Tedering Ecosystem for AI Agents (Zero-Hardcode BOQ, CD/BIM QTO, Primavera P6 DCMA-14, RFQ, Bid Leveling &Dry Cost across 4 Role Packs)",
+  "homepage": "https://kareemsafwat.com",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "ai-agents",
+   "bim",
+   "boq",
+   "claude-code",
+   "construction",
+   "cost-estimation",
+   "gemini-cli",
+   "primavera-p6",
+   "quantity-surveying",
+   "tendering"
+  ],
+  "created_at": "2026-12-04T17:21:57Z",
+  "pushed_at": "2026-12-04T20:05:47Z",
+  "query": "bim",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 8,
+  "flags": [
+   "DEMO",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "GEMINI.md"
+  ],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:qifui/baimo-workshop",
+  "source": "GitHub",
+  "name": "QifUI/baimo-workshop",
+  "owner": "QifUI",
+  "url": "https://github.com/QifUI/baimo-workshop",
+  "description": "Industrial design 5-view matte clay white model & millimeter CAD reference kit skill for AI agents",
+  "homepage": "https://qifui.github.io/baimo-workshop/",
+  "stars": 2,
+  "language": "JavaScript",
+  "topics": [
+   "agent-skills",
+   "antigravity",
+   "cad",
+   "claude-code",
+   "gemini",
+   "industrial-design",
+   "white-model"
+  ],
+  "created_at": "2026-12-03T16:03:15Z",
+  "pushed_at": "2026-12-04T10:15:10Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 8,
+  "flags": [
+   "DEMO",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:andrewluzhets/abo-connect",
+  "source": "GitHub",
+  "name": "AndrewLuzhets/abo-connect",
+  "owner": "AndrewLuzhets",
+  "url": "https://github.com/AndrewLuzhets/abo-connect",
+  "description": "Free 3D models for Blender: 7,900+ textured furniture and home decor models from the Amazon Berkeley Objects dataset, browsed and imported inside Blender. Blender add-on for archviz and interior scenes.",
+  "homepage": "https://superhivemarket.com/products/abo-connect-access-8000-free-high-quality-3d-models?ref=8154",
+  "stars": 0,
+  "language": "",
+  "topics": [
+   "3d-model-library",
+   "3d-models",
+   "abo-dataset",
+   "amazon-berkeley-objects",
+   "architectural-visualization",
+   "archviz",
+   "asset-browser",
+   "asset-library",
+   "blender",
+   "blender-3d",
+   "blender-addon",
+   "free-3d-models",
+   "furniture-models",
+   "gltf",
+   "home-decor",
+   "interior-design",
+   "pbr-textures",
+   "textured-models"
+  ],
+  "created_at": "2026-12-04T17:52:34Z",
+  "pushed_at": "2026-12-04T17:52:40Z",
+  "query": "blender add-on",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 8,
+  "flags": [
+   "DEMO",
+   "WEB",
+   "BLENDER"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:andrewluzhets/openset-connect",
+  "source": "GitHub",
+  "name": "AndrewLuzhets/openset-connect",
+  "owner": "AndrewLuzhets",
+  "url": "https://github.com/AndrewLuzhets/openset-connect",
+  "description": "3D model library for Blender: 100,000+ free 3D models and a Blender asset library in your sidebar. Browse by thumbnail, click to add. Objaverse, NVIDIA SimReady, CAD. Product page for the OpenSet Connect add-on.",
+  "homepage": "https://superhivemarket.com/products/openset-connect?ref=8154",
+  "stars": 0,
+  "language": "",
+  "topics": [
+   "3d-assets",
+   "3d-model-library",
+   "3d-models",
+   "asset-browser",
+   "asset-library",
+   "blender",
+   "blender-addon",
+   "blender-asset-library",
+   "blender-assets",
+   "blender-extension",
+   "cad-models",
+   "free-3d-models",
+   "furniture",
+   "objaverse",
+   "props",
+   "simready",
+   "usd",
+   "vehicles"
+  ],
+  "created_at": "2026-12-04T17:52:26Z",
+  "pushed_at": "2026-12-04T17:52:32Z",
+  "query": "blender add-on",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 8,
+  "flags": [
+   "DEMO",
+   "WEB",
+   "BLENDER"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:videogameoutlaw/echowell",
+  "source": "GitHub",
+  "name": "VideoGameOutlaw/echowell",
+  "owner": "VideoGameOutlaw",
+  "url": "https://github.com/VideoGameOutlaw/echowell",
+  "description": "Geometric room acoustics in std-only Rust: image sources, ray tracing with diffuse rain, hybrid impulse responses and ISO 3382 analysis, checked against Sabine, Eyring and Allen–Berkley",
+  "homepage": "https://videogameoutlaw.github.io/echowell/",
+  "stars": 0,
+  "language": "Rust",
+  "topics": [
+   "acoustics",
+   "audio",
+   "ray-tracing",
+   "rust",
+   "simulation",
+   "webassembly"
+  ],
+  "created_at": "2026-12-04T10:37:10Z",
+  "pushed_at": "2026-12-04T10:37:19Z",
+  "query": "\"room acoustics\"",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 8,
+  "flags": [
+   "DEMO",
+   "WEB",
+   "ACOUSTICS"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:sunxuadmin/folpick-thumbnail-plugin",
+  "source": "GitHub",
+  "name": "sunxuadmin/folpick-thumbnail-plugin",
+  "owner": "sunxuadmin",
+  "url": "https://github.com/sunxuadmin/folpick-thumbnail-plugin",
+  "description": "拾格设计缩略图插件 · Local macOS thumbnail & preview plugin for Folpick: CorelDRAW CDR, SketchUp SKP, AutoCAD DWG/DXF, Krita KRA and OpenRaster ORA.",
+  "homepage": "",
+  "stars": 0,
+  "language": "JavaScript",
+  "topics": [
+   "autocad",
+   "cdr",
+   "coreldraw",
+   "digital-asset-management",
+   "dwg",
+   "dxf",
+   "folpick",
+   "krita",
+   "macos",
+   "openraster",
+   "sketchup",
+   "skp",
+   "thumbnail-generator"
+  ],
+  "created_at": "2026-12-04T09:26:52Z",
+  "pushed_at": "2026-12-04T10:15:02Z",
+  "query": "sketchup",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 7,
+  "flags": [
+   "AEC",
+   "SKETCHUP"
+  ],
+  "matched": [
+   "sketchup",
+   "autocad",
+   "dxf",
+   "dwg"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:abskillz/excel-bridge",
+  "source": "GitHub",
+  "name": "abskillz/excel-bridge",
+  "owner": "abskillz",
+  "url": "https://github.com/abskillz/excel-bridge",
+  "description": "One Stop Solution for Revit & Excel Integration",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [],
+  "created_at": "2026-12-04T16:55:44Z",
+  "pushed_at": "2026-12-04T16:56:22Z",
+  "query": "revit",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 7,
+  "flags": [
+   "AEC",
+   "INTEROP",
+   "REVIT"
+  ],
+  "matched": [
+   "revit"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:hubbokobza-lab/curiosity",
+  "source": "GitHub",
+  "name": "hubbokobza-lab/curiosity",
+  "owner": "hubbokobza-lab",
+  "url": "https://github.com/hubbokobza-lab/curiosity",
+  "description": "Curiosity : bibliothèque d'objets pour Rhino 7, 8 et 9. Objets Archicad paramétriques (GDL), modèles 3D Poly Haven (CC0), lampes Rivage. Bouchaud Architectes, Hors-Piste. Contact : h.bokobza@bouchaudarchitectes.com",
+  "homepage": "",
+  "stars": 0,
+  "language": "HTML",
+  "topics": [
+   "archicad",
+   "architecture",
+   "bim",
+   "bim-objects",
+   "cad",
+   "curiosity",
+   "furniture",
+   "gdl",
+   "gdl-interpreter",
+   "lighting",
+   "mobilier",
+   "parametric",
+   "parametric-design",
+   "polyhaven",
+   "python",
+   "rhino",
+   "rhino-plugin",
+   "rhino3d",
+   "rhino7",
+   "rhino8"
+  ],
+  "created_at": "2026-12-04T07:52:36Z",
+  "pushed_at": "2026-12-04T20:37:59Z",
+  "query": "archicad",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 7,
+  "flags": [
+   "AEC",
+   "RHINO"
+  ],
+  "matched": [
+   "archicad",
+   "rhino",
+   "rhino3d"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:geocadyaguarete/geocadyaguarete.github.io",
+  "source": "GitHub",
+  "name": "geocadyaguarete/geocadyaguarete.github.io",
+  "owner": "geocadyaguarete",
+  "url": "https://github.com/geocadyaguarete/geocadyaguarete.github.io",
+  "description": "Sitio web de GeoCAD Yaguareté — QGIS e IngeCAD trabajando como un mismo sistema. Código y descargas: github.com/archibello/GEO-CAD-YAGUARETE",
+  "homepage": "https://geocadyaguarete.github.io/",
+  "stars": 0,
+  "language": "HTML",
+  "topics": [
+   "agrimensura",
+   "argentina",
+   "cad",
+   "cad-to-gis",
+   "catastro",
+   "geocad",
+   "gis",
+   "gis-to-cad",
+   "ingecad",
+   "qgis",
+   "qgis-plugin",
+   "urbanismo"
+  ],
+  "created_at": "2026-12-04T09:38:12Z",
+  "pushed_at": "2026-12-04T12:43:39Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 7,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:76657337-spec/iso-metric-thread-reference",
+  "source": "GitHub",
+  "name": "76657337-spec/iso-metric-thread-reference",
+  "owner": "76657337-spec",
+  "url": "https://github.com/76657337-spec/iso-metric-thread-reference",
+  "description": "ISO 68-1 / ISO 724 metric thread dimensions CSV & JSON dataset (M3 to M24 coarse & fine) with pitch, minor diameter & stress area",
+  "homepage": "https://seriesmotionindustry.com/tools/metric-thread-dimensions-chart-calculator/",
+  "stars": 0,
+  "language": "",
+  "topics": [
+   "cad",
+   "cnc",
+   "dataset",
+   "iso-metric-threads",
+   "manufacturing",
+   "mechanical-engineering"
+  ],
+  "created_at": "2026-12-04T09:18:25Z",
+  "pushed_at": "2026-12-04T09:18:32Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 7,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:viaalink/3d-skills",
+  "source": "GitHub",
+  "name": "viaalink/3d-skills",
+  "owner": "viaalink",
+  "url": "https://github.com/viaalink/3d-skills",
+  "description": "Viaalink 3D & CAD Skills: agent skills for SolidCraft and Blender, tuned to work with small local models such as Bonsai 2.5 27B. Scripts do the geometry; the model runs, checks and reports.",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-12-04T20:25:19Z",
+  "pushed_at": "2026-12-04T20:41:18Z",
+  "query": "solidcraft",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 7,
+  "flags": [
+   "BLENDER",
+   "SOLIDCRAFT"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:guilhermesoliveira21/autocad_3d",
+  "source": "GitHub",
+  "name": "Guilhermesoliveira21/autocad_3d",
+  "owner": "Guilhermesoliveira21",
+  "url": "https://github.com/Guilhermesoliveira21/autocad_3d",
+  "description": "autocad_3d",
+  "homepage": "https://autocad-3d.vercel.app",
+  "stars": 0,
+  "language": "TypeScript",
+  "topics": [],
+  "created_at": "2026-12-04T18:36:08Z",
+  "pushed_at": "2026-12-04T18:36:52Z",
+  "query": "autocad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "DEMO",
+   "AEC"
+  ],
+  "matched": [
+   "autocad"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:truongbang/vn-autocad-skill",
+  "source": "GitHub",
+  "name": "truongbang/vn-autocad-skill",
+  "owner": "truongbang",
+  "url": "https://github.com/truongbang/vn-autocad-skill",
+  "description": "Bộ skill và agent Claude Code dựng hồ sơ bản vẽ thiết kế thi công nhà ở chuẩn Việt Nam (TCVN): kiến trúc, kết cấu, cơ điện, soát lỗi, xuất DWG, dự toán.",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "architecture",
+   "autocad",
+   "claude-code",
+   "claude-code-plugin",
+   "construction",
+   "dxf",
+   "ezdxf",
+   "structural-engineering",
+   "tcvn",
+   "vietnam"
+  ],
+  "created_at": "2026-12-04T14:51:53Z",
+  "pushed_at": "2026-12-04T14:52:08Z",
+  "query": "autocad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "AEC",
+   "AI"
+  ],
+  "matched": [
+   "autocad",
+   "dxf",
+   "dwg"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:krish-007-code/buildguard",
+  "source": "GitHub",
+  "name": "krish-007-code/BuildGuard",
+  "owner": "krish-007-code",
+  "url": "https://github.com/krish-007-code/BuildGuard",
+  "description": "Full-stack BIM × LiDAR structural twin & construction inspection workstation. Design parametric 3D buildings, predict material BOQ & costs, compare IFC models against 3D scans, annotate defects, and generate PDF audit reports.",
+  "homepage": "https://buildguard7.vercel.app",
+  "stars": 0,
+  "language": "JavaScript",
+  "topics": [],
+  "created_at": "2026-12-04T12:56:27Z",
+  "pushed_at": "2026-12-04T18:04:08Z",
+  "query": "bim",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "DEMO",
+   "AEC"
+  ],
+  "matched": [
+   "ifc"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:hatemsaadallah/forma-studio",
+  "source": "GitHub",
+  "name": "HatemSaadallah/forma-studio",
+  "owner": "HatemSaadallah",
+  "url": "https://github.com/HatemSaadallah/forma-studio",
+  "description": "Pure-Rust 3D Video Studio, Articulated Character Animator & Parametric CAD Engine — HyperFrames for 3D Video",
+  "homepage": "https://hatemsaadallah.github.io/forma-studio/",
+  "stars": 0,
+  "language": "Rust",
+  "topics": [],
+  "created_at": "2026-12-03T13:02:08Z",
+  "pushed_at": "2026-12-04T18:28:15Z",
+  "query": "\"parametric cad\"",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "DEMO",
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [
+   "AGENTS.md"
+  ],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:jvsdutra/digital-fabrication-agent",
+  "source": "GitHub",
+  "name": "JVSDutra/digital-fabrication-agent",
+  "owner": "JVSDutra",
+  "url": "https://github.com/JVSDutra/digital-fabrication-agent",
+  "description": "Agente de IA que opera o SolidWorks via MCP: skill, demo testada (peça, montagem, interferência, desenho, STL/STEP) e PDF de habilidades",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [
+   "automation",
+   "cad",
+   "claude-code",
+   "mcp",
+   "solidworks"
+  ],
+  "created_at": "2026-12-04T11:57:52Z",
+  "pushed_at": "2026-12-04T14:45:17Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "AEC",
+   "AI"
+  ],
+  "matched": [
+   "solidworks",
+   "step"
+  ],
+  "ai_files": [
+   "AGENTS.md"
+  ],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:juliaggoenaga/climate_analysis",
+  "source": "GitHub",
+  "name": "JuliaGGoenaga/Climate_analysis",
+  "owner": "JuliaGGoenaga",
+  "url": "https://github.com/JuliaGGoenaga/Climate_analysis",
+  "description": "This web app analyzes EPW weather files and automatically generates visual reports on climate, solar radiation, sun exposure, and solar protection strategies, exportable to PDF, PowerPoint, and SVG.",
+  "homepage": "https://juliaggoenaga.github.io/Climate_analysis/",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-11-18T11:10:10Z",
+  "pushed_at": "2026-11-18T14:56:29Z",
+  "query": "epw weather",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 6,
+  "flags": [
+   "DEMO",
+   "CLIMATE"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:sibupvmji-ctrl/sketchup-bim-toolkit",
+  "source": "GitHub",
+  "name": "sibupvmji-ctrl/sketchup-bim-toolkit",
+  "owner": "sibupvmji-ctrl",
+  "url": "https://github.com/sibupvmji-ctrl/sketchup-bim-toolkit",
+  "description": "A curated guide to useful SketchUp plugins and practical BIM workflows for architects and designers.",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [],
+  "created_at": "2026-12-04T20:12:53Z",
+  "pushed_at": "2026-12-04T20:19:24Z",
+  "query": "sketchup",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "SKETCHUP"
+  ],
+  "matched": [
+   "sketchup"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:jproger/arkita_sketchup_extension",
+  "source": "GitHub",
+  "name": "jproger/arkita_sketchup_extension",
+  "owner": "jproger",
+  "url": "https://github.com/jproger/arkita_sketchup_extension",
+  "description": "Gives sketchup compatibility for arkita software",
+  "homepage": "",
+  "stars": 0,
+  "language": "Rust",
+  "topics": [],
+  "created_at": "2026-12-04T09:33:57Z",
+  "pushed_at": "2026-12-04T09:49:19Z",
+  "query": "sketchup",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "SKETCHUP"
+  ],
+  "matched": [
+   "sketchup"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:hocongthanh2011/ctrenew-baihoc",
+  "source": "GitHub",
+  "name": "hocongthanh2011/ctRenew-baihoc",
+  "owner": "hocongthanh2011",
+  "url": "https://github.com/hocongthanh2011/ctRenew-baihoc",
+  "description": "Bai hoc va cong thuc ve dung chung cho plugin ctRenew (SketchUp)",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [],
+  "created_at": "2026-12-04T08:51:59Z",
+  "pushed_at": "2026-12-04T08:52:13Z",
+  "query": "sketchup",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "SKETCHUP"
+  ],
+  "matched": [
+   "sketchup"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:ashirogui1/aec-claude-skills",
+  "source": "GitHub",
+  "name": "Ashirogui1/aec-claude-skills",
+  "owner": "Ashirogui1",
+  "url": "https://github.com/Ashirogui1/aec-claude-skills",
+  "description": "Open-source Claude skills to automate repetitive post-creative workflows across Autodesk Revit, AutoCAD, and Blender for AEC professionals.",
+  "homepage": "",
+  "stars": 0,
+  "language": "C#",
+  "topics": [
+   "aec",
+   "architecture",
+   "autocad",
+   "automation",
+   "blender",
+   "claude",
+   "open-source",
+   "revit"
+  ],
+  "created_at": "2026-12-04T16:45:33Z",
+  "pushed_at": "2026-12-04T16:45:50Z",
+  "query": "revit",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "revit",
+   "autocad"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:gprocchetti2026/aro-bim-tools",
+  "source": "GitHub",
+  "name": "GPRocchetti2026/ARO-BIM-Tools",
+  "owner": "GPRocchetti2026",
+  "url": "https://github.com/GPRocchetti2026/ARO-BIM-Tools",
+  "description": "pyRevit extension for Revit: 19 tools for dimensions renovation phases, sheets, schedules and model audi. By Guillermo Rocchetti, arquitecturareal.online",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-12-04T16:02:55Z",
+  "pushed_at": "2026-12-04T16:03:42Z",
+  "query": "revit",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "REVIT"
+  ],
+  "matched": [
+   "revit"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:mtbalen/dwgkit",
+  "source": "GitHub",
+  "name": "mtbalen/DwgKit",
+  "owner": "mtbalen",
+  "url": "https://github.com/mtbalen/DwgKit",
+  "description": "CAD drawings (.dwg, .dxf) read in Swift and drawn to PNG, PDF or SVG, no outside libraries",
+  "homepage": "",
+  "stars": 0,
+  "language": "Swift",
+  "topics": [
+   "autocad",
+   "cad",
+   "drawings",
+   "dwg",
+   "dxf",
+   "ios",
+   "macos",
+   "swift",
+   "swift-package"
+  ],
+  "created_at": "2026-12-04T12:50:12Z",
+  "pushed_at": "2026-12-04T12:50:29Z",
+  "query": "autocad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "autocad",
+   "dxf",
+   "dwg"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:62b4nbtc5n-blip/autocad-cs-cn",
+  "source": "GitHub",
+  "name": "62b4nbtc5n-blip/AutoCAD-CS-CN",
+  "owner": "62b4nbtc5n-blip",
+  "url": "https://github.com/62b4nbtc5n-blip/AutoCAD-CS-CN",
+  "description": "AutoCAD 里的 CS 1.6 —— v1.2.0 简体中文版：中文界面 + 经典队伍配色（CT 蓝 / T 红），基于 mihonder/AutoCAD-CS",
+  "homepage": "",
+  "stars": 0,
+  "language": "C#",
+  "topics": [
+   "autocad",
+   "autocad-plugin",
+   "cad",
+   "chinese",
+   "counter-strike",
+   "cs16",
+   "csharp",
+   "dotnet",
+   "dust2",
+   "game",
+   "localization"
+  ],
+  "created_at": "2026-12-04T07:15:49Z",
+  "pushed_at": "2026-12-04T08:43:55Z",
+  "query": "autocad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "autocad"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:olsn-dev/minivault",
+  "source": "GitHub",
+  "name": "Olsn-Dev/minivault",
+  "owner": "Olsn-Dev",
+  "url": "https://github.com/Olsn-Dev/minivault",
+  "description": "🔒 Simple check-out, check-in and version control for SolidWorks – a private GitHub repo with Git LFS locking as storage. No server. Windows & Mac, English & Swedish.",
+  "homepage": "",
+  "stars": 0,
+  "language": "TypeScript",
+  "topics": [
+   "cad",
+   "electron",
+   "file-locking",
+   "git-lfs",
+   "i18n",
+   "mechanical-engineering",
+   "pdm",
+   "solidworks",
+   "vault",
+   "version-control"
+  ],
+  "created_at": "2026-12-04T19:53:28Z",
+  "pushed_at": "2026-12-04T20:39:35Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "solidworks"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:gabroh/solidworkz",
+  "source": "GitHub",
+  "name": "GabroH/SolidWorkz",
+  "owner": "GabroH",
+  "url": "https://github.com/GabroH/SolidWorkz",
+  "description": "Robot CAD, BOM and engineering docs for the SolidWorkz robotics team, managed with Git LFS.",
+  "homepage": "",
+  "stars": 0,
+  "language": "PowerShell",
+  "topics": [
+   "cad",
+   "git-lfs",
+   "robotics",
+   "solidworks",
+   "student-engineering"
+  ],
+  "created_at": "2026-12-04T20:16:28Z",
+  "pushed_at": "2026-12-04T20:24:19Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "solidworks"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:qihaijia/solidworks-batch-drawing",
+  "source": "GitHub",
+  "name": "QIHAIJIA/solidworks-batch-drawing",
+  "owner": "QIHAIJIA",
+  "url": "https://github.com/QIHAIJIA/solidworks-batch-drawing",
+  "description": "SolidWorks 批量零件工程图生成器：输入 SLDPRT/STEP，输出带 GB 图框、四个标准视图、尺寸与孔标注的 SLDDRW + PDF | Batch drawings with dimensions & hole callouts",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "automation",
+   "cad",
+   "engineering-drawing",
+   "manufacturing",
+   "pdf",
+   "python",
+   "pywin32",
+   "solidworks"
+  ],
+  "created_at": "2026-12-04T17:13:28Z",
+  "pushed_at": "2026-12-04T17:15:27Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "solidworks",
+   "step"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:denizmakesit/frc-ai-cad",
+  "source": "GitHub",
+  "name": "denizmakesit/frc-ai-cad",
+  "owner": "denizmakesit",
+  "url": "https://github.com/denizmakesit/frc-ai-cad",
+  "description": "Teach Claude to design FRC mechanisms: real parts, engineering rules and a check at every step. Free, MIT.",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "cad",
+   "claude",
+   "first-robotics",
+   "frc",
+   "onshape",
+   "solidworks"
+  ],
+  "created_at": "2026-12-04T14:21:40Z",
+  "pushed_at": "2026-12-04T14:21:46Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "onshape",
+   "solidworks",
+   "step"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:chuck00lin/drafttopart",
+  "source": "GitHub",
+  "name": "chuck00lin/DraftToPart",
+  "owner": "chuck00lin",
+  "url": "https://github.com/chuck00lin/DraftToPart",
+  "description": "Describe a part, your coding agent (Claude Code or Codex) builds it in build123d, and a design tree remembers every decision. Local workbench for 3D-printable parts.",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "3d-printing",
+   "build123d",
+   "cad",
+   "claude-code",
+   "codex",
+   "parametric-design"
+  ],
+  "created_at": "2026-12-04T11:46:06Z",
+  "pushed_at": "2026-12-04T11:53:33Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AI"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:pranjold/mechanical-design-me1101",
+  "source": "GitHub",
+  "name": "pranjold/mechanical-design-me1101",
+  "owner": "pranjold",
+  "url": "https://github.com/pranjold/mechanical-design-me1101",
+  "description": "Introductory mechanical design documentation emphasizing SolidWorks, design constraints, and engineering decision-making.",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [
+   "cad",
+   "design-process",
+   "engineering-education",
+   "mechanical-engineering",
+   "solidworks",
+   "texas-state-university"
+  ],
+  "created_at": "2026-12-04T09:02:45Z",
+  "pushed_at": "2026-12-04T09:02:51Z",
+  "query": "topic:cad",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC"
+  ],
+  "matched": [
+   "solidworks"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:offmyguard/tessera-session-recorder",
+  "source": "GitHub",
+  "name": "OffMyGuard/tessera-session-recorder",
+  "owner": "OffMyGuard",
+  "url": "https://github.com/OffMyGuard/tessera-session-recorder",
+  "description": "Local-only Blender add-on (3.6-5.0) that records human and AI modeling steps with exact face-extrusion provenance, safe replay, and one-click AI agent traces.",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "3d-modeling",
+   "ai-agents",
+   "blender",
+   "blender-addon",
+   "open-source",
+   "python"
+  ],
+  "created_at": "2026-12-04T18:13:19Z",
+  "pushed_at": "2026-12-04T18:15:48Z",
+  "query": "blender add-on",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "BLENDER"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:djlmalik1900/elmermachine",
+  "source": "GitHub",
+  "name": "djlmalik1900/ElmerMachine",
+  "owner": "djlmalik1900",
+  "url": "https://github.com/djlmalik1900/ElmerMachine",
+  "description": "A FreeCAD workbench designed to facilitate the setup and preparation of electromagnetic simulations of electrical machines using Elmer FEM and Gmsh. It provides a collection of tools and geometry templates for designing rotating electrical machines, defining materials, windings, excitations, boundary conditions, motion, and generating meshes",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [],
+  "created_at": "2026-12-04T16:15:21Z",
+  "pushed_at": "2026-12-04T16:15:23Z",
+  "query": "freecad workbench",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "FREECAD"
+  ],
+  "matched": [
+   "freecad"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:witko/freecad_tnuts_workbench",
+  "source": "GitHub",
+  "name": "Witko/FreeCAD_TNuts_Workbench",
+  "owner": "Witko",
+  "url": "https://github.com/Witko/FreeCAD_TNuts_Workbench",
+  "description": "FreeCAD workbench to add TNuts features to stl",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [],
+  "created_at": "2026-12-04T13:24:23Z",
+  "pushed_at": "2026-12-04T13:24:25Z",
+  "query": "freecad workbench",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "FREECAD"
+  ],
+  "matched": [
+   "freecad"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:marinecircuits/freecad-model-template",
+  "source": "GitHub",
+  "name": "marinecircuits/freecad-model-template",
+  "owner": "marinecircuits",
+  "url": "https://github.com/marinecircuits/freecad-model-template",
+  "description": "Reusable FreeCAD model, STL/STEP export and release workflows with Commitizen, plain semantic versions and maintained GitHub Actions.",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-12-04T20:00:11Z",
+  "pushed_at": "2026-12-04T20:45:36Z",
+  "query": "freecad addon OR \"freecad add-on\"",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "FREECAD"
+  ],
+  "matched": [
+   "freecad",
+   "step"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:shevron/cadder",
+  "source": "GitHub",
+  "name": "shevron/cadder",
+  "owner": "shevron",
+  "url": "https://github.com/shevron/cadder",
+  "description": "Framework for software-driven CAD projects on PythonSCAD: parts, assemblies by handles, FEM checks, design diff, FreeCAD export",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-12-04T13:27:57Z",
+  "pushed_at": "2026-12-04T13:28:04Z",
+  "query": "freecad addon OR \"freecad add-on\"",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "AEC",
+   "FREECAD"
+  ],
+  "matched": [
+   "freecad"
+  ],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:teseractum/structura",
+  "source": "GitHub",
+  "name": "teseractum/structura",
+  "owner": "teseractum",
+  "url": "https://github.com/teseractum/structura",
+  "description": "A component library for building modern, accessible, and responsive web user interfaces.",
+  "homepage": "structura.teseractum.com",
+  "stars": 0,
+  "language": "TypeScript",
+  "topics": [
+   "component-library",
+   "svelte",
+   "svelte-ui"
+  ],
+  "created_at": "2026-12-04T20:32:50Z",
+  "pushed_at": "2026-12-04T20:43:29Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:eqan/sentinel-r",
+  "source": "GitHub",
+  "name": "eqan/Sentinel-R",
+  "owner": "eqan",
+  "url": "https://github.com/eqan/Sentinel-R",
+  "description": "Building a simulated mobile robot that explores a damaged industrial facility, identifies inspection targets, builds a map, approaches selected objects and performs a camera-based inspection.",
+  "homepage": "https://eqanahmad.com/Sentinel-R",
+  "stars": 0,
+  "language": "",
+  "topics": [
+   "robotics",
+   "robotics-algorithms",
+   "robotics-control",
+   "robotics-education",
+   "robotics-kinematics",
+   "robotics-programming",
+   "robotics-simulation"
+  ],
+  "created_at": "2026-11-27T22:33:09Z",
+  "pushed_at": "2026-12-04T20:39:10Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:huseynamanatov419-dot/vatora",
+  "source": "GitHub",
+  "name": "huseynamanatov419-dot/vatora",
+  "owner": "huseynamanatov419-dot",
+  "url": "https://github.com/huseynamanatov419-dot/vatora",
+  "description": "Vatora — Building Energy Intelligence",
+  "homepage": "",
+  "stars": 0,
+  "language": "HTML",
+  "topics": [],
+  "created_at": "2026-11-30T15:41:44Z",
+  "pushed_at": "2026-12-04T20:30:46Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "ENERGY"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:natstarmenu/side-projects",
+  "source": "GitHub",
+  "name": "natstarmenu/side-projects",
+  "owner": "natstarmenu",
+  "url": "https://github.com/natstarmenu/side-projects",
+  "description": "Research questions from building SievePage and exhibiting my art, plus the cute dashboards I built along the way",
+  "homepage": "https://natalieminyu.com",
+  "stars": 0,
+  "language": "",
+  "topics": [],
+  "created_at": "2026-11-30T23:46:28Z",
+  "pushed_at": "2026-12-04T20:30:18Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:lostsaf/lostsaf",
+  "source": "GitHub",
+  "name": "LostSaf/LostSaf",
+  "owner": "LostSaf",
+  "url": "https://github.com/LostSaf/LostSaf",
+  "description": "Profile README: take the elevator through the building.",
+  "homepage": "https://lostsaf.github.io",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "pixel-art",
+   "profile-readme"
+  ],
+  "created_at": "2026-12-04T20:26:46Z",
+  "pushed_at": "2026-12-04T20:31:46Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:oblizero/fish-farm-factorio-mod",
+  "source": "GitHub",
+  "name": "oblizero/Fish-Farm-Factorio-Mod",
+  "owner": "oblizero",
+  "url": "https://github.com/oblizero/Fish-Farm-Factorio-Mod",
+  "description": "Factorio 2.1 mod that adds a 10x8 building to breed raw fish.",
+  "homepage": "https://mods.factorio.com/mod/fish-farm",
+  "stars": 0,
+  "language": "Lua",
+  "topics": [],
+  "created_at": "2026-12-04T20:18:53Z",
+  "pushed_at": "2026-12-04T20:24:03Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:aluminum-ice/makerlib",
+  "source": "GitHub",
+  "name": "aluminum-ice/makerlib",
+  "owner": "aluminum-ice",
+  "url": "https://github.com/aluminum-ice/makerlib",
+  "description": "Parametric building blocks for 3D-printed parts in Python, rendered by OpenSCAD. Mirror of https://git.3ntropy.io/aluminum-ice/makerlib",
+  "homepage": "https://git.3ntropy.io/aluminum-ice/makerlib",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-12-01T08:54:09Z",
+  "pushed_at": "2026-12-04T20:07:18Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:hiandrewquinn/anki-addon-guidelines",
+  "source": "GitHub",
+  "name": "hiAndrewQuinn/anki-addon-guidelines",
+  "owner": "hiAndrewQuinn",
+  "url": "https://github.com/hiAndrewQuinn/anki-addon-guidelines",
+  "description": "Twelve principles for building production-quality Anki desktop add-ons.",
+  "homepage": "https://hiandrewquinn.github.io/anki-addon-guidelines/",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-12-04T11:51:22Z",
+  "pushed_at": "2026-12-04T20:06:03Z",
+  "query": "\"hvac load\" OR \"load calculation\" building",
+  "always_publish": false,
+  "eco_min": null,
+  "relevant": true,
+  "score": 5,
+  "flags": [
+   "DEMO"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:higepup/resobuild",
+  "source": "GitHub",
+  "name": "higepup/resobuild",
+  "owner": "higepup",
+  "url": "https://github.com/higepup/resobuild",
+  "description": "Blender add-on and workflow for building low-poly, pixel-textured Resonite worlds",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [],
+  "created_at": "2026-12-04T01:07:12Z",
+  "pushed_at": "2026-12-04T08:34:30Z",
+  "query": "blender add-on",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 4,
+  "flags": [
+   "BLENDER"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:zeekens/solidcraft-plugin-bumpmesh",
+  "source": "GitHub",
+  "name": "zeekens/solidcraft-plugin-bumpmesh",
+  "owner": "zeekens",
+  "url": "https://github.com/zeekens/solidcraft-plugin-bumpmesh",
+  "description": "Local BumpMesh surface texturing for SolidCraft",
+  "homepage": "",
+  "stars": 0,
+  "language": "Rust",
+  "topics": [],
+  "created_at": "2026-12-04T14:35:58Z",
+  "pushed_at": "2026-12-04T15:44:48Z",
+  "query": "solidcraft",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 4,
+  "flags": [
+   "SOLIDCRAFT"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:vaishakhii00/climatecompass",
+  "source": "GitHub",
+  "name": "vaishakhii00/ClimateCompass",
+  "owner": "vaishakhii00",
+  "url": "https://github.com/vaishakhii00/ClimateCompass",
+  "description": "Navigate your design choices, city by city",
+  "homepage": "",
+  "stars": 0,
+  "language": "Python",
+  "topics": [
+   "energyplus",
+   "fastapi",
+   "nextjs",
+   "thermal-comfort"
+  ],
+  "created_at": "2026-12-04T15:21:52Z",
+  "pushed_at": "2026-12-04T15:51:14Z",
+  "query": "energyplus",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 4,
+  "flags": [
+   "ENERGY"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:rishon-md/spatial-audio-occlusion",
+  "source": "GitHub",
+  "name": "rishon-MD/spatial-audio-occlusion",
+  "owner": "rishon-MD",
+  "url": "https://github.com/rishon-MD/spatial-audio-occlusion",
+  "description": "Engine-agnostic raycast audio occlusion, smooth doorway diffraction & Sabine RT60 room reverb estimator in C++17 & C#. Made by Rishon.",
+  "homepage": "",
+  "stars": 0,
+  "language": "C++",
+  "topics": [],
+  "created_at": "2026-12-04T14:04:58Z",
+  "pushed_at": "2026-12-04T16:36:25Z",
+  "query": "\"reverberation time\" OR rt60",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 4,
+  "flags": [
+   "ACOUSTICS"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:abrainbox/sound_insulation_acoustic_panel_installer",
+  "source": "GitHub",
+  "name": "aBrainBox/Sound_Insulation_Acoustic_Panel_Installer",
+  "owner": "aBrainBox",
+  "url": "https://github.com/aBrainBox/Sound_Insulation_Acoustic_Panel_Installer",
+  "description": "Sound_Insulation_Acoustic_Panel_Installer",
+  "homepage": "",
+  "stars": 0,
+  "language": "HTML",
+  "topics": [],
+  "created_at": "2026-12-04T09:16:07Z",
+  "pushed_at": "2026-12-04T09:16:21Z",
+  "query": "\"sound insulation\" OR \"architectural acoustics\"",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 4,
+  "flags": [
+   "ACOUSTICS"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:jotishaha/urban_heat_island_rs",
+  "source": "GitHub",
+  "name": "JotiShaha/Urban_Heat_Island_RS",
+  "owner": "JotiShaha",
+  "url": "https://github.com/JotiShaha/Urban_Heat_Island_RS",
+  "description": "Urban heat island analysis using Google Earth Engine (GEE)",
+  "homepage": "",
+  "stars": 0,
+  "language": "",
+  "topics": [],
+  "created_at": "2026-12-04T15:14:51Z",
+  "pushed_at": "2026-12-04T16:16:01Z",
+  "query": "\"urban heat island\"",
+  "always_publish": false,
+  "eco_min": 4,
+  "relevant": true,
+  "score": 4,
+  "flags": [
+   "URBAN"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
+  "id": "gh:vivo-technologies/vivo-dereverb",
+  "source": "GitHub",
+  "name": "Vivo-Technologies/vivo-dereverb",
+  "owner": "Vivo-Technologies",
+  "url": "https://github.com/Vivo-Technologies/vivo-dereverb",
+  "description": "Q-SYS plugin: room RT60 measurement and mic reverb tail reduction (None/Low/Med/High)",
+  "homepage": "",
+  "stars": 0,
+  "language": "Lua",
+  "topics": [],
+  "created_at": "2026-12-01T18:38:30Z",
+  "pushed_at": "2026-12-01T22:33:52Z",
+  "query": "\"reverberation time\" OR rt60",
+  "always_publish": false,
+  "eco_min": 3,
+  "relevant": true,
+  "score": 3,
+  "flags": [
+   "ACOUSTICS"
+  ],
+  "matched": [],
+  "ai_files": [],
+  "found_at": "2026-12-04T20:44:31Z"
+ },
+ {
   "id": "gh:phiarchitect/fabrica",
   "source": "GitHub",
   "name": "phiarchitect/fabrica",
@@ -1556,7 +3470,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC"
   ],
@@ -3399,7 +5313,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "SOLIDCRAFT"
   ],
@@ -4359,7 +6273,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "REVIT"
@@ -4387,7 +6301,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "REVIT"
@@ -4415,7 +6329,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "REVIT"
@@ -4864,7 +6778,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "RHINO"
@@ -4948,7 +6862,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "FREECAD"
@@ -5010,7 +6924,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "REVIT"
@@ -5038,7 +6952,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "REVIT"
@@ -5800,7 +7714,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 4,
+  "score": 3,
   "flags": [
    "SOLIDCRAFT"
   ],
@@ -5825,7 +7739,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 4,
+  "score": 3,
   "flags": [
    "SOLIDCRAFT"
   ],
@@ -5850,7 +7764,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 4,
+  "score": 3,
   "flags": [
    "SOLIDCRAFT"
   ],
@@ -5875,7 +7789,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 4,
+  "score": 3,
   "flags": [
    "SOLIDCRAFT"
   ],
@@ -6028,7 +7942,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 3,
+  "score": 2,
   "flags": [
    "AEC",
    "REVIT"
@@ -6183,7 +8097,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 11,
+  "score": 10,
   "flags": [
    "DEMO",
    "AEC",
@@ -6320,7 +8234,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 10,
+  "score": 9,
   "flags": [
    "DEMO",
    "AEC",
@@ -6362,7 +8276,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 9,
+  "score": 8,
   "flags": [
    "DEMO",
    "AEC",
@@ -6449,7 +8363,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 9,
+  "score": 8,
   "flags": [
    "DEMO",
    "BLENDER",
@@ -6603,7 +8517,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 8,
+  "score": 7,
   "flags": [
    "DEMO",
    "AEC"
@@ -6763,7 +8677,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 8,
+  "score": 7,
   "flags": [
    "DEMO",
    "WEB"
@@ -6798,7 +8712,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 8,
+  "score": 7,
   "flags": [
    "DEMO",
    "WEB"
@@ -6831,7 +8745,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 8,
+  "score": 7,
   "flags": [
    "DEMO",
    "AI"
@@ -6867,7 +8781,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "AEC",
    "SKETCHUP"
@@ -6950,7 +8864,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "AEC",
    "INTEROP"
@@ -7017,7 +8931,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "COMFORT"
   ],
@@ -7204,7 +9118,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 6,
+  "score": 5,
   "flags": [
    "AEC",
    "AI"
@@ -7446,7 +9360,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 6,
+  "score": 5,
   "flags": [
    "BLENDER"
   ],
@@ -7487,7 +9401,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 6,
+  "score": 5,
   "flags": [
    "AEC",
    "WEB",
@@ -7516,7 +9430,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "SKETCHUP"
@@ -7545,7 +9459,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "SKETCHUP"
@@ -7602,7 +9516,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "AEC",
    "INTEROP",
@@ -7631,7 +9545,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC",
    "INTEROP"
@@ -7659,7 +9573,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "AEC",
    "INTEROP",
@@ -7695,7 +9609,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 7,
+  "score": 6,
   "flags": [
    "AEC",
    "REVIT"
@@ -7901,7 +9815,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC"
   ],
@@ -7936,7 +9850,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC"
   ],
@@ -8033,7 +9947,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AI"
   ],
@@ -8222,7 +10136,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC"
   ],
@@ -8265,7 +10179,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 8,
+  "score": 7,
   "flags": [
    "WEB",
    "SOLIDCRAFT"
@@ -8297,7 +10211,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC"
   ],
@@ -8332,7 +10246,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC"
   ],
@@ -8375,7 +10289,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AEC"
   ],
@@ -8412,7 +10326,7 @@
   "always_publish": false,
   "eco_min": null,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "AI"
   ],
@@ -8602,7 +10516,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "ENERGY"
   ],
@@ -8726,7 +10640,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "LCA"
   ],
@@ -8751,7 +10665,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 5,
+  "score": 4,
   "flags": [
    "COMFORT"
   ],
@@ -8776,7 +10690,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 4,
+  "score": 3,
   "flags": [
    "BLENDER"
   ],
@@ -8801,7 +10715,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 4,
+  "score": 3,
   "flags": [
    "ENERGY"
   ],
@@ -8826,7 +10740,7 @@
   "always_publish": false,
   "eco_min": 3,
   "relevant": true,
-  "score": 4,
+  "score": 3,
   "flags": [
    "COMFORT"
   ],
