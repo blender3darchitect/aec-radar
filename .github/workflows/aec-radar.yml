@@ -28,6 +28,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 radar.py
 
+      - name: Watch releases of tracked tools
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 release_watch.py
+
       - name: Save state
         run: |
           git config user.name "github-actions[bot]"
