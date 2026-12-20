@@ -1,5 +1,62 @@
 [
  {
+  "id": "mitcad/Mitcad@v0.94.0",
+  "repo": "mitcad/Mitcad",
+  "name": "MitCad",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.94.0",
+  "title": "MitCad 0.94.0: 2D drafting in the Drawing workspace with a command line, DXF and DWG files and plotting, Display States, Edit Form's Transform, true mirrored components, Simplify Spline, drawing text styles, colors and custom tables, a Tube primitive, and many Fillet, sheet metal, drawing and import fixes",
+  "url": "https://github.com/mitcad/Mitcad/releases/tag/v0.94.0",
+  "date": "2026-12-20T18:36:47Z",
+  "found_at": "2026-12-20T21:37:35Z",
+  "notes": "New\n- 2D drafting: every drawing has a 2D model space of its own on a Model\n  tab, with the sheets as its layouts, a Drafting tab and a command line\n  (typed commands, aliases, repeat, Undo, history); draw and modify\n  commands with live previews, object snaps, tracking, polar and ortho,\n  selection with grips, Quick Select and Select Similar; layers with\n  states, line types, line weights and a Properties palette; texts and\n  rich multiline texts, leaders, multileaders, tables, hatches and\n  gradients, blocks with attributes and dynamic blocks, regions,\n  images and PDF underlays, dimensions with dimension styles,\n  annotation scales, user coordinate systems, constraints, external\n  references with clipping and edit in place, and Purge, Audit and\n  Overkill.\n- 2D drafting files: File > Open of a .dxf or .dwg file opens its 2D\n  content and layouts as a drawing; a drawing is written as DXF (R2000 to\n  R2018) or DWG, with its layouts as sheets; Recover opens a damaged file\n  as far as it reads; Plot prints sheets on the system's printer or into\n  PDF and SVG with plot style tables and page setups; Plot to Sheet puts\n  the model space on a sheet; sketch curves copy into a drawing and back;\n  mitcad-cli converts and plots drawings.\n- View > Show by finer kinds and within one subassembly, and Display\n  States saved in the design and chosen for render shots, drawing views\n  and Export without applying them. (#1759)\n- Edit Form: Transform moves, turns and scales with axis arrows, rotation\n  rings and plane handles in one edit (#1746); a Display choice of Box or\n  Smooth shows the cage without the shaded body.\n- Mirror of Components makes a true mirrored component of an asymmetric\n  one (#1760), mirrored assemblies follow moves in their source, and\n  picking the active component says what to do instead. (#1762)\n- Sketch: Simplify Spline removes points within a tolerance (#1373);\n  Midpoint takes three points and holds the third halfway (#1775); a\n  joint separates again by deleting its Coincident or with Split at\n  Point; Edit Text has Line Spacing, Width Scale, Frame Margin and Fit\n  to Frame; the Sketch Palette has a \"…\" menu for each group's other\n  commands (#1756) and folding sections in the Floating layout.\n- Drawings: Bold, Italic and Underline text styles and a Custom Table\n  tool (#1721); a color for notes, symbols, balloons, tables and texts,\n  and a text color apart from the lines (#1773); several selected views\n  and annotations edited at once in the drawing panel (#1749); a\n  dimension with one arrow and extension line hidden (#1748); Drawing\n  Dimension's Tangent Near and Far and Parallel or Perpendicular types,\n  the D key, a middle click to finish and a direction menu (#1771);\n  table formats kept in the sheet template (#1780); a long Bill of\n  Materials split into side-by-side blocks, tables snapped and docked to\n  the frame and the title block, a thread's end line as a pick, and\n  snaps, notes, balloons and dimensions on geometry drawn on the sheet.\n- Measure: a Main Distance of Minimum, Axis or Maximum for round pairs\n  (#1761), Make Parameter of those distances and of the Flat Pattern and\n  face set rows. (#1772)\n- Move/Copy: Point to Point takes edge midpoints, planar face centers and\n  the middle of what moves, also of a Rigid Group. (#1752)\n- Build: profiles along sketch lines as one frame, one component and one\n  timeline group, swapped as one (#1765); Custom Sketch Profile uses a\n  sketch's region as the member's section. (#1807)\n- Construct: Axis Parallel Through Point; straight curve features as\n  lines, and points, sketch circles and a Y Axis for Coordinate System;\n  sketches on a coordinate system's XZ and YZ planes.\n- Tube primitive beside Cylinder, with Outer Diameter, Inner Diameter\n  and Height.\n- Patterns: Rectangular Pattern's Size per Step can scale copies in the\n  pattern plane only (#1790); scaled copies of holes, tapped, press-fit\n  and nut-pocket holes keep their depth and list their own thread",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK"
+  ]
+ },
+ {
+  "id": "jasonsutter87/rendercraft@v0.3.0",
+  "repo": "jasonsutter87/rendercraft",
+  "name": "RenderCraft",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v0.3.0",
+  "title": "RenderCraft 0.3.0",
+  "url": "https://github.com/jasonsutter87/rendercraft/releases/tag/v0.3.0",
+  "date": "2026-12-20T19:02:32Z",
+  "found_at": "2026-12-20T21:37:35Z",
+  "notes": "RenderCraft 0.3.0 — materials you can click and change, finishing controls, water, sky and weather, shareable 360° panoramas, and a menu bar.\n\n### New\n- **Materials you can click and change.** Pick a surface in the picture, or from the new **Materials** list beside **Lights**, and make it matte or glossy, metal, see-through like glass or water, a colour of your own, or set it to glow. Each can be renamed, and it's remembered per model on your computer — the model's own file is left alone.\n- **Look controls to finish a picture**, in a new **Look** section of the Scene panel: **Warmth** to cool or warm it, **Contrast** to flatten or add punch, and a gentle **Bloom** that glows off the bright spots — windows, lamps, candles. Nothing is baked into the scene; set a slider to the middle and the picture is exactly as it was.\n- **Water.** Turn any flat surface — a pool, a pond, a lake — into water from the **Materials** panel: a **Water** switch makes it see-through and reflective, and a **Ripples** slider takes it from still to choppy. The colour tints its depth, and in a film the ripples drift, so reflections move.\n- **Sky and weather**, in a new **Weather** section of the Scene panel: **Clear**, **A few clouds**, **Cloudy** or **Overcast**. The sky and the light in the scene both change to match — clear brings crisp warm sun and sharp shadows, overcast a soft flat grey with no harsh shadows — and the clouds drift in a film.\n- **A 360 panorama you can share.** **Save 360° panorama** from where the camera stands writes a single web page — the picture is inside it, so there's nothing to fetch — that you open to look all the way around by dragging, by moving a phone, or in a VR headset. No account, just a file.\n\n- **A menu bar**: **File**, **View** and **Help**, plus the usual **RenderCraft** and **Window** menus on a Mac. Open, save a picture, video or 360° panorama, put the panels back, make everything bigger or smaller, check for updates, or report a problem, with the keys you'd expect (⌘O, ⌘S, ⇧⌘S, ⌘+, ⌘−, ⌘0; Ctrl on Windows and Linux). It's the system's own menu on macOS and Windows.\n- **You can see the picture being made**: while the realistic view is still getting better after you stop moving, a **Rendering 42%** sign with a spinner sits in the corner of the picture, and goes when it's done. (#53)\n\n### Changed\n- On Windows, updating from inside the app now brings the files that come with RenderCraft too, not only `RenderCraft.exe`.\n- **Check for updates** says so when you already have the newest version.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ]
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612202040",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612202040",
+  "title": "bonsai-0.9.1-alpha2612202040 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612202040",
+  "date": "2026-12-20T20:40:02Z",
+  "found_at": "2026-12-20T21:37:35Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "0.9.1",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ]
+ },
+ {
   "id": "NakaSato/sketcraft@1e989de",
   "repo": "NakaSato/sketcraft",
   "name": "sketcraft",
