@@ -1,0 +1,491 @@
+{
+  "ignore_tag_patterns": [
+    "-nightly",
+    "^weekly-",
+    "-rc",
+    "-beta",
+    "-alpha\\.",
+    "-pre"
+  ],
+  "repos": [
+    {
+      "repo": "FreeCAD/FreeCAD",
+      "name": "FreeCAD",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "26.3",
+      "status": "active",
+      "note": "ignore weekly-* tags"
+    },
+    {
+      "repo": "IfcOpenShell/IfcOpenShell",
+      "name": "Bonsai (BonsaiBIM)",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": "0.9.1",
+      "status": "workshop",
+      "note": "Bonsai releases come from this repo"
+    },
+    {
+      "repo": "OpeningDesign/bonsaiPR",
+      "name": "bonsaiPR Frankenstein",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": "v0.9.0-alpha2611292117",
+      "status": "workshop",
+      "note": "daily alpha builds: only flag big jumps"
+    },
+    {
+      "repo": "modelllogik/bonsai-btk",
+      "name": "BTK Tools for Bonsai",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active"
+    },
+    {
+      "repo": "ingelibre/ingetrazo",
+      "name": "IngeTrazo",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.6.6",
+      "status": "workshop"
+    },
+    {
+      "repo": "seghier/IngeTrazoNodeEditor",
+      "name": "IngeTrazo Node Editor",
+      "kind": "ingetrazo-ext",
+      "track": "releases",
+      "last_covered": null,
+      "status": "workshop",
+      "note": "workshop outlines done 2026-11-28"
+    },
+    {
+      "repo": "tangency-labs/solidcraft",
+      "name": "SolidCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.66.0",
+      "status": "workshop",
+      "note": "workshops pinned 0.51.x; ignore -nightly tags"
+    },
+    {
+      "repo": "TomasDJo/solidcraft-woodwork",
+      "name": "SolidCraft Woodwork plugin",
+      "kind": "solidcraft-plugin",
+      "track": "releases",
+      "last_covered": null,
+      "status": "workshop"
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "name": "CADCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.22.1",
+      "status": "active",
+      "note": "ignore -nightly tags"
+    },
+    {
+      "repo": "storytold/photocraft",
+      "name": "PhotoCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.23.1",
+      "status": "workshop",
+      "note": "ignore -nightly tags"
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "name": "FilmCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.21.0",
+      "status": "active",
+      "note": "ignore -nightly tags"
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "name": "EffectCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.26.0",
+      "status": "active"
+    },
+    {
+      "repo": "storytold/texturecraft",
+      "name": "TextureCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active",
+      "note": "ignore -nightly tags"
+    },
+    {
+      "repo": "storytold/materialcraft",
+      "name": "MaterialCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "workshop",
+      "note": "workshop planned"
+    },
+    {
+      "repo": "getcadcraft/detailcraft",
+      "name": "DetailCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "0.14.2",
+      "status": "active",
+      "note": "check: newest tag here is v0.6.0, but the last outline says 0.14.2"
+    },
+    {
+      "repo": "IPedrax/BIMCraft",
+      "name": "BIMCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "workshop",
+      "note": "v1.0.0-pre.1 tagged"
+    },
+    {
+      "repo": "francisreboucas/constructcad",
+      "name": "ConstructCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.16.0",
+      "status": "workshop",
+      "note": "renamed: OPML feed uses constructcad, page uses constructcraft"
+    },
+    {
+      "repo": "chopinregis/CreaBIM",
+      "name": "CreaBIM",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v1.2.1",
+      "status": "workshop"
+    },
+    {
+      "repo": "Sisyphus22/ModelDesk-BIM",
+      "name": "ModelDesk BIM",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v1.4.1",
+      "status": "active"
+    },
+    {
+      "repo": "Ciuntuc-BIM-Studio/lapin",
+      "name": "Lapin",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.1.2322",
+      "status": "workshop"
+    },
+    {
+      "repo": "engdennylsonsantos-cloud/Hestia",
+      "name": "Hestia",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.2.9",
+      "status": "active"
+    },
+    {
+      "repo": "HakanSeven12/OpenCADStudio",
+      "name": "Open CAD Studio",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v2026.49",
+      "status": "workshop"
+    },
+    {
+      "repo": "laurent512/opencalque",
+      "name": "OpenCalque",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v2.2.0",
+      "status": "active"
+    },
+    {
+      "repo": "OpenAEC-Foundation/open-bim-studio",
+      "name": "Open BIM Studio",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v2026.51.0",
+      "status": "active"
+    },
+    {
+      "repo": "OpenAEC-Foundation/open-pdf-studio",
+      "name": "Open PDF Studio",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "workshop",
+      "note": "releases several times a week: only flag big changes"
+    },
+    {
+      "repo": "jasonsutter87/sketchcraft",
+      "name": "SketchCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.3.23",
+      "status": "active"
+    },
+    {
+      "repo": "jasonsutter87/rendercraft",
+      "name": "RenderCraft",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "chisomobanzi/Serpentine3D",
+      "name": "Serpentine3D",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active"
+    },
+    {
+      "repo": "materializr-cad/materializr",
+      "name": "Materializr",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active",
+      "note": "ignore -beta tags"
+    },
+    {
+      "repo": "datadrivenconstruction/OpenConstructionDesign",
+      "name": "OpenConstructionDesign",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v1.4.1",
+      "status": "active"
+    },
+    {
+      "repo": "mitcad/Mitcad",
+      "name": "MitCad",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active",
+      "note": "ignore -rc tags"
+    },
+    {
+      "repo": "tracedraw/tracedraw",
+      "name": "TraceDraw",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active"
+    },
+    {
+      "repo": "DrunkOnJava/rvt-rs",
+      "name": "rvt-rs",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active"
+    },
+    {
+      "repo": "wrong-nebula/jolteon",
+      "name": "Jolteon",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active"
+    },
+    {
+      "repo": "ChanMeng666/archlang",
+      "name": "ArchLang",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v1.74.1",
+      "status": "active"
+    },
+    {
+      "repo": "jub0t/concat",
+      "name": "Concat",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": "v0.2.14",
+      "status": "active"
+    },
+    {
+      "repo": "Impressivetravel/wanderer-cad",
+      "name": "Wanderer CAD",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": "v2.96.132",
+      "status": "workshop",
+      "note": "workshop pinned 2.96.131"
+    },
+    {
+      "repo": "cekuhnen/blender-nurbs",
+      "name": "NURBS Proto",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": "v0.17.0",
+      "status": "workshop",
+      "note": "workshop pinned 0.13"
+    },
+    {
+      "repo": "Eterea/etr_curves_toolkit",
+      "name": "ETR Curves Toolkit",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": "v0.27.0",
+      "status": "workshop"
+    },
+    {
+      "repo": "ymtec90/IsoSketch-3D",
+      "name": "IsoSketch 3D",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": "v1.1.1",
+      "status": "active"
+    },
+    {
+      "repo": "gromovsky84/CAD-Workbench",
+      "name": "CAD Workbench",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": "0.4.27",
+      "status": "active"
+    },
+    {
+      "repo": "andriitech/blender-woodwork",
+      "name": "Woodwork for Blender",
+      "kind": "blender-addon",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active"
+    },
+    {
+      "repo": "nyrosmith/freecad-nyroui",
+      "name": "Nyro UI",
+      "kind": "freecad-addon",
+      "track": "releases",
+      "last_covered": null,
+      "status": "active"
+    },
+    {
+      "repo": "chuongmep/bim-skills",
+      "name": "bim-skills",
+      "kind": "agent-skills",
+      "track": "releases",
+      "last_covered": "v0.10.1",
+      "status": "active"
+    },
+    {
+      "repo": "malandereideen/solidnode",
+      "name": "solidnode",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "Sandflow-ai/sand3d",
+      "name": "sand3d",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "arqomes/ArqSynth_BIM",
+      "name": "ArqSynth BIM",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "hew3d/hew",
+      "name": "hew",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch",
+      "note": "ignore -pre tags"
+    },
+    {
+      "repo": "GrillerGeek/story-stick",
+      "name": "story-stick",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "ootaviopaz/BrasBim",
+      "name": "BrasBim",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "anisiogoulart72/arkitetus",
+      "name": "arkitetus",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "sawhorse3d/sawhorse",
+      "name": "sawhorse",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch",
+      "note": "alpha tags only"
+    },
+    {
+      "repo": "bader-a-tech/joinwright",
+      "name": "joinwright",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "maercioviana/ArchBIM",
+      "name": "ArchBIM",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch",
+      "note": "tags are archbim-x.y.z"
+    },
+    {
+      "repo": "flatlogic/cadground",
+      "name": "cadground",
+      "kind": "app",
+      "track": "releases",
+      "last_covered": null,
+      "status": "watch"
+    },
+    {
+      "repo": "hamzah1985/sketchup-adapter",
+      "name": "sketchup-adapter",
+      "kind": "sketchup-plugin",
+      "track": "commits",
+      "last_covered": null,
+      "status": "watch",
+      "note": "no tags: track commits"
+    },
+    {
+      "repo": "NakaSato/sketcraft",
+      "name": "sketcraft",
+      "kind": "app",
+      "track": "commits",
+      "last_covered": null,
+      "status": "watch",
+      "note": "no tags: track commits"
+    }
+  ]
+}
