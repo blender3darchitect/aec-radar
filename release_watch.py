@@ -67,8 +67,8 @@ def http_json(url):
 
 
 def norm(v):
-    """'v0.1.2322' and '0.1.2322' compare equal."""
-    return (v or "").strip().lower().lstrip("v")
+    """'v0.1.2322', '0.1.2322' and 'detailcraft-v0.1.2322' compare equal."""
+    return re.sub(r"^[^\d]*", "", (v or "").strip().lower())
 
 
 def ignored(tag, patterns):
@@ -87,18 +87,22 @@ def releases_for(entry, patterns):
         return [{"tag": c["sha"][:7], "name": msg.splitlines()[0][:100], "date": c["commit"]["committer"]["date"],
                  "url": c["html_url"], "notes": msg, "prerelease": False}]
     data = http_json(f"https://api.github.com/repos/{repo}/releases?per_page=30")
+    prefix = entry.get("tag_prefix", "")
     out = []
     for r in data or []:
-        if r.get("draft") or ignored(r["tag_name"], patterns):
+        if r.get("draft") or ignored(r["tag_name"], patterns) or not r["tag_name"].startswith(prefix):
             continue
         out.append({"tag": r["tag_name"], "name": r.get("name") or r["tag_name"],
                     "date": r.get("published_at") or r.get("created_at"), "url": r["html_url"],
                     "notes": r.get("body") or "", "prerelease": bool(r.get("prerelease"))})
+    # Drop pre-releases when the repo also ships stable ones (unless it only ships alphas on purpose).
+    if not entry.get("include_prerelease") and any(not r["prerelease"] for r in out):
+        out = [r for r in out if not r["prerelease"]]
     if not out and data == []:
         # Repo with tags but no GitHub releases: fall back to tags (no notes, no dates).
         tags = http_json(f"https://api.github.com/repos/{repo}/tags?per_page=30") or []
         for t in tags:
-            if not ignored(t["name"], patterns):
+            if not ignored(t["name"], patterns) and t["name"].startswith(prefix):
                 out.append({"tag": t["name"], "name": t["name"], "date": iso(NOW),
                             "url": f"https://github.com/{repo}/releases/tag/{t['name']}",
                             "notes": "", "prerelease": False})
@@ -116,7 +120,8 @@ def behind(rels, last_covered):
 
 
 def make_item(entry, rel, n_behind):
-    flags = ["UPDATE" if entry.get("last_covered") else "FIRST LOOK"]
+    covered = entry.get("last_covered") or entry.get("covered")
+    flags = ["UPDATE" if covered else "FIRST LOOK"]
     if entry.get("status") == "workshop":
         flags.append("WORKSHOP")
     if entry.get("status") == "watch":
@@ -131,14 +136,14 @@ def make_item(entry, rel, n_behind):
         "status": entry.get("status", "active"), "tag": rel["tag"], "title": rel["name"],
         "url": rel["url"], "date": rel["date"] or iso(NOW), "found_at": iso(NOW),
         "notes": rel["notes"][:NOTES_CHARS], "last_covered": entry.get("last_covered"),
-        "behind": n_behind, "flags": flags,
+        "behind": n_behind, "flags": flags, "covered": bool(covered),
     }
 
 
 def entry_title(it):
     tags = "".join(f"[{f}]" for f in it["flags"])
     covered = f" (covered {it['last_covered']}" + (f", {it['behind']} behind" if it["behind"] else "") + ")" \
-        if it["last_covered"] else ""
+        if it["last_covered"] else (" (covered, version not recorded)" if it.get("covered") else "")
     return f"{tags} {it['name']} {it['tag']}{covered}"
 
 
@@ -191,6 +196,8 @@ def main():
     patterns = watch.get("ignore_tag_patterns", [])
     seen = load_json(SEEN_PATH, {})
     items = load_json(ITEMS_PATH, [])
+    # Drop entries a newer filter rule would have skipped (nightlies, test builds...).
+    items = [it for it in items if not ignored(it["tag"], patterns)]
     known = {it["id"] for it in items}
     new = 0
 
@@ -209,12 +216,12 @@ def main():
             # and nothing if that is the version already covered.
             fresh = [] if n_behind == 0 else rels[:1]
         else:
-            fresh = []
-            for r in rels:
-                if norm(r["tag"]) == norm(last_seen):
-                    break
-                fresh.append(r)
-            fresh = fresh[:5]  # cap if the last seen tag was deleted
+            tags = [norm(r["tag"]) for r in rels]
+            if norm(last_seen) in tags:
+                fresh = rels[:tags.index(norm(last_seen))][:5]
+            else:
+                # Last seen tag is gone or now filtered out: just take the latest.
+                fresh = rels[:1]
         for r in reversed(fresh):
             idx = rels.index(r)
             it = make_item(entry, r, None if n_behind is None else max(n_behind - idx, 0))
