@@ -1,5 +1,45 @@
 [
  {
+  "id": "laurent512/opencalque@v2.27.0",
+  "repo": "laurent512/opencalque",
+  "name": "OpenCalque",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.27.0",
+  "title": "OpenCalque 2.27.0",
+  "url": "https://github.com/laurent512/opencalque/releases/tag/v2.27.0",
+  "date": "2026-12-21T13:09:04Z",
+  "found_at": "2026-12-21T15:07:55Z",
+  "notes": "### New\n- The floating toolbar can be put away by the arrow at its end, and brought back by the arrow left in its place or by View › Show toolbar. It stays put away until brought back.\n- **Railing**, in the list of the Wall button: a solid balustrade along a balcony, a terrace or a stair, drawn corner by corner as walls are, 5 cm thick and 1.10 m high unless set otherwise, of a material of its own. It stops flat against the walls it meets without joining them, closes no room and is left out of the walls in tables of quantities. Versions before this one open a drawing with railings as ordinary walls.\n- The Assistant shows what the model thinks before it answers or acts, folded to one line above its reply that shows its latest words while it thinks; click it to read it all. This works with Claude and with the models of Ollama and other services that give their reasoning (DeepSeek, Qwen, gpt-oss…).\n\n### Improved\n- Replies of models served by Ollama or another OpenAI-compatible service now appear as they are written.\n\n### Fixed\n- The floating toolbar stays whole when the panels on both sides are widened or the window is narrow: it is no wider than the drawing area, and its tools wrap onto another row instead of running under the panels, where they could not be reached. The bar over it, with the sizes of a shape being drawn, stays above it.\n",
+  "last_covered": "v2.2.0",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612211105",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612211105",
+  "title": "bonsai-0.9.1-alpha2612211105 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612211105",
+  "date": "2026-12-21T11:05:20Z",
+  "found_at": "2026-12-21T15:07:55Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
   "id": "HakanSeven12/OpenCADStudio@v2026.52",
   "repo": "HakanSeven12/OpenCADStudio",
   "name": "Open CAD Studio",
