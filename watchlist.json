@@ -1,11 +1,15 @@
 {
   "ignore_tag_patterns": [
     "-nightly",
+    "^nightly$",
     "^weekly-",
     "-rc",
     "-beta",
     "-alpha\\.",
-    "-pre"
+    "-pre",
+    "-test",
+    "-web\\.",
+    "armv7"
   ],
   "repos": [
     {
@@ -22,9 +26,11 @@
       "name": "Bonsai (BonsaiBIM)",
       "kind": "blender-addon",
       "track": "releases",
-      "last_covered": "0.9.1",
+      "last_covered": "bonsai-0.9.1-alpha2611232324",
       "status": "workshop",
-      "note": "Bonsai releases come from this repo"
+      "note": "Bonsai tags are bonsai-*; alpha builds are its normal releases",
+      "tag_prefix": "bonsai-",
+      "include_prerelease": true
     },
     {
       "repo": "OpeningDesign/bonsaiPR",
@@ -33,7 +39,8 @@
       "track": "releases",
       "last_covered": "v0.9.0-alpha2611292117",
       "status": "workshop",
-      "note": "daily alpha builds: only flag big jumps"
+      "note": "daily alpha builds: only flag big jumps",
+      "include_prerelease": true
     },
     {
       "repo": "modelllogik/bonsai-btk",
@@ -41,7 +48,8 @@
       "kind": "blender-addon",
       "track": "releases",
       "last_covered": null,
-      "status": "active"
+      "status": "active",
+      "covered": true
     },
     {
       "repo": "ingelibre/ingetrazo",
@@ -58,7 +66,8 @@
       "track": "releases",
       "last_covered": null,
       "status": "workshop",
-      "note": "workshop outlines done 2026-11-28"
+      "note": "workshop outlines done 2026-11-28",
+      "covered": true
     },
     {
       "repo": "tangency-labs/solidcraft",
@@ -75,7 +84,8 @@
       "kind": "solidcraft-plugin",
       "track": "releases",
       "last_covered": null,
-      "status": "workshop"
+      "status": "workshop",
+      "covered": true
     },
     {
       "repo": "storytold/cadcraft",
@@ -119,7 +129,8 @@
       "track": "releases",
       "last_covered": null,
       "status": "active",
-      "note": "ignore -nightly tags"
+      "note": "ignore -nightly tags",
+      "covered": true
     },
     {
       "repo": "storytold/materialcraft",
@@ -128,16 +139,16 @@
       "track": "releases",
       "last_covered": null,
       "status": "workshop",
-      "note": "workshop planned"
+      "note": "workshop planned",
+      "covered": true
     },
     {
       "repo": "getcadcraft/detailcraft",
       "name": "DetailCraft",
       "kind": "app",
       "track": "releases",
-      "last_covered": "0.14.2",
-      "status": "active",
-      "note": "check: newest tag here is v0.6.0, but the last outline says 0.14.2"
+      "last_covered": "detailcraft-v0.14.2",
+      "status": "active"
     },
     {
       "repo": "IPedrax/BIMCraft",
@@ -146,7 +157,8 @@
       "track": "releases",
       "last_covered": null,
       "status": "workshop",
-      "note": "v1.0.0-pre.1 tagged"
+      "note": "v1.0.0-pre.1 tagged",
+      "covered": true
     },
     {
       "repo": "francisreboucas/constructcad",
@@ -220,7 +232,8 @@
       "track": "releases",
       "last_covered": null,
       "status": "workshop",
-      "note": "releases several times a week: only flag big changes"
+      "note": "releases several times a week: only flag big changes",
+      "covered": true
     },
     {
       "repo": "jasonsutter87/sketchcraft",
@@ -244,7 +257,8 @@
       "kind": "app",
       "track": "releases",
       "last_covered": null,
-      "status": "active"
+      "status": "active",
+      "covered": true
     },
     {
       "repo": "materializr-cad/materializr",
@@ -253,7 +267,8 @@
       "track": "releases",
       "last_covered": null,
       "status": "active",
-      "note": "ignore -beta tags"
+      "note": "ignore -beta tags",
+      "covered": true
     },
     {
       "repo": "datadrivenconstruction/OpenConstructionDesign",
@@ -270,7 +285,8 @@
       "track": "releases",
       "last_covered": null,
       "status": "active",
-      "note": "ignore -rc tags"
+      "note": "ignore -rc tags",
+      "covered": true
     },
     {
       "repo": "tracedraw/tracedraw",
@@ -278,7 +294,8 @@
       "kind": "app",
       "track": "releases",
       "last_covered": null,
-      "status": "active"
+      "status": "active",
+      "covered": true
     },
     {
       "repo": "DrunkOnJava/rvt-rs",
@@ -286,7 +303,8 @@
       "kind": "app",
       "track": "releases",
       "last_covered": null,
-      "status": "active"
+      "status": "active",
+      "covered": true
     },
     {
       "repo": "wrong-nebula/jolteon",
@@ -294,7 +312,8 @@
       "kind": "app",
       "track": "releases",
       "last_covered": null,
-      "status": "active"
+      "status": "active",
+      "covered": true
     },
     {
       "repo": "ChanMeng666/archlang",
