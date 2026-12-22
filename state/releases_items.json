@@ -1,5 +1,141 @@
 [
  {
+  "id": "ChanMeng666/archlang@v1.75.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.75.0",
+  "title": "v1.75.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.75.0",
+  "date": "2026-12-22T13:46:54Z",
+  "found_at": "2026-12-22T14:00:50Z",
+  "notes": "A roof can now declare its pitch, and the plan reads it: roof planes and linings, `roof_window`, clear-height and WoFlV figures under a slope, and the 3D preview's pitched roofs. Also new are `floor boards`, `slide both`, eighteen diagnostic codes and a GitHub Action.\n\nRead these before you upgrade; each has its entry below. DXF files from the CLI and the playground gain a layer. Some plans get new warnings, so `--strict` can fail where it passed. `compile()` refuses a few constructed plans with `E_DRAWING_LIMIT`. `archlang reroll` exits 2 on a plan with errors, and an output path that is a symbolic link is refused. No diagnostic code was removed.\n\n### Added\n\n- DXF files from the CLI and the playground now carry one closed `LWPOLYLINE` per room on the new non-plotting layer `A-AREA` (card RM9.47), so a CAD program can measure each room's centreline area. Curves are DXF bulges, and each outline's `ARCHLANG` XDATA holds the room's id and label. If the measurement passes its work limit, the layer is left out. In the library it is opt-in: `toDxf(scene, { roomAreas: true })`, on a scene from `compile` or `toScene`; `toDxf(scene)` adds no room outlines.\n- `archlang describe --facts quantities --json` gives each room's net floor boundary as `net_floor_rings` (card RM9.192): closed lists of directed lines and arcs in mm, clockwise around floor and counterclockwise around holes. When they cannot be given, `net_floor_rings_omitted` says why: `net-area`, `budget` or `inconsistent`. In the library, ask with `describe(source, { facts: [\"quantities\"], netFloorRings: true })`; without the option the result has neither key.\n- `<arch-plan credit>` (`@chanmeng666/arch-plan` 0.1.4, card EMB.4) adds a small \"Drawn with ArchLang\" link under the drawing. It is off unless the attribute is present. In the playground, Share → Export → Image to share previews a PNG with the line \"Drawn with ArchLang · archlang.uk\", which you can turn off before saving. Every other export stays unbranded.\n- The playground's 3D view gains three tools. Walk goes through the building at eye level, stairs included, with a map and room navigation. Inspect selects, measures and sections the preview, and links its checks to the source. Present sets daylight, opens doors, saves views, plays tours and captures images or video.\n- The list of packages and tools built on ArchLang now includes the community tool `hausverwaltung` by gerontec (#1985): property and facility management that attaches ArchLang's exported PDF, SVG, PNG and DXF files to flats and properties as links, without reading what is in them. It is in the README, the docs site's /extend page, `llms.txt` and `https://archlang.uk/community.json`, all written by `npm run gen:doors` from `site-shared/community.json`, marked independent and not reviewed, and listed without a picture.\n- Lint warning `W_ROOF_CONFLICT` names two roofs that give different heights over the same wall ring or outline. It points to the second roof and explains how their ceiling linings affect clear heights on that storey.\n- `lint` warns with `W_STAIR_NO_TRANSFER` when walls cut off the walk between straight flights on an intermediate floor, even when the room graph reaches both. The check allows passage under the high end of the next flight and through every wall a door or opening cuts. It leaves out walls below 2,100 mm.\n- The [extension guide](https://archlang.uk/extend#check-a-tarball-before-use) shows how to check a local ArchLang tarball offline, from installation through removal.\n- The [local extension preview](https://archlang.uk/extend#preview-a-local-edit) example marks failed reads and compiles in the SVG and keeps late runs from overwriting newer previews.\n- The [author check](https://archlang.uk/extend#check-your-element) compares an extension's declared hooks with observations from sample plans, including SVG and DXF geometry.\n\n- The [strict TypeScript example](https://archlang.uk/extend#write-the-desk-in-strict-typescript) checks a ",
+  "last_covered": "v1.74.1",
+  "behind": 1,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "mitcad/Mitcad@v0.95.0",
+  "repo": "mitcad/Mitcad",
+  "name": "MitCad",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.95.0",
+  "title": "MitCad 0.95.0 fixes more than 30 reported faults. Its largest additions",
+  "url": "https://github.com/mitcad/Mitcad/releases/tag/v0.95.0",
+  "date": "2026-12-22T08:54:23Z",
+  "found_at": "2026-12-22T14:00:50Z",
+  "notes": "sketches, recognition of modeled threads and Bump Bending for sheet metal.\n\nNew\n- Dependencies… in the Browser, Timeline and view menus lists a design\n  object's parents and children with the reason for each link, and What\n  If shows what a change would affect. (#1809)\n- Sketch repair for imported outlines: Join Open Ends, Close with a\n  Line, Remove Duplicates, Merge Regions, Fit to Lines and Arcs, Check\n  Sketch and Clean Up, in a Repair submenu of the sketch context menu\n  (#1280); Show Open Ends in the Sketch Palette marks every open\n  profile end. (#1810)\n- Recognize Threads finds modeled threads, for example in STEP files,\n  and converts the chosen ones into cosmetic threads.\n- Sheet Parts: Bump Bending makes a bend or a sketched turn as a row of\n  small parallel bends from a target bend and the tooling's limits.\n  (#1830)\n- Keep Appearances in Combine keeps the tools' looks on the faces they\n  leave, and the same for Split Body, Boundary Fill, Stitch, Replace\n  Face, Pocket Insert and the joins of Extrude and the other operation\n  features, textures included in the preview. (#1795)\n- Appearance: Faces can take a Timeline feature, and the appearance\n  follows that feature's current faces, also through Discard History.\n  (#1794)\n- Joint: origins on a face's corner, an edge's middle or a circle's\n  center, aimed along the face's normal; offsets measured from faces and\n  set by a drag's snap, kept when the snap is at a distance; offset\n  arrows in the axis colors; Type, Slide Along and Animate as rows of\n  icon buttons. (#1154)\n- Insert Block takes a block from the design's list or from a DXF, DWG\n  or MitCad file.\n- A Drawing Only design preset: a design of drawings that shows an\n  assembly's views and parts list and draws its sheets again when the\n  assembly is saved.\n- Solid Extrude can travel along a picked direction. (#1797)\n- Mesh Section: an Extent of Whole Mesh spreads the sections from the\n  mesh's bottom to its top. (#1710)\n- Preferences › Sketch can hide the construction geometry of finished\n  sketches (#1835); Preferences › Display: Ignore body appearances in\n  wireframe styles draws such bodies with the body edge color. (#1819)\n- Add Annotation… puts a note on a sketch's curve or point, also on\n  construction geometry and in 3D sketches, from the toolbar or the\n  open sketch's context menu. (#1811)\n- Printable Circle takes its Rotation while it is placed. (#1824)\n- Start page: Open Project shows the project's designs before one is\n  loaded and the first save offers the project's folder; New Folder… in\n  the project view.\n- Model Space View: a Show Frame check box for the view's frame (a\n  hidden frame is left out of the sheet, prints, PDF and SVG).\n- Threads: the G 2 3/8 pipe size. (#1204)\n- A body of the open design can stand for the orientation cube.\n\nImproved\n- Lofted Flange and Contour Roll: Sheet Cut Across Bends on a flange's\n  folds and a roll's arcs, cut square to the sheet; Corner Round and\n  Corner Chamfer picked directly on their corners; Fillet and Chamfer at\n  their corners; the Flat Pattern laid in the plane of the picked Fixed\n  Face; and a roll joined to a sheet's edge cut together with the sheet.\n  (#1720)\n- Build: a profile frame's Corners are edited as one with their\n  warnings in the panel, and the previews show the cut ends. (#1841)\n- Command panel: the picks a warning or error is about are marked and\n  counted on the selection chip, a found-again warning says what it\n  means and what to do, and Affected components rows give their\n  reasons in plain words. (#1842)\n- Insert SVG: a square handle at the drawing's middle moves it. (#1843)\n- Sketch: the context menu of a lone line or dimension holds only what\n  applies to it (#1812, #1815); hovering a constraint symbol highlights\n  its geometry. (#1821)\n- History list: sketch step previews show above the list on hover and\n  selection. (#1829)\n- Edit Parameters and Edit Formula show a linked parameter's source\n  name when choosing and inspecting ",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "jasonsutter87/sketchcraft@v0.3.24",
+  "repo": "jasonsutter87/sketchcraft",
+  "name": "SketchCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.3.24",
+  "title": "SketchCraft v0.3.24 — The parity version",
+  "url": "https://github.com/jasonsutter87/sketchcraft/releases/tag/v0.3.24",
+  "date": "2026-12-22T05:23:40Z",
+  "found_at": "2026-12-22T14:00:50Z",
+  "notes": "\nThe parity version: send a model back to SketchUp or out to Google Earth, open STL, 3MF and glTF files,\ncut with several section planes at once, and draw text in any alphabet.\n\n### Added\n- **Save a copy for SketchUp.** File › Export › SketchUp (.skp) writes a SketchUp 2026 file with your groups,\n  components, tags, smooth edges, colours and textures, so a model edited here can go back to SketchUp. It is\n  experimental: before writing, it checks the model and, if anything would be lost, lists what, so keep your\n  SketchCraft project as the master copy. It always writes a new file and never replaces one. Thanks to rsiqueira.\n  (Refs #857)\n- **Export to Google Earth, 3D Studio and USD.** File › Export now writes `.kmz` for Google Earth (placed at the\n  model's location and turned to true north, when a location is set), `.3ds`, and `.usdz` (colours only, not yet\n  textures). (Refs #857)\n- **Open STL and 3MF files.** The two 3D-printing formats now come in through File › Open and Import, not only go out.\n  Binary and text STL both work; a file comes in as one component named after it, with flat neighbouring triangles\n  merged back into faces. STL carries no units, so it is read as millimetres. Thanks to ATechJake for the request.\n  (Refs #883)\n- **Open glTF and GLB files.** A self-contained `.gltf` or `.glb` scene opens, imports or drops in as an editable\n  component with its groups, colours, metal and roughness and embedded pictures, on the desktop and in the browser.\n  Moving (transform) animations come through too: they survive editing, saving the project and exporting again, and a\n  model can now be exported as a single `.gltf` file as well as `.glb`. The view shows the model at rest; skinned and\n  morphing animation isn't supported. Thanks to rsiqueira. (Refs #843, #885)\n- **Several section cuts at once.** Shift-, Ctrl- or ⌘-click a section plane in the Scenes panel's list of section\n  planes to add it to the cut, and the model shows only what is on the kept side of every active plane — a corner\n  cut-away, say. The cut fill is drawn for the first plane, and saved scenes, Layout views and 2D DXF export still use\n  that one plane. (Refs #858)\n- **A different material on the back of a face.** A face can carry one material on its front and another on its\n  back, as in SketchUp, and a SketchUp file painted that way now keeps both sides. The back shows its colour (not yet\n  its texture). Painting the back from the toolbar isn't in yet; a script can set it. (Refs #858)\n- **Text in any alphabet in your drawings.** Dimension labels, text, Layout sheets and PDFs now draw Cyrillic, Greek,\n  Arabic, Hebrew, Thai, Devanagari, Chinese, Japanese and Korean instead of empty boxes, with the fonts built into the\n  app so a drawing looks the same on every computer and in the browser. Letters are still placed left to right one at\n  a time, so Arabic and Hebrew read in typed order with unjoined letters, and Thai and Devanagari marks aren't moved\n  into place yet; rare Chinese characters and emoji still show a box. The app is about 1.6 MB larger. (Refs #854)\n- **Scenes remember your drawing axes.** Saving a scene keeps the custom axes you set, and showing it brings them back;\n  a scene saved with only a camera leaves the axes alone. (Refs #860)\n- **Smoother renders.** The path tracer now shades curved surfaces smoothly instead of showing their facets, the way\n  the view does, and renders the vertex colours of imported scans and meshes. Flat models render as before. (Refs #853)\n- **Install with Homebrew on a Mac.** `brew install --cask jasonsutter87/sketchcraft/sketchcraft` for the app, and\n  `brew install jasonsutter87/sketchcraft/sketchcraft-cli` for the command-line version (Apple silicon only). Both\n  update with each release. Thanks to vesavlad for the request. (Refs #878)\n- **File › Open Recent.** The desktop app lists your last 30 models under File › Open Recent, newest first, with\n  their folders to tell apart files of the same name, and t",
+  "last_covered": "v0.3.23",
+  "behind": 1,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "laurent512/opencalque@v2.28.0",
+  "repo": "laurent512/opencalque",
+  "name": "OpenCalque",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.28.0",
+  "title": "OpenCalque 2.28.0",
+  "url": "https://github.com/laurent512/opencalque/releases/tag/v2.28.0",
+  "date": "2026-12-22T11:59:20Z",
+  "found_at": "2026-12-22T14:00:50Z",
+  "notes": "### New\n- The Assistant's model button also sets how hard the models of Ollama and other OpenAI-compatible services think: a slider from Off to High under the list of models, or Auto to leave it to the service. The level chosen shows beside the model's name.\n- Railings come in two styles, chosen in the Railing tool's bar and, for a railing drawn, under Appearance in its Properties: **solid panel**, as before, or **glass panel**: a glass balustrade on metal posts with a handrail on top, drawn as glass on the plan, with its posts and handrail in elevations, and as a see-through panel with a metal handrail and posts in 3D. At a corner of glass railings the glass and the handrail are mitred, sharply at an acute corner, and one post stands at the corner; a post at a free end is flush with it.\n\n### Improved\n- Curved line and Spline are one tool, Curved line (`Shift+L`): two icons in its bar choose whether the curve goes through the points clicked or is pulled by them, as a spline. `Shift+B` no longer opens a tool of its own.\n- Scrolling up in the Assistant while a reply or the model's thinking is being written keeps your place instead of jumping back to the bottom.\n\n### Fixed\n- In the desktop app, the Assistant reaches Ollama and other OpenAI-compatible services again: since 2.27.0 every request failed, and Test connection said the service could not be reached.\n- A long line of the model's thinking no longer widens the Assistant panel.\n- The bar of sizes above the tools in the Railing tool (thickness, style, height, reference line) wraps inside a narrow drawing area as the toolbar does, instead of running under the panels at its sides, and its field names stay on one line.\n- Changing walls, doors or shapes on one level no longer moves the dimensions at the same coordinates on the other levels (or on other pages and components): each dimension now follows only what moves on its own plan.\n\n\n### Thanks\n- **@WeeZHnMin**, for fixing the Assistant's streamed requests in the desktop app, choosing how hard the model thinks, and keeping long thinking from moving the panel (#123); and for the glass railings in plan, elevations and 3D (#125), which they asked for in #124.\n- **@pedrohenriquebasilio**, for keeping dimensions following only the edits on their own level or page, with its tests and documentation (#127), which fixes #126.\n- The people who reported from the app that editing one floor moved the dimensions of the others (#115, #126).\n",
+  "last_covered": "v2.2.0",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "getcadcraft/detailcraft@detailcraft-v0.16.0",
+  "repo": "getcadcraft/detailcraft",
+  "name": "DetailCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "detailcraft-v0.16.0",
+  "title": "DetailCraft in CadCraft Studio 0.16.0",
+  "url": "https://github.com/getcadcraft/detailcraft/releases/tag/detailcraft-v0.16.0",
+  "date": "2026-12-22T00:55:29Z",
+  "found_at": "2026-12-22T14:00:50Z",
+  "notes": "DetailCraft 0.16 is part of the CadCraft family of eight apps, and this release is its browser edition: the app as plain files you can put on any web server. 0.16 follows 0.15.1. It is part of CadCraft Studio 0.16.0, the one desktop download for all eight apps: https://getcadcraft.com/download. You can also run it in the browser at https://getcadcraft.com/use/detailcraft.\n\n## New in 0.16\n\n- BimCraft and DetailCraft: a check of a pretensioned beam to ACI 318-19, its stresses at transfer and in service and its bending strength.\n- Foundation checks: a load can be a concrete or masonry wall, and the footing under it is checked per meter of wall.\n- A Corbels tab checks a concrete corbel to ACI 318-19: shear friction, the main tension steel, closed ties and bearing under the plate, with its section drawn to scale.\n- Settings > Global > View cube edge colors (Off, Soft, ...): the cube's edges take the axis colors of the 3D view.\n- Cut list: Splice pieces to buy fewer bars joins pieces in the shop, away from holes, copes and welded parts, and lists where each splice goes (off to start).\n- Drawings: sheets of field connection details, one of each kind of joint, with its site bolts and welds.\n- Marks stay once a drawing that shows them is issued; Keep all marks, in Bill of materials, keeps every one.\n- Anchor bolt plan: the diagonals that square the layout, in each bay and corner to corner.\n- DWG and DXF sheets can name their layers after the U.S. National CAD Standard.\n- Assembly drawings list the surface to paint for each part and in total.\n- Plans, elevations and assembly drawings keep marks, weld symbols and notes readable.\n- Spanish: a contributor's wording for the app and the Python notebook.\n\n### Fixed\n\n- The hole for a 2-1/2 in. anchor rod in the base plate table is 3-3/4 in. (AISC Design Guide 1, Table 2.3).\n- A splice warns when its web bolt columns are too close along the member.\n- Welded parts turned another way give their assembly its own mark.\n- A custom channel with no fillet writes its NC file.\n\n### In every app\n\n- Tour of the screen in every app.\n- Start-up time and memory are measured and limited for every app.\n- Assistant connection: pictures of the window and pressing controls by name.\n- Connect every assistant app in one line.\n- Add-on updates download only changed files.\n- Theme editor in Settings.\n- First start: choose a layout, then a short tour.\n- Start screen: Save list saves your recent files as a spreadsheet file, with name, folder, size, dates and your description.\n- Assistant suggestions that are still waiting are kept in this browser and offered again when the file is opened: Bring back or Discard.\n- Seven ready color themes (Pastel, two high contrast, Deep navy, Cool slate, Warm charcoal, Evergreen) to pick in Settings; a click puts one in use in every app, and Restore brings its colors back.\n- Documents can save a list of every file in the project folder as a spreadsheet file: folder, size, dates, revision, state, note, and for PartCraft files the number of steps or placed parts.\n- Settings > General > Interface size has a new last entry, Automatic: the bars, panels, dialogs and the touch toolbar take a size from what the display reports (90 % up to 1366 points wide, 100 %, 120 % from 2400, 130 % from 3200).\n- Report a problem says whether it is a problem, an idea or a question, and can attach the activity log and a copy of the open file in one zip; nothing is read or sent until Send, and both boxes start off.\n- The line under Interface size that says which size Automatic chose.\n\n## Thanks\n\nDetailCraft 0.16 includes work contributed by marcel1983 on GitHub (pull requests 18, 19, 21 and 47 to 56): field connection detail sheets, marks that stay once issued, shop splices in the cut list, anchor bolt diagonals, U.S. National CAD Standard layer names, paint area in part lists, readable marks and notes on drawings, the NC file of a custom channel and Spanish wording.\n\n## This download\n\n| File | Size | SHA-256",
+  "last_covered": "detailcraft-v0.14.2",
+  "behind": 3,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.69.1",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.69.1",
+  "title": "SolidCraft v0.69.1",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.69.1",
+  "date": "2026-12-22T01:20:32Z",
+  "found_at": "2026-12-22T14:00:50Z",
+  "notes": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/bherbruck/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/bherbruck/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.69.1 is listed below, and the\n[roadmap detail](https://github.com/bherbruck/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations. Designs from every earlier version open in this one.\n\n**Highlights**\n- Windows: opening a design shows the 3D view at once again, as in 0.68. 0.69.0 could sit on \"Preparing the 3D view...\" for seconds on a fast desktop and much longer on some laptops ([#36190](https://github.com/tangency-labs/solidcraft/pull/36190)).\n- Weld beads are drawn plain, in their own color, on every system for now. The Weld panel's \"Process texture\" switch does nothing yet in this version. The welds themselves and saved designs are unchanged ([#36190](https://github.com/tangency-labs/solidcraft/pull/36190)).\n- Welds: a butt weld on the end of a bent channel runs round its bends again, instead of being refused ([#35791](https://github.com/tangency-labs/solidcraft/pull/35791)).\n\n0.69.1 is 0.69.0 plus these fixes. Designs saved with 0.69.0 open in 0.69.1 as they were, and nothing in the file format changed.\n\n<details>\n<summary>Download and installation, compatibility and migration</summary>\n\n**New app ID.** The app ID is now `io.tangencylabs.solidcraft` (it was `ai.storyteller.solidcraft`): `flatpak update` offers to replace the old app, the\n`.deb`, `.rpm` and AppImage remove the old menu entry, and settings stay. On macOS the bundle ID\nchanged too, so macOS asks once more for the permissions it had granted.\n\n**Old names.** The zip container is the default save format. Want plain JSON? Use\n**File ▸ Save As JSON…** or `--save design.json`. Designs saved by earlier versions, including\n`.solvecraft` files, still open; the `solvecraft-cli` command, `SOLVECRAFT_*` variables and the\n`.solvecraft` file association are gone. Details:\n[compatibility notes](https://github.com/bherbruck/solidcraft/blob/main/docs/compatibility.md).\n\nDocumentation, the browser app and the Flatpak feed use the SolidCraft project Pages URLs.\n\n**Which file?**\n- **Windows:** install the `.msi`, or unzip the `-portable.zip` and run `solidcraft.exe`\n  (x64, x86 and arm64). IT admins: `solidcraft-0.69.1-windows-policy-templates.zip`\n  holds the Intune and Group Policy templates ([Managing SolidCraft in an organization](https://github.com/tangency-labs/solidcraft/blob/main/docs/book/src/guide/managed-deployment.md)).\n- **macOS 11+**: open the `.dmg` for your Mac (`-macos-aarch64` for Apple silicon, `-macos-x86_64` for\n  Intel) and drag `SolidCraft.app` onto Applications. The CLI is in `solidcraft-cli-0.69.1-macos-<arch>.zip`.\n  `-macos-universal.dmg` runs on both and is there for SolidCraft 0.56 and older to update from.\n- **Linux** (x86_64 and aarch64, glibc 2.35+): the `.AppImage` (`chmod +x`, then run it), the\n  `.deb` or `.rpm`, the `.flatpak` (`flatpak install --user <file>`), or the `.tar.gz`.\n  For Snap, download `solidcraft-0.69.1-linux-x86_64.snap` or `solidcraft-0.69.1-linux-aarch64.snap`\n  and run `sudo snap install --dangerous ./<file>` with that filename. Local Snap installs do not\n  update automatically ([installation instructions](https://docs.solidcraft.io/guide/getting-started.html#linux-snap)).\n- **FreeBSD:** `tar -xzf solidcraft-0.69.1-freebsd-x86_64.tar.gz --strip-components 1 -C /usr/local`.\n- **Web:** `solidcraft-web-0.69.1.zip` is a static site to host yourself.\n- `SHA256SUMS.txt`: `sha256sum -c SHA256SUMS.txt --ignore-missing`.\n- Files without a version in the name (`solidcraft-windows-x64.msi",
+  "last_covered": "v0.66.0",
+  "behind": 4,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612220841",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612220841",
+  "title": "bonsai-0.9.1-alpha2612220841 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612220841",
+  "date": "2026-12-22T08:41:22Z",
+  "found_at": "2026-12-22T14:00:50Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
   "id": "cekuhnen/blender-nurbs@v0.21.0",
   "repo": "cekuhnen/blender-nurbs",
   "name": "NURBS Proto",
