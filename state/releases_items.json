@@ -1,5 +1,45 @@
 [
  {
+  "id": "OpenAEC-Foundation/open-pdf-studio@v2026.52.2",
+  "repo": "OpenAEC-Foundation/open-pdf-studio",
+  "name": "Open PDF Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.52.2",
+  "title": "Open PDF Studio v2026.52.2",
+  "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/tag/v2026.52.2",
+  "date": "2026-12-22T20:27:07Z",
+  "found_at": "2026-12-22T23:06:40Z",
+  "notes": "### What's New in v2026.52.2\n\n**Item list and estimate**\n- Give measurements, count groups and tools an item with a code, description, unit and price. The new Estimate schedule adds up quantity and amount per item.\n- Add columns of your own: text, number, a choice list or a formula.\n- An item can consist of components, for example boards and studs for a wall, each with a formula for its quantity.\n- One markup can have a different price or description than its item; it gets a line of its own.\n- Exchange the list as CSV, with a preview of what changes.\n- Save a copy without prices to share a drawing without your amounts.\n\n**Quantities**\n- A schedule placed on the page is now visible in other PDF programs, and keeps its rows after reopening. It used to be an empty box there.\n- The Properties panel shows the right count group for a marker.\n\n**Measuring and drawing**\n- Ctrl+Z removes the last point while you draw a shape, and Ctrl+Y puts it back.\n- A dimension, area or perimeter keeps its new value when you save again after changing the scale. Files that were saved with the old value show the right one.\n- A moved area label stays where you put it.\n- A callout leader keeps its bend when you drag only the arrowhead.\n- More clouds made in other programs are shown, and grouped markups keep their own colour.\n- Lines from other programs that do not state a width are drawn with width 1 instead of as hairlines.\n\n**Opening files**\n- DWG, DXF, DWF, DWFx and EPUB files open from File Explorer with Open with, and from the command line.\n\n**Interface**\n- Selecting all in the font size field of Edit Text no longer jumps to the page text.\n- Number fields in the More menu of the ribbon keep the focus while you type.\n\nThanks to @oscar981-op for the contribution to this release.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.69.2",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.69.2",
+  "title": "SolidCraft v0.69.2",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.69.2",
+  "date": "2026-12-22T04:22:20Z",
+  "found_at": "2026-12-22T23:06:40Z",
+  "notes": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/bherbruck/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/bherbruck/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.69.2 is listed below, and the\n[roadmap detail](https://github.com/bherbruck/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations. Designs from every earlier version open in this one.\n\n**Highlights**\n- Weld beads show their process's texture again: ripples, cups, bands or puddles, as in 0.69.0. The texture is now an ordinary picture laid over the bead, made the first time the bead is drawn, so the 3D view still opens as fast as in 0.69.1 ([#36132](https://github.com/tangency-labs/solidcraft/pull/36132)).\n- The Weld panel's \"Process texture\" switch works again for each weld, and \"Show process texture on weld beads\" in Preferences turns the textures on or off for all of them ([#36132](https://github.com/tangency-labs/solidcraft/pull/36132)).\n- The textures look slightly different from 0.69.0's: their ripples are shaded for a fixed light, so the shading no longer moves as you turn the view ([#36132](https://github.com/tangency-labs/solidcraft/pull/36132)).\n\n0.69.2 is 0.69.1 plus this change. Designs saved with 0.69.0 or 0.69.1 open in 0.69.2 as they were, and nothing in the file format changed.\n\n<details>\n<summary>Download and installation, compatibility and migration</summary>\n\n**New app ID.** The app ID is now `io.tangencylabs.solidcraft` (it was `ai.storyteller.solidcraft`): `flatpak update` offers to replace the old app, the\n`.deb`, `.rpm` and AppImage remove the old menu entry, and settings stay. On macOS the bundle ID\nchanged too, so macOS asks once more for the permissions it had granted.\n\n**Old names.** The zip container is the default save format. Want plain JSON? Use\n**File ▸ Save As JSON…** or `--save design.json`. Designs saved by earlier versions, including\n`.solvecraft` files, still open; the `solvecraft-cli` command, `SOLVECRAFT_*` variables and the\n`.solvecraft` file association are gone. Details:\n[compatibility notes](https://github.com/bherbruck/solidcraft/blob/main/docs/compatibility.md).\n\nDocumentation, the browser app and the Flatpak feed use the SolidCraft project Pages URLs.\n\n**Which file?**\n- **Windows:** install the `.msi`, or unzip the `-portable.zip` and run `solidcraft.exe`\n  (x64, x86 and arm64). IT admins: `solidcraft-0.69.2-windows-policy-templates.zip`\n  holds the Intune and Group Policy templates ([Managing SolidCraft in an organization](https://github.com/tangency-labs/solidcraft/blob/main/docs/book/src/guide/managed-deployment.md)).\n- **macOS 11+**: open the `.dmg` for your Mac (`-macos-aarch64` for Apple silicon, `-macos-x86_64` for\n  Intel) and drag `SolidCraft.app` onto Applications. The CLI is in `solidcraft-cli-0.69.2-macos-<arch>.zip`.\n  `-macos-universal.dmg` runs on both and is there for SolidCraft 0.56 and older to update from.\n- **Linux** (x86_64 and aarch64, glibc 2.35+): the `.AppImage` (`chmod +x`, then run it), the\n  `.deb` or `.rpm`, the `.flatpak` (`flatpak install --user <file>`), or the `.tar.gz`.\n  For Snap, download `solidcraft-0.69.2-linux-x86_64.snap` or `solidcraft-0.69.2-linux-aarch64.snap`\n  and run `sudo snap install --dangerous ./<file>` with that filename. Local Snap installs do not\n  update automatically ([installation instructions](https://docs.solidcraft.io/guide/getting-started.html#linux-snap)).\n- **FreeBSD:** `tar -xzf solidcraft-0.69.2-freebsd-x86_64.tar.gz --strip-components 1 -C /usr/local`.\n- **Web:** `solidcraft-web-0.69.2.zip` is a static site to host yourself.\n- `SHA256SUMS.txt`: `sha256sum -c SHA256SUMS.txt ",
+  "last_covered": "v0.66.0",
+  "behind": 5,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "ChanMeng666/archlang@v1.75.0",
   "repo": "ChanMeng666/archlang",
   "name": "ArchLang",
