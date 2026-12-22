@@ -1,5 +1,84 @@
 [
  {
+  "id": "cekuhnen/blender-nurbs@v0.21.0",
+  "repo": "cekuhnen/blender-nurbs",
+  "name": "NURBS Proto",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "v0.21.0",
+  "title": "NURBS Proto 0.21.0",
+  "url": "https://github.com/cekuhnen/blender-nurbs/releases/tag/v0.21.0",
+  "date": "2026-12-21T15:31:34Z",
+  "found_at": "2026-12-22T00:35:21Z",
+  "notes": "NURBS Proto 0.21.0 for Blender 5.0 or newer (tested on Blender 5.2.1), built from `c872114`.\n\n**Download the zip for your system:**\n\n| System | File |\n|---|---|\n| macOS, Apple Silicon (M1 or newer) | `nurbs_modeling-0.21.0-macos_arm64.zip` |\n| Windows, 64-bit (x64) | `nurbs_modeling-0.21.0-windows_x64.zip` |\n| Linux, 64-bit (x64) | `nurbs_modeling-0.21.0-linux_x64.zip` |\n| Any of the three (larger) | `nurbs_modeling-0.21.0.zip` |\n\n**Install:** in Blender, Edit > Preferences > Get Extensions, the menu at the top right > *Install from Disk...*, pick the zip. Or drag the zip into Blender's window. Intel Macs and Windows on ARM are not supported yet.\n\nBuilt from the same files that passed the headless test suite on all three systems; every zip passed Blender's extension validator.\n\n## What's new in 0.21.0\n\n### Annotate\n\n- New tool in the Analyze panel, under Measure: linear, aligned, radius, diameter, angle, length, area, volume and ordinate dimensions, notes and name labels, all following the model when it changes.\n- Deviation shows how far a curve, edge, face or scan lies from another one, with the largest gap marked and a tolerance per pin.\n- Text templates (value, object name, other pins' values), styles, and D# names in typed fields (=D1/2).\n- Drag labels and anchors, select by type, and hide annotations per collection.\n\n### Export Drawing\n\n- File > Export > Drawing writes the 3D view as SVG or DXF: edges, outlines, curves, annotations, pinned readings and curvature combs.\n- Hidden lines left out, dashed or shown. An orthographic view is to scale; SVG can fit to an A4 to A0, Letter or Tabloid page at a standard scale.\n\n### STEP export\n\n- Each object is a named part in its own frame. Collections or parents become sub-assemblies, and collection instances are placed as such.\n- Material or object colours, Y up for Y-up programs, and copies written once.\n- Tested in FreeCAD 1.1: names, collections, colours and placements come through, each part once.\n\n### Duplicate Faces\n\n- Copies the faces picked in Face mode into a new object, still stitched where they meet, or one object per face. Shift+D in Face mode copies and moves.\n\n### SubD to BREP\n\n- Exact G1 and G2 at points with only two edges, such as a cube with one edge dissolved. Before, those joins could be off by up to 70 degrees.\n\n### Edge Fillet\n\n- Whole rims of cut SubD bodies fillet 2 to 6 times faster, with the same shapes. A Live Link rebuild with such a fillet takes about half the time.\n- Rims whose ball never turns back now get an exact fillet instead of the kernel's fitted one (up to 9.5 degree kinks before).\n- The rim between a joined Loft Rails band and its walls now fillets.\n",
+  "last_covered": "v0.17.0",
+  "behind": 5,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "jasonsutter87/rendercraft@v0.3.1",
+  "repo": "jasonsutter87/rendercraft",
+  "name": "RenderCraft",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v0.3.1",
+  "title": "RenderCraft 0.3.1",
+  "url": "https://github.com/jasonsutter87/rendercraft/releases/tag/v0.3.1",
+  "date": "2026-12-22T00:20:16Z",
+  "found_at": "2026-12-22T00:35:21Z",
+  "notes": "Draft: not published yet.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "OpenAEC-Foundation/open-pdf-studio@v2026.52.1",
+  "repo": "OpenAEC-Foundation/open-pdf-studio",
+  "name": "Open PDF Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.52.1",
+  "title": "Open PDF Studio v2026.52.1",
+  "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/tag/v2026.52.1",
+  "date": "2026-12-21T22:38:39Z",
+  "found_at": "2026-12-22T00:35:21Z",
+  "notes": "### What's New in v2026.52.1\n\n**EPUB books**\n- Open an `.epub` in a tab of its own. The text reflows with the window width; right-to-left books are shown correctly.\n- Table of contents, find in the whole book, text size, line width and light, sepia and dark themes. The reading position is remembered per book.\n- Full-screen reading mode with F11 or the button in the reader bar.\n- Highlight in four colours, underline and add notes. Annotations stay with the text when it reflows and are saved inside the book.\n- Print the whole book, one chapter or a range of chapters, with or without highlights and notes.\n- Save a book as PDF: real, selectable text with images, links, bookmarks and the highlights as PDF annotations.\n- Save a PDF as EPUB (File → Export): paragraphs are rebuilt, chapters follow the bookmarks or headings, and images, links and highlights are kept. A scan or drawing becomes one image per page.\n\n**Measuring and drawing**\n- \"Show perimeter in label\" unticked before drawing is respected.\n- The line ending of a callout is kept by \"Set as Default Style\" and by a Tool Set item.\n- Dash patterns of lines made in other programs are kept instead of all drawing as fine dots.\n- A Room tool measures the net area inside walls with one click.\n- Wall types in Preferences: hatch colours and thickness presets per material.\n- Subscript and superscript in text markups.\n- \"Filled Area\" is called \"Fill Region\" in English, with clearer tooltips.\n\n**Interface**\n- The built-in two-letter commands (TR, TX, TL, …) are now a setting in Preferences → Keyboard Shortcuts and are off by default, so a single letter such as T acts at once. Turn the setting on to keep using them.\n- The zoom step of the mouse wheel can be set.\n- Arrow-key steps in number fields follow the precision of the value, the same in the ribbon and in Properties.\n- All digits of the opacity fields in the ribbon are visible.\n- Note popups stay with their PDF page.\n- The Quantities button that places the table on the sheet says \"Place on PDF\".\n- Dropdowns in Preferences use one font size, icons in the single-row ribbon match the quick-access toolbar, and labels in the wall and measurement panels no longer wrap.\n\n**Languages**\n- Missing French and Spanish texts added.\n\n**Robustness**\n- Cropped image export keeps isolated pattern cells.\n\nThanks to @oscar981-op and @mountaa for their contributions to this release.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "laurent512/opencalque@v2.27.1",
+  "repo": "laurent512/opencalque",
+  "name": "OpenCalque",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.27.1",
+  "title": "OpenCalque 2.27.1",
+  "url": "https://github.com/laurent512/opencalque/releases/tag/v2.27.1",
+  "date": "2026-12-21T19:06:07Z",
+  "found_at": "2026-12-22T00:35:21Z",
+  "notes": "### Improved\n- In 3D a roof is a shell over its slopes: the walls under it stop at its underside, and those as high as its eaves rise to it, so the gable ends are closed up to the ridge and the windows in them show.\n- In 3D the ceilings of the rooms under a roof follow its slopes up to the ridge; a false ceiling stays flat at its height where the roof is higher.\n- Drawing walls one after another, the next corner lines up with the first and the last ones placed, and goes on parallel or square to the walls drawn, so that a rectangle closes square, at any angle.\n- Alt-dragging a number goes on past the edge of the window and of the screen.\n\n### Fixed\n- In a garden with a wall round it, viewpoints show the trees and the garden wall: every tree that did not reach the house was left out, as if it belonged to another plan.\n- A garden closed by a wall round the house is open to the sky: it was roofed over at the house's height, in 3D views and in the sun's shade, which put the whole garden in shade and cut its trees.\n- In 3D a door or a window set higher than the roof over its wall is cut by it rather than coming out through the slope.\n",
+  "last_covered": "v2.2.0",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "laurent512/opencalque@v2.27.0",
   "repo": "laurent512/opencalque",
   "name": "OpenCalque",
