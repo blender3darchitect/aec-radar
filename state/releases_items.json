@@ -1,5 +1,64 @@
 [
  {
+  "id": "anisiogoulart72/arkitetus@v1.2.0",
+  "repo": "anisiogoulart72/arkitetus",
+  "name": "arkitetus",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v1.2.0",
+  "title": "ARKITETUS v1.2.0",
+  "url": "https://github.com/anisiogoulart72/arkitetus/releases/tag/v1.2.0",
+  "date": "2026-12-23T21:44:45Z",
+  "found_at": "2026-12-23T22:58:46Z",
+  "notes": "## ARKITETUS 1.2.0\n\nNovidades:\n\n- **Editor de tramas vetoriais** (*Opções ▸ Atributos do Elemento ▸ Tramas…*): crie as suas tramas desenhando a unidade na grade ou colando um desenho da planta, e mude as de fábrica (tamanho, rotação, Repor de Fábrica).\n- **Ordem de Visualização** (*Edição ▸ Ordem de Visualização*), como no Archicad: Passar para a Frente, Passar um para a Frente, Passar um para Trás, Passar para Trás e Ordem por Padrão, para linhas, objetos, tramas, zonas, imagens, cotas e textos.\n- **Fonte dos textos** (*Opções ▸ Fonte dos textos…*): qualquer fonte instalada no computador, para o projeto inteiro ou para cada texto, zona, rótulo e estilo de cota.\n- **Marcador da cota**: tique, bolinha cheia ou vazada, seta cheia ou aberta, com o tamanho de cada um.\n- **Insumos e Preços**: o custo da obra pelos quantitativos (traços de argamassa e concreto por fck, cimento, cal, areia, brita, aço, tijolos, perdas); o que falta preço aparece em amarelo nas Definições, na janela e no painel; a aba Insumos no Excel.\n- **Escada de três lances**, com as voltas de 90° e 180° e o giro em esquadro.\n- **Mais rápido**: abrir e trocar pranchas com muitas vistas, arrastar e dar zoom nos cortes, a vista 3D na prancha feita em segundo plano.\n- **Fundo da área de desenho escuro**: as linhas escuras dos elementos aparecem claras na tela (a prancha e o PDF não mudam).\n- **Peitoril e soleira opcionais** nos quantitativos e no orçamento.\n\nCorreções:\n\n- O corte ao longo de uma escada podia travar o programa.\n- A barra da junta armada não passa mais por dentro da verga de concreto; o rufo para nas portas, portões e janelas que chegam ao topo do muro; no 3D em Arame, as portas e janelas se selecionam.\n- A face do topo do muro não aparece mais dentro do vão da porta, do portão ou da janela mais alta que ele; o contorno do batente acima do muro aparece na fachada e no corte.\n\n## ARKITETUS 1.1.0\n\nNovidades:\n\n- **Do croqui à planta**: importe um croqui do AutoCAD ou do ZWCAD (DWG ou DXF) e o programa monta as paredes, portas, janelas, pisos, zonas com os nomes e o lote, pelas layers do desenho.\n- **DWG e DXF**: o zoom e os comandos 2D ficaram muito mais rápidos nos desenhos grandes; todo arquivo é verificado ao abrir (hachuras deformadas, objetos vazios ou perdidos); os blocos sem uso não pesam mais no projeto salvo.\n- **Brises e painéis**: verticais e horizontais, com modelos prontos, perfil, espaçamento e cor; esticam, curvam e ganham pontos como as paredes.\n- **Janela de Canto**: duas janelas que se encontram no canto das paredes, criadas com um clique.\n- **Paredes compostas**: o acabamento fecha a ponta da parede, na planta e nos quantitativos.\n- **Render com IA**: agora também no navegador, com a sua própria conta do fal.ai (serviço pago, de outra empresa); o passo a passo está no manual.\n- **Tramas**: contornos pequenos, a partir de 0,01 m².\n\n## ARKITETUS 1.0.1\n\nCorreções:\n\n- **Linux**: no Ubuntu com Wayland a janela podia não aparecer, e depois de *Arquivo ▸ Sair* (ou de fechar a janela) o programa às vezes não abria de novo. Agora ele usa o X11 (o XWayland) e encerra de vez.\n- **SKETCH**: o Push/Pull vai com precisão até uma face paralela e para nos limites (o fundo, a face de cima do rebaixo); o rebaixo encostado na borda entalha a face do lado; a Borracha junta as faces do mesmo plano e apaga arrastando; o duplo clique do Push/Pull repete a última distância.\n- **Folha de trabalho**: a linha-guia e o osnap também na origem (0,0).\n\n## ARKITETUS 1.0\n\nA primeira versão do ARKITETUS: projeto arquitetônico do desenho em planta à prancha da prefeitura, no navegador e instalado no Windows, no Mac e no Linux. Gratuito, com um cadastro simples.\n\n- Modelagem BIM como no Archicad: paredes, portas e janelas, lajes, coberturas, estrutura, escadas, terreno.\n- Cortes, fachadas e 3D gerados do modelo; Livro de Leiautes e Conjunto Publicador (PDF, DWG, DXF).\n- Quantitativos para orçamento, com a planilha no formato do SINAPI.\n- DWG e DXF sem programas extras, **",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "OpenAEC-Foundation/open-pdf-studio@v2026.52.3",
+  "repo": "OpenAEC-Foundation/open-pdf-studio",
+  "name": "Open PDF Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.52.3",
+  "title": "Open PDF Studio v2026.52.3",
+  "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/tag/v2026.52.3",
+  "date": "2026-12-23T18:07:45Z",
+  "found_at": "2026-12-23T22:58:46Z",
+  "notes": "### What's New in v2026.52.3\n\n**Walls and rooms**\n- The thickness, material and location line you choose for a wall before drawing are used, and kept for the next wall. The same goes for beams and rebar series.\n- A placed wall can have its own hatch background and line colour in Properties.\n- The Room tool finds every space that is closed on the drawing. When the walls are not closed, a red mark shows the gap or the loose end.\n\n**Measuring**\n- A perimeter with a height shows both length and surface, on the drawing and in the quantities schedule.\n- The scale in Properties shows as a ratio, such as 1:50.\n- Edit the shared measurement settings of several selected areas at once.\n\n**Text**\n- Bold, italic, size and font in Edit Text apply to the words you select.\n- Arabic and Hebrew lines open in reading order and are saved in the right order (desktop app).\n\n**Shapes and selecting**\n- Arcs and splines have handles to change their shape.\n- Hold Shift to draw a square or circle with the box, ellipse, cloud, mask, redaction and highlight tools.\n- New L-shapes are closed polygons, and the drag direction sets how they are turned.\n- A selection window also picks up polylines with a single segment.\n\n**Display and opening files**\n- Markups and tool previews are sharp in Single Page view on screens with display scaling.\n- More DWFx drawing sets open correctly, including sheets that used to be blank.\n- Gradients that were too dark or turned the wrong way are shown correctly.\n- A radio group shows the button that is selected in the file.\n\n**IFCX export (beta)**\n- The export uses the shared OpenAEC schema. Prices and confidential columns stay out unless you include them.\n- The IFC report asks first when the document has prices, and is not made for protected documents.\n\nThanks to @oscar981-op, @fach1, @npstewart87 and @martijn3BM for their contributions to this release.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "laurent512/opencalque@v2.30.0",
+  "repo": "laurent512/opencalque",
+  "name": "OpenCalque",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.30.0",
+  "title": "OpenCalque 2.30.0",
+  "url": "https://github.com/laurent512/opencalque/releases/tag/v2.30.0",
+  "date": "2026-12-23T16:30:50Z",
+  "found_at": "2026-12-23T22:58:46Z",
+  "notes": "### New\n- Railings have a third style, **Posts**, beside Solid panel and Glass panel: a metal handrail over a lower rail on posts, with upright bars between them, drawn on the plan, in elevations and in 3D. Railings of posts share a corner post with railings of posts, never with a railing of glass.\n- Several drawings can be open at once, each in a tab under the menu bar: New (the + of the tabs), Open, a recent drawing or a drawing dropped on the window opens in a tab of its own, each keeping its own undo history and view, renamed by a double-click on its tab; File › Close the drawing (Ctrl+W) closes one, Ctrl+Tab goes from one to the next in the desktop app.\n- The bar above the tools keeps the settings of the tool as they were when it was chosen: the length and angle of the side being drawn come on a row of their own over it at the first click, rather than among them. Tools that come in several kinds have them as modes, chosen first in that bar, which keeps the width of the widest mode so that the choice never moves: dimensions, curves and room dividers as before; Slab, a slab or an opening in the floor (the tool that was beside it); Opening, in a wall (at first) or a slab, for what goes through; a new Slot tool beside it, in a wall or a slab, for what is cut in without going through (slots, channels, pits), which Opening no longer offers; Window, in a wall or in a roof; and a new Roof button beside it, a roof or a roof opening (the Window button's list is gone). Opening's Wall mode places a numbered opening through a wall (WD, DIN 1356-1) with a click in it, as a window goes, its Width, Height and Underside height typed in the bar too; Properties lists only the types of the mode chosen, and each mode keeps what was set for it.\n\n### Improved\n- The Assistant's replies are drawn as Markdown: bold, lists, code and tables (a list of rooms and their areas).\n- The Assistant writes everything in the person's language, the short notes between its steps included.\n\n### Fixed\n- The Assistant no longer stops after 16 steps: it keeps working while its changes succeed, stops after five invalid changes in a row, and shows why a change could not be applied; Stop interrupts it at once (#130).\n- In the desktop app, a drawing double-clicked while OpenCalque is open opens in a tab of the window already open, rather than in a second copy of the app that did not share the preferences changed in the first.\n\n\n### Thanks\n\n- @WeeZHnMin, for pull requests #131 and #133, and for raising #130.\n- @pedrohenriquebasilio, for pull request #134.\n- Everyone who sent a report from the app (#132).\n",
+  "last_covered": "v2.2.0",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "maercioviana/ArchBIM@archbim-0.40.0",
   "repo": "maercioviana/ArchBIM",
   "name": "ArchBIM",
