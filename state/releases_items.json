@@ -1,5 +1,83 @@
 [
  {
+  "id": "maercioviana/ArchBIM@archbim-0.40.0",
+  "repo": "maercioviana/ArchBIM",
+  "name": "ArchBIM",
+  "kind": "app",
+  "status": "watch",
+  "tag": "archbim-0.40.0",
+  "title": "ArchBIM 0.40.0",
+  "url": "https://github.com/maercioviana/ArchBIM/releases/tag/archbim-0.40.0",
+  "date": "2026-12-23T12:32:48Z",
+  "found_at": "2026-12-23T13:45:22Z",
+  "notes": "Chanfro e boleado de arestas, paredes que se unem e edição de portas e janelas em painéis. Reúne tudo o que mudou desde a 0.35.2.\n\n## Baixar\n\n- `ArchBIM-0.40.0-instalador.exe` (229 MB): instala o programa por cima da versão anterior. Não é preciso ter Python.\n- `Manual_ArchBIM.pdf`: manual ilustrado, atualizado até a 0.40.0. Rampa, luminárias, massa, terreno e vínculos ainda não têm capítulo próprio.\n\nO instalador não tem assinatura digital, e o Windows pode mostrar um aviso. Para conferir o arquivo, rode no PowerShell `Get-FileHash .\\ArchBIM-0.40.0-instalador.exe` e compare com este SHA-256:\n\n```\n3433bf59630d4bbce71927ff56c1d45952b9a2cd63eb0bb74ba07c32963b996b\n```\n\n## Novidades\n\n- **Chanfrar / Bolear:** corta de reto ou arredonda arestas de sólidos, grupos e elementos, e também cantos de linhas. O corte reto aceita o tamanho da reta, uma ou duas distâncias, ou distância e ângulo. O raio vai de 0,5 mm para cima. O elemento guarda o chanfro quando as medidas dele mudam.\n- **Paredes que se unem:** cantos, encontros em T e cruzamentos saem sem linhas nem ressaltos, na planta, no corte e no 3D. Ao mover uma parede sobre outra, o programa pergunta se é para unir.\n- **Uma parede por trecho:** cada trecho desenhado é editado sozinho. Agrupar junta os que você quiser.\n- **Janela de edição:** abre ao selecionar um elemento, com todos os parâmetros e um desenho com as medidas.\n- **Porta e janela:** planta, vista de frente e corte ao lado das medidas. São novos o recuo da folha, a guarnição por lado e a soleira.\n\n## O que foi corrigido\n\n- O lado da linha de referência da parede e da viga não muda mais com o sentido do desenho.\n- A cota temporária acompanha todos os trechos. Antes, aparecia só no primeiro.\n\n## Projetos antigos\n\n- As paredes se unem quando você mexe nelas ou numa vizinha.\n- Uma parede antiga com vários trechos continua inteira. Para separar, selecione e use **Parede em trechos**.\n\n## Antes de usar em projeto real\n\nO programa está em desenvolvimento. O chanfro não é descontado dos quantitativos, e a exportação em IFC de peças chanfradas não foi conferida. O canto interno de duas paredes unidas não pode ser chanfrado. Veja os outros [limites conhecidos](https://github.com/maercioviana/ArchBIM#limites-conhecidos).\n\n## Licença e código-fonte\n\nO ArchBIM é uma versão modificada do [IngeTrazo](https://github.com/ingelibre/ingetrazo) 0.6.6, © 2026 Marco Sumari Tellez e colaboradores. Licença GPL-3.0-or-later, sem qualquer garantia.\n\nO código-fonte do ArchBIM está neste repositório e também vai junto na instalação (`codigo-fonte.zip`). As fontes das bibliotecas incluídas:\n\n- LibreDWG 0.15 (GPL-3.0-or-later): https://github.com/LibreDWG/libredwg/releases/tag/0.15\n- Qt 6.11.3 (LGPL-3.0): https://download.qt.io/official_releases/qt/6.11/6.11.3/\n- PySide6 6.11.3 (LGPL-3.0): https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.3-src/\n- IfcOpenShell (LGPL-3.0-or-later): https://github.com/IfcOpenShell/IfcOpenShell\n\nAs licenças das demais bibliotecas ficam na pasta `licencas` da instalação.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "jasonsutter87/rendercraft@v0.3.2",
+  "repo": "jasonsutter87/rendercraft",
+  "name": "RenderCraft",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v0.3.2",
+  "title": "RenderCraft 0.3.2",
+  "url": "https://github.com/jasonsutter87/rendercraft/releases/tag/v0.3.2",
+  "date": "2026-12-23T06:12:28Z",
+  "found_at": "2026-12-23T13:45:22Z",
+  "notes": "RenderCraft 0.3.2: people, plants, furniture and grass beside your model, people who walk in a film, a walkthrough to share as one web page, and plugins.\r\n\r\n### New\r\n- **Plugins**: small JavaScript programs that run sandboxed and can only do commands, to do the same thing over and over, like a picture of every view by day, dusk and night. A plugin is a folder (`plugin.json` and `main.js`) or one `.js` file in RenderCraft's `plugins` folder, or one you name. `rendercraft plugins` lists them, `rendercraft plugin NAME --input key=value` runs one, and an assistant has `plugins` and `run_plugin`. A plugin has no files, network, processes or environment of its own; its commands get the same checks as any others; its own running is stopped after 10 seconds, its memory at 64 MB, and what it asks for at 500 commands. Two come to try, in `plugins/`: `every-view` and `try-finishes`. How to write one: docs/PLUGINS.md. (#46)\r\n- `rendercraft serve`: commands from standard input as they come, one a line of JSON, each answered with a line of JSON. One that goes wrong gets an `\"ok\": false` and what to put right, and the next is done (a script stops at the first). Nothing listens on the network. (#46)\r\n- `scene_info`, a command and an assistant's tool: what a model has that a picture can be changed by, its materials with their colour and finish, the ready-made ones, its lights and views, how big it is. (#46)\r\n- `materials` in `render_picture` and `make_film`: make a surface another material for that picture, by a ready-made one from the shelf (`\"ready\": \"Brass\"`) or by colour, gloss, metal, glass, glow and water. The model's file is left alone. (#46)\r\n- **Props**: people, trees, plants and furniture to put in the picture beside the model. On the new **Props** page, pick one and click where it goes; drag it in the picture to move it, turn it, or make it bigger or smaller. They're lit, reflected and shadowed like the rest, kept per model on your computer, and the model's file is left alone. In the commands, `props`. (#16)\r\n- **Grass** over the ground, on the same page: how thick, how long, how far it goes, and small plants among it. It doesn't come up through floors. In the commands, `grass`. (#17)\r\n- **Save walkthrough**, beside the 360° panorama: one web page that walks between several places. Tick the views you want under **Save several views** (the model's, and ones you saved), press the button, and open the file in any browser, on a phone, or in a headset's browser. It has a 360° picture from each place and a ring toward every other place, in the direction it really lies and with north the same way in all of them; look at a ring and wait (or click, tap, press the trigger or Enter) and the picture dips to dark and comes back there. It never slides, which is what makes people ill. A place with a wall in the way has no ring, but every place is in the list (button **Places**, or the key P). It works from the keyboard, says where you are to a screen reader, keeps names as plain text, works offline (nothing is fetched) and holds one picture at a time in memory. Up to 12 places. It is not live: each place is a picture, and drawing as you look around in a headset isn't there. On the command line, `--walkthrough` with `--view` (said again for each) or `--view all`, `--stand X,Y,Z` for a spot of your own and `--pano-height`; in the commands, `make_walkthrough`. (#25)\r\n- **People who walk and plants that move**, in a video: pick a person on the **Props** page, press **Walk in the video** and click where to go; **Breeze in the video** moves trees, shrubs and grass. A picture still shows everyone standing still. In the commands, `walk` and `pace` on a prop, and `breeze`. (#24)\r\n\r\n### Fixed\r\n- The 360° panorama's web page showed the world the wrong way round (left was right): the picture is drawn with its left side to the right of where the camera looks, and the page read it the other way. A panorama page saved before this needs saving again.\r\n\r\n### Thank",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "jasonsutter87/sketchcraft@v0.3.25",
+  "repo": "jasonsutter87/sketchcraft",
+  "name": "SketchCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.3.25",
+  "title": "SketchCraft v0.3.25 — The section cuts version",
+  "url": "https://github.com/jasonsutter87/sketchcraft/releases/tag/v0.3.25",
+  "date": "2026-12-23T08:03:17Z",
+  "found_at": "2026-12-23T13:45:22Z",
+  "notes": "\nThe section cuts version: SketchUp files bring their section cuts with them, renders show what they are doing, and big\nmodels stop slowing themselves down.\n\n### Added\n- **See that a render is working.** The Render window shows a sign and a timer as soon as you start, before the first\n  picture is ready, which on a big model can take a while. As it sharpens, it says whether the graphics card (GPU) or\n  the processor (CPU) did the last pass. **Preview** can now also render at 512 px, for a quicker look. Thanks to\n  rsiqueira. (#914)\n\n### Changed\n- **Stop answers right away.** Stopping a render gives you the Render window back at once, even if the pass under way\n  has to finish in the background. The window also keeps its buttons in view on small screens, and says Blender is\n  optional instead of showing an error when it isn't installed. Thanks to rsiqueira. (#914)\n- **Find things in the Library by any word.** Type the words in any order, with or without accents: \"azuoline kede\" finds\n  \"kėdė ąžuolinė\". Thanks to simkaz12. (#913)\n\n### Fixed\n- **Big models no longer slow down on their own.** The check for a read-only file measured the whole model every second\n  and a half, and on a very big one that work piled up in front of renders and edits. Thanks to rsiqueira. (#915)\n- **The Library keeps up with your folder.** Files you add or change outside SketchCraft show up when you come back to\n  the window, with a fresh picture. Thanks to simkaz12. (#913)\n- **The app stays up on a slow start.** If something was selected before the model had finished loading, for example by\n  a plugin, an error page could take the place of the whole app. (#917)\n- **SketchUp section planes inside groups and components come across.** They used to be left out on import. Each now\n  comes in where SketchUp shows it, named after the part it was in. They come in switched off, because in SketchUp they\n  cut only that part and here a section plane cuts the whole model. One that matches a plane the model already has is\n  not added twice. (Refs #831)\n- **SketchUp scenes bring their section cut.** In a SketchUp 2021 or newer file, a scene saved cut by a section plane now\n  turns that plane on here too, and a scene saved uncut turns it off. Section planes also keep their SketchUp names.\n  (Refs #830)\n\n### Security\n- **SketchUp files made to cause trouble are stopped early.** A small file could hold an import for many seconds or take\n  gigabytes of memory, through thousands of section planes or names millions of characters long. Both are limited now.\n  One import brings in up to 200 of the model's own section planes and 200 from inside groups and components, and the\n  import report says how many were left out.\n- **Names from a SketchUp file can't hide anything.** Section and scene names lose invisible characters that could hide or\n  reorder text. A section plane that is damaged or impossibly far away is left out, instead of the whole file being\n  refused.\n- **Library pictures can't be mixed up.** Two files with similar names no longer share a preview picture.\n\n",
+  "last_covered": "v0.3.23",
+  "behind": 2,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "laurent512/opencalque@v2.29.0",
+  "repo": "laurent512/opencalque",
+  "name": "OpenCalque",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.29.0",
+  "title": "OpenCalque 2.29.0",
+  "url": "https://github.com/laurent512/opencalque/releases/tag/v2.29.0",
+  "date": "2026-12-23T07:10:30Z",
+  "found_at": "2026-12-23T13:45:22Z",
+  "notes": "### New\n- The Window button of the toolbar has a list: Window, Roof window, Roof and Roof opening.\n- Roof windows: in that list and in the object library, a window set in the slope of a roof, placed over a roof on its plan and turned down the slope; its Width across the slope and its Length along it; in 3D it goes through the roof and the sloping ceiling, and lets the light in.\n- Roof openings: in that list, drawn by two corners where a storey above goes up through a lower roof; in 3D the roof is cut out there, and the walls and ceilings under it stay at their height.\n\n### Improved\n- A roof placed from the Window button's list or the object library fits itself over the building under the pointer, its walls lit before the click; elsewhere, or with Alt, it is placed as it is. Once placed, it is selected and the tool goes back to the pointer, as after a roof opening.\n- On a computer without a graphics card (a virtual machine, a remote desktop), the 3D keeps up: it is drawn at the size it is shown rather than twice as large.\n- A value dragged with Alt while the 3D is shown (a door's angle, the opacity of the levels seen through) follows the pointer more closely: the 3D is drawn at the size shown until it is let go, then sharpened.\n- A DXF export stays editable in a CAD program: lines and curves are polylines (the outline of the walls one closed polyline round them), patterns are hatches that carry their pattern, and dimensions are dimensions, in a dimension style named after the drawing's, whose value follows when they are stretched there. Each object of a group goes on its own layer, and layer names keep their spaces. A DXF made before is written differently, much smaller where walls or floors are hatched.\n- Dimensions read from a DXF take the look of their dimension style (ticks, text size, unit), not only what each dimension changes of it.\n\n### Fixed\n- Roofs in 3D no longer show stray lines across their eaves and gable edges.\n\n\n### Thanks\n\n- @pedrohenriquebasilio, for pull request #129.\n- Everyone who sent a report from the app (#94, #111, #112 and #115).\n",
+  "last_covered": "v2.2.0",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "DrunkOnJava/rvt-rs@v0.30.0",
   "repo": "DrunkOnJava/rvt-rs",
   "name": "rvt-rs",
