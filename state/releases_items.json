@@ -1,5 +1,84 @@
 [
  {
+  "id": "flatlogic/cadground@v0.5.0",
+  "repo": "flatlogic/cadground",
+  "name": "cadground",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v0.5.0",
+  "title": "CADground 0.5.0 — Scan controls and distance heatmaps",
+  "url": "https://github.com/flatlogic/cadground/releases/tag/v0.5.0",
+  "date": "2026-12-24T14:48:53Z",
+  "found_at": "2026-12-24T22:55:16Z",
+  "notes": "- Use Scan to show the point cloud, textured mesh or both. Toggle the reconstructed geometry with Model.\n- Select Heatmap to measure distances from the scan to the model. The default tolerance is 30 mm. Adjust it, inspect local deviations or isolate areas outside tolerance.\n- See the sample size, scope, coverage, median and 95th percentile. The heatmap colours newly loaded points as you move while the statistics stay fixed for the same analysis.\n- Choose Advanced → On model to inspect local surface support. Sparse or occluded scans can leave correct surfaces unsupported.\n- Keep layer visibility in sync across the editor, MCP commands and pictures. Recalculate after model changes.\n- Update the drone visual to the Delta model.\n\nRun `npx cadground@latest`, or update a global installation with `npm install --global cadground@latest`. Existing projects remain in `~/CADground/projects`.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "tracedraw/tracedraw@v0.64.0",
+  "repo": "tracedraw/tracedraw",
+  "name": "TraceDraw",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.64.0",
+  "title": "v0.64.0",
+  "url": "https://github.com/tracedraw/tracedraw/releases/tag/v0.64.0",
+  "date": "2026-12-24T18:46:45Z",
+  "found_at": "2026-12-24T22:55:16Z",
+  "notes": "## Changes\n\n- Fix: Gradient of colour points: a point's bar on the drawing has the transparency slider too, as a gradient line's node bar has; the point's transparency could be set only on the property bar (#6953).\n- Fix: Opening .cdr: a picture cropped by moving one corner along a side keeps its crop; an outline with the picture's own bounds and five points was taken as no crop, and the cut-off corner showed (#6960).\n- Fix: Print merge: removing the last column in Configure Columns removes its records, so numbers entered again give their own count; 100 numbers removed and 50 entered still printed 100 (#6956).\n- Fix: Artistic text ending with a line break (Shift+Enter): the caret on the line before the break is drawn on that line, and clicks and the arrow keys there reach it; the empty line after the break took the whole line's characters, so the caret showed on the empty line, typing went to the line above and the arrows skipped it (#6969).\n- Fix: Opening .cdr: a black and white picture coloured with an outline colour and given no fill shows only its dark pixels, in that colour, over what lies under it; its light pixels were drawn white, covering the artwork under it with white boxes (#6963).\n- Fix: Opening or importing a PDF of scanned black and white pages stored with JBIG2 compression (as many scanners save them) brings in each page's picture; the pictures were not read, so every page came in empty (#6955).\n- Fix: Duplicate repeating what was done to the copy: a copy moved and turned (half round, say) about its own centre makes each next copy move on as far again and turn about its own centre; taken as one turn about a point of the page, every other copy came back onto the original (#6966).\n- Fix: Opening .cdr: painterly brush borders listed together before their photos go round the photo each was drawn on, with its own colour and brush; they went round the wrong photos, two round the first one, and round the drawing after a photo that could not be read (#6946).\n- Fix: Shape tool: the rounded corners of curves imported from other programs or made from letters, whose arcs meet their sides a few tenths of a degree off, are found as rounded corners and can be made sharp again; their nodes were taken for sharp corners of their own, and rounding them cut a bump into the curve (#6924).\n- Fix: Saving as .cdr: paragraph text with bullets or numbers, which these files get as one artistic text a line, keeps each paragraph's bullet or number before its first line; they were left out (#6937).\n- Fix: Paragraph text in a right-to-left language (Hebrew, Arabic): a space typed after a word moves the caret a space to the left at once; it stayed by the last letter until the next word was typed (#6930).\n- Fix: Objects panel: a click or a right click on the row of an object on a hidden or locked layer no longer selects it, so it can no longer be moved or deleted from the list, as on the drawing (#6931).\n- Fix: Object > Clip to Frame > Extract Contents leaves the extracted objects selected, ready to move; the empty frame kept the selection, so an arrow key moved it and left the contents behind (#6944).\n- Fix: Undo after cutting every letter of a text just typed gives the letters back; the emptied text was taken away with its Cut, and Undo found nothing to undo or undid an older edit (#6943).\n- Fix: Saving as .cdr (version 16 and later): a text's baseline shift (superscripts, subscripts), the characters' own angle and sideways shift, and its character and word spacing go into the file and come back on opening; they went out as none (#6940, #6942, #6938).\n- Fix: .cdr opening: a version 18 file whose header says `CDRI`, as a file converter writes it, opens; it was \"not a CDR file\" (#1238).\n- Fix: Shape tool: Edit > Delete, and a key of your own for Delete, take a segment clicked on, as the Delete key does; they took its end node (#6829).\n- Fix: Edit > Repeat does the Transformations panel's Apply again, a move or its copies, on from where the las",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpenAEC-Foundation/open-pdf-studio@v2026.52.6",
+  "repo": "OpenAEC-Foundation/open-pdf-studio",
+  "name": "Open PDF Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.52.6",
+  "title": "Open PDF Studio v2026.52.6",
+  "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/tag/v2026.52.6",
+  "date": "2026-12-24T14:05:12Z",
+  "found_at": "2026-12-24T22:55:16Z",
+  "notes": "### What's New in v2026.52.6\n\n**Drawing and selecting**\n- Drag an edge of a shape parallel to itself, or select several vertices and move them together.\n- Scale and rotate a whole selection or collection with one box.\n- Hold Shift to move something in a straight line. Polygon vertices now also align with each other while you hold Shift.\n- Pan and zoom with the mouse wheel while you are dragging.\n- The Border Style list shows what each line looks like, and text boxes can have no border.\n- The size box next to a shape can be moved, and its unit and decimals follow the scale.\n- Drawing > Annotate has one Dimension button. A shortcut you gave to Length moves along.\n- A rotated text box keeps its rotation after saving and reopening.\n- Optional: a click adds to the selection. You can turn this on in Preferences.\n\n**Arrange the interface your way**\n- Collapse ribbon groups, choose the tools in the drawing palette and choose the panels on the left.\n- Optional: stay on the current ribbon tab when you select an annotation.\n- Give any menu command or Tool Set item a keyboard shortcut, and annotate from the keyboard.\n- In the thumbnails, Ctrl + mouse wheel changes the size and dragging the rectangle moves the page.\n\n**Files from other programs**\n- Markups made in another editor look the way they were saved, and keep that look when you move them.\n- Copied and exported text is correct for more fonts.\n- A page that takes long to draw shows a quick preview first.\n- Vector snippets take the annotations along.\n\n**Signing**\n- Sign with a Windows certificate or a USB token, and use a PDF drawing as the picture in your signature.\n- Batch Sign & Seal signs several files at once, with a preview and page ranges.\n\n**Quantities and extensions**\n- Count identical parts on a drawing.\n- Extensions can work with objects on the page, save their own annotations and use a folder that you allow.\n\n**Android**\n- Scroll through all pages, search, use bookmarks and see an overview of the pages.\n- Draw with a stylus, sign by hand, rotate pages and add text or notes.\n- Print, or save as PDF.\n\nSigning with a certificate or token and printing on Android are new, and we could not test them on every device. Please tell us through the feedback button if something does not work.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "TomasDJo/solidcraft-woodwork@v0.9.0",
+  "repo": "TomasDJo/solidcraft-woodwork",
+  "name": "SolidCraft Woodwork plugin",
+  "kind": "solidcraft-plugin",
+  "status": "workshop",
+  "tag": "v0.9.0",
+  "title": "v0.9.0",
+  "url": "https://github.com/TomasDJo/solidcraft-woodwork/releases/tag/v0.9.0",
+  "date": "2026-12-24T15:07:09Z",
+  "found_at": "2026-12-24T22:55:16Z",
+  "notes": "**Needs SolidCraft 0.71 or later**: update SolidCraft first. To install, or to be told of updates, choose **Install from URL...** under Preferences > Plugins and enter `TomasDJo/solidcraft-woodwork`; SolidCraft also offers new Woodwork releases however you installed it.\n\nThis release is in large part the work of contributors: blind corner cabinets, hand holes, undermount runners and the 3/4 in cut-list fix are by @ihartred-cpu, and Screws on hidden sides and the sketch cut-out are by @vdirienzo. Thank you all: see the end.\n\n## Blind corner cabinets\n\nA cabinet that runs into the corner of a room, where the next run butts against its front, can now be built as a **blind corner cabinet**: Cabinet's **Blind side** (Left, Right or Both) closes that end with a fixed panel, and the doors are laid out over the rest. **Blind width** is how much of the front the next run takes (Auto: this cabinet's depth and 75 mm). A door hinged at the blind end hangs on a narrow upright (with half overlay hinges on overlay fronts), or, with **Blind door hinged on: Blind panel**, on blind corner hinges screwed to the panel's back. Shelves run the whole inside, so the corner space is not lost. By @ihartred-cpu ([#474](https://github.com/TomasDJo/solidcraft-woodwork/pull/474), asked for by @rpoy in [#461](https://github.com/TomasDJo/solidcraft-woodwork/issues/461)).\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.9.0/docs/images/blind-corner.png)\n\n*A blind corner cabinet: a panel at its left end, behind the next run's cabinet (seen through), the door over the rest.*\n\n## Hand holes\n\n**Drawer handles** and **Door handles** get **Hand hole**: an oblong slot with round ends cut through the front to grab it by, for workshop drawers and doors where a pull catches on things. Set its **length**, **height** and **corner radius** in Fronts settings (100 x 30 mm by default); **Handle position** puts a whole slot at the top, middle or bottom, or half a slot as a notch open at the top or bottom edge. Apply settings changes the slots of cabinets already made. By @ihartred-cpu ([#463](https://github.com/TomasDJo/solidcraft-woodwork/pull/463)).\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.9.0/docs/images/hand-holes.png)\n\n*Hand holes: a slot through each door (left) and each drawer front (right), no handles to fit.*\n\n## Undermount runners screwed to the cabinet\n\nDrawers on **undermount slides** now hang on a runner profile screwed to the cabinet side, drilled as for a side-mount slide, instead of floating in the opening. The drawer box is notched and drilled at the back for the runner's hook, as before. By @ihartred-cpu ([#464](https://github.com/TomasDJo/solidcraft-woodwork/pull/464)).\n\n| Before (0.8.0) | After (0.9.0) |\n|---|---|\n| ![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.9.0/docs/releases/0.9.0/undermount-before.png) | ![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.9.0/docs/releases/0.9.0/undermount-after.png) |\n\n*An undermount drawer cut through at the cabinet side: before, nothing held it; now the runner's profile is screwed to the side.*\n\n## Screws on hidden sides\n\nA new checkbox under **Joinery** (Woodwork settings): **Screws on hidden sides**. A cabinet side that the next cabinet or an end panel hides is simply screwed through, and the sides that show keep the joint you chose (dowels, biscuits, cam locks or pocket screws), so no pocket or screw head shows outside the run. Edit and Apply settings work out again which sides are hidden. By @vdirienzo ([#361](https://github.com/TomasDJo/solidcraft-woodwork/pull/361), merged as [#469](https://github.com/TomasDJo/solidcraft-woodwork/pull/469)).\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.9.0/docs/images/hidden-screws.png)\n\n*Two cabinets cut through: the touching sides screwed through, the outer ones pocket screwed.*\n\n## A worktop cut-out from your own sketch\n\nA sink, a hob or a router plate is",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "gromovsky84/CAD-Workbench@0.4.47",
   "repo": "gromovsky84/CAD-Workbench",
   "name": "CAD Workbench",
