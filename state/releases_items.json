@@ -1,5 +1,63 @@
 [
  {
+  "id": "gromovsky84/CAD-Workbench@0.4.39",
+  "repo": "gromovsky84/CAD-Workbench",
+  "name": "CAD Workbench",
+  "kind": "blender-addon",
+  "status": "active",
+  "tag": "0.4.39",
+  "title": "CAD Workbench 0.4.39",
+  "url": "https://github.com/gromovsky84/CAD-Workbench/releases/tag/0.4.39",
+  "date": "2026-12-24T01:45:53Z",
+  "found_at": "2026-12-24T06:04:22Z",
+  "notes": "Visual C++ Redistributable 2015–2022 package is recommended\r\n## CAD Workbench 0.4.39\r\n\r\n### New tools\r\n- **Bridge Surface**: a smooth (G2) or chamfered transition between two open surfaces, with trimming and end options.\r\n- **Remove Cut (X)**: removes Split Face and Loop Split edges without changing the shape.\r\n- **Make Instances** for arrays: copies follow later edits of the original.\r\n- **Extrude Face**: New Body / Same Body (J), also on open surfaces and on faces that close on themselves.\r\n\r\n### Improvements\r\n- **Push Face** works on curved faces and several faces, and rebuilds neighboring rounds.\r\n- **Fillet** can run into flat ends of joined bodies in more cases.\r\n- **Booleans** accept open bodies whose openings are flat.\r\n- **Mirror**: the plane snaps to geometry; Live and Copy mirrors are listed in the original's History.\r\n- **Loop Split** snaps to edge midpoints.\r\n- **Join Curves (J)** fills a closed flat contour at once.\r\n- **Rebuild Curve** follows chains of lines and rounds better.\r\n- **Edit Surface** panel has OK and Cancel.\r\n- **Rectangular Array** has stretch arrows; the **Radial Array** center snaps to face centers.\r\n- **History** highlights a step's faces on the finished body.\r\n- Menus are grouped under headings.\r\n- User guide in English and Russian.\r\n- And more.\r\n\r\n---\r\n\r\n## На русском\r\n\r\n### Новые инструменты\r\n- **Bridge Surface**: плавный (G2) переход или фаска между двумя открытыми поверхностями, с обрезкой и выбором формы концов.\r\n- **Remove Cut (X)**: убирает рёбра от Split Face и Loop Split, не меняя форму.\r\n- **Make Instances** в массивах: копии повторяют дальнейшие правки оригинала.\r\n- **Extrude Face**: переключатель New Body / Same Body (J), работает и на открытых поверхностях, и на замкнутых гранях.\r\n\r\n### Улучшения\r\n- **Push Face** работает на кривых и нескольких гранях и перестраивает соседние скругления.\r\n- **Fillet** чаще справляется со скруглениями, которые доходят до плоских торцов объединённых тел.\r\n- **Булевы операции** принимают открытые тела с плоскими отверстиями.\r\n- **Mirror**: плоскость привязывается к геометрии, Live и Copy видны в History оригинала.\r\n- **Loop Split** привязывается к середине рёбер.\r\n- **Join Curves (J)** сразу заливает замкнутый плоский контур.\r\n- **Rebuild Curve** точнее повторяет цепочки из прямых и скруглений.\r\n- **Edit Surface**: в панели есть OK и Cancel.\r\n- **Rectangular Array** растягивается стрелками, центр **Radial Array** привязывается к центрам граней.\r\n- **History** подсвечивает грани шага на готовом теле.\r\n- Меню разбиты на группы с заголовками.\r\n- Руководство на английском и русском.\r\n- И многое другое.\r\n",
+  "last_covered": "0.4.27",
+  "behind": 1,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "DrunkOnJava/rvt-rs@v0.31.0",
+  "repo": "DrunkOnJava/rvt-rs",
+  "name": "rvt-rs",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.31.0",
+  "title": "v0.31.0",
+  "url": "https://github.com/DrunkOnJava/rvt-rs/releases/tag/v0.31.0",
+  "date": "2026-12-23T23:34:25Z",
+  "found_at": "2026-12-24T06:04:22Z",
+  "notes": "0.31.0 draws files from Revit 2015 to 2022 from the shapes saved in them, as it did\nfiles from 2023 on. Until now an element whose shape rvt-rs can't work out was a box\nthere unless `--saved-meshes` was given. In walls of several layers each layer now\nends where Revit ends it at most corners and joints. And a mesh that many elements\nshare is written once, which makes a model with many bolts, chairs or mullions much\nsmaller: the BIM4LCA office goes from 123 to 77 MB as IFC and from 69 to 35 MB as GLB.\n\nNew to ask for: `rvt-ifc --nested-parts` keeps a family together with the parts nested\nin it, `--no-reinforcement` leaves the reinforcing bars out, `--site-lines` writes a\nsports field's markings, and `rvt-elements --all` lists every element saved in a file.\n\nA file from Revit 2023 or later takes as long to export as with 0.30.0 (0.90 to 1.04\ntimes, on 16 files) and as much memory. One from Revit 2015 to 2022 takes 1.2 to 1.6\ntimes as long and up to 15 % more memory (21 of Autodesk's samples, of 2016 to 2021),\nsince its shapes are read now. On Linux on arm64 the release's own programs take a\nfifth to a third less time than 0.30.0's.\n\nThanks to everyone whose work is in it: WallanceLee (five changes, and the comparisons\nwith Revit 2019 behind the glazed roofs, the curtain panels, the rooms and the list of\nevery element), puzzbobb (two: the names of built-in parameters, and the parameters of\nRevit 2008 to 2010), shifatrHtH (the repair of saved corners) and Blogbotana (how a\nfamily lists the parts nested in it); to HWT-25, whose runs on a model that can't be\nshared found the beams that were too heavy; and to yuriyu-webiya, who asked for nested\nparts.\n\nOn ten projects that are kept apart from this work, most of them saved by Revit 2018 to\n2023, 51.8 % of 4,265 elements have Revit's body, where 27.1 % had. Of their 1,284 walls\nit's 39.5 %, where 37.4 % had.\n\nOn the 42 public models that the rules are worked out on (some are one building in\nseveral states), this is how much rvt-rs writes as Revit does, over the elements that\nits export and Revit's own both hold:\n\n| | 0.30.0 | 0.31.0 |\n|---|---:|---:|\n| Walls with Revit's body | 68.4 % | 88.7 % |\n| All elements with Revit's body | 92.5 % | 94.8 % |\n| Openings in walls that nothing fills | 86.9 % | 90.2 % |\n| Quantities equal to Revit's | 93.4 % | 94.3 % |\n| Property values equal to Revit's | 95.3 % | 95.5 % |\n| Elements with Revit's materials | 99.8 % | 99.8 % |\n| Elements on Revit's storey | 99.96 % | 99.96 % |\n| Elements in Revit's room or space | 100 % | 100 % |\n\nOf 388,212 property values and quantities compared, 15 are different, as in 0.30.0.\nThe rest of what isn't equal isn't written.\n\n### Upgrading from 0.30\n\n- **Files from Revit 2015 to 2022 get larger and take longer,** since they hold shapes\n  where they had boxes: Autodesk's `rac_basic` goes from 2 to 23 MB. `--no-saved-meshes`\n  (`SavedMeshChoice::Off` in Rust) writes the boxes, as before.\n- **Rust, breaking:** `IfcModel` has two new public fields, `site_footprints` and\n  `opening_solids`. A literal that names every field needs them, or\n  `..Default::default()`.\n- A match on `IfcEntity` meets a new last variant, `LeftOut`: an element that draws\n  nothing, which the writers skip.\n- **In the IFC file,** look for:\n  - an `IfcMappedItem` where a body was an `IfcTriangulatedFaceSet`, for the elements\n    that share a mesh, as in Revit's own exports. A reader has to follow it to the\n    `IfcRepresentationMap`;\n  - an `IfcRoof` with no body of its own for a roof of sloped glazing: its panels and\n    mullions are its parts now;\n  - no element for a family instance that draws nothing itself, such as a connection\n    node made of nested plates and bolts. Those stay;\n  - the bolts, washers and embeds of steel connections, as `IfcBuildingElementProxy`;\n  - an opening that's a solid of faces, where a door's or window's family cuts one.\n- **In the diagnostics,** `release_outside_2023_to_2027` is\n  `release_outside_2015_to_2027`. `wall_cu",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.71.0",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.71.0",
+  "title": "SolidCraft v0.71.0",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.71.0",
+  "date": "2026-12-24T04:55:14Z",
+  "found_at": "2026-12-24T06:04:22Z",
+  "notes": "**Before you update:** keep a copy of a design before you save it in 0.71.0; 0.70.0 warns when it opens the newer file, and something may be missing. A few tools can still give a wrong part without a warning. They are under **Known problems**, after the highlights.\n\nSolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/bherbruck/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/bherbruck/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.71.0 is listed below, and the\n[roadmap detail](https://github.com/bherbruck/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations.\n\n**Highlights**\n- A new look for the 3D view:\n  - Parts look like real parts: softer studio light, a satin metal finish, lighter edge lines, and shading in corners. Materials and colours saved in your designs are unchanged; all parts are seen in the new light ([#38039](https://github.com/tangency-labs/solidcraft/pull/38039)).\n  - Prefer the old look? Choose **Classic** under Preferences > Graphics > 3D look ([#38103](https://github.com/tangency-labs/solidcraft/pull/38103)).\n  - Corner shading is now on for everyone; turn off Ambient occlusion in Preferences > Graphics if your computer is slow.\n\n  ![The same part in 0.70.0 (left) and 0.71.0 with the new look (right)](https://github.com/tangency-labs/solidcraft/releases/download/v0.71.0/SolidCraft-0.71.0-3D-look.png)\n\n- Fixed since 0.70.0:\n  - Very large designs saved by 0.69 or earlier open again ([#36959](https://github.com/tangency-labs/solidcraft/pull/36959)), and opening or saving one no longer takes several times its size in memory ([#37164](https://github.com/tangency-labs/solidcraft/pull/37164); [#37346](https://github.com/tangency-labs/solidcraft/pull/37346)).\n  - A large design from an earlier version no longer freezes the window when its background rebuild is done ([#38179](https://github.com/tangency-labs/solidcraft/pull/38179)).\n  - An inaccurate imported STEP part in a design from 0.69 can be measured and picked again ([#37498](https://github.com/tangency-labs/solidcraft/pull/37498)).\n  - Joining two pieces of the same ball works again in many more positions ([#37341](https://github.com/tangency-labs/solidcraft/pull/37341), thanks @raykholo; [#38388](https://github.com/tangency-labs/solidcraft/pull/38388)).\n  - Sheet metal: a cut beside the end of an edge flange keeps the strip it should leave ([#37353](https://github.com/tangency-labs/solidcraft/pull/37353); [#37604](https://github.com/tangency-labs/solidcraft/pull/37604)), and a hole beside a sharply folded bend no longer cuts a slit in the bend ([#37448](https://github.com/tangency-labs/solidcraft/pull/37448), thanks @raykholo).\n  - Shell of lofts from a circle to a square, rectangle or hexagon builds again ([#37165](https://github.com/tangency-labs/solidcraft/pull/37165)), and so does cutting or joining a loft with G1 at both ends ([#38028](https://github.com/tangency-labs/solidcraft/pull/38028)).\n  - Offset Face on a rounded top works again when the move cuts open a hole in the side ([#38016](https://github.com/tangency-labs/solidcraft/pull/38016)).\n  - Boundary Surface with a crown gives a smooth dome instead of wrinkles ([#37444](https://github.com/tangency-labs/solidcraft/pull/37444)).\n  - A size typed with a space or comma between its thousands, such as `2 500 mm`, is refused with a message instead of being read as another size ([#35009](https://github.com/tangency-labs/solidcraft/pull/35009), thanks @dholzric). A few places are left; see Known problems.\n  - 32-bit Windows: the app opens on OpenGL where Direct3D 12 can't draw, or links the 64-bit download ([#37564](http",
+  "last_covered": "v0.66.0",
+  "behind": 7,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "anisiogoulart72/arkitetus@v1.2.0",
   "repo": "anisiogoulart72/arkitetus",
   "name": "arkitetus",
