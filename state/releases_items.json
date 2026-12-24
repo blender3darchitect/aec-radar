@@ -1,5 +1,102 @@
 [
  {
+  "id": "gromovsky84/CAD-Workbench@0.4.47",
+  "repo": "gromovsky84/CAD-Workbench",
+  "name": "CAD Workbench",
+  "kind": "blender-addon",
+  "status": "active",
+  "tag": "0.4.47",
+  "title": "CAD Workbench 0.4.47",
+  "url": "https://github.com/gromovsky84/CAD-Workbench/releases/tag/0.4.47",
+  "date": "2026-12-24T11:25:08Z",
+  "found_at": "2026-12-24T13:51:17Z",
+  "notes": "CAD Workbench 0.4.47\r\nNew in 0.4.47\r\nNew tools\r\n\r\nBox selection: drag a box around vertices, edges, faces or bodies. Left to right takes what is fully inside, right to left also takes what the box touches. Works while the Fillet or Chamfer panel is open.\r\nClose Curve (F): closes an open curve or connects two curve ends.\r\nTwo-sided extrusion: symmetric (Tab) or with its own length on the second side.\r\nCenter Arc: center, start, end.\r\n3D cursor snapping to CAD vertices, edges, faces and centers.\r\nDisplay pie menu (Z): Solid, Transparent, Wireframe, CAD edges, Studio / MatCap.\r\nImprovements\r\n\r\nBooleans work with several bodies in one step, and flush faces merge without seam lines.\r\nFillet and Chamfer can take all edges of a body at once and work better after Union.\r\nOverdrive builds larger rounds and closes corners where three edges meet.\r\nLive Mirror updates both halves while you drag, before OK, with no gap at the seam.\r\nPush Face is faster on spheres joined to other bodies.\r\nOffset Curve starts much faster on large bodies.\r\nTangent Arc follows contour corners and the curve at its second end.\r\nRadial Array: the center snaps to circle centers and the grid, and higher copy counts are more reliable.\r\nCurve points snap to the visible grid, and points of many trimmed or joined curves stay editable.\r\nThe origin of new Loft, Boolean, Array, Mirror and surface results is at the center of the body.\r\nConsistent lighting on bodies made from vertical sketches.\r\nClicks in the sidebar no longer get stuck while a tool panel is open.\r\nChanged\r\n\r\nAuto selection is now on the ` key (left of 1) instead of 0.\r\nSmooth G1 Seams was removed because it distorted shading on flat faces.\r\nAdded earlier, in 0.4.39\r\nBridge Surface: a smooth (G2) or chamfered transition between two open surfaces, with trimming and end options.\r\nRemove Cut (X): removes Split Face and Loop Split edges without changing the shape.\r\nMake Instances for arrays: copies follow later edits of the original.\r\nExtrude Face: New Body / Same Body (J), also on open surfaces.\r\nPush Face on curved faces and several faces, rebuilding neighboring rounds.\r\nBooleans on open bodies whose openings are flat.\r\nMirror plane snapping, Loop Split snapping to edge midpoints, stretch arrows in Rectangular Array.\r\nJoin Curves (J) fills a closed flat contour at once.\r\nUser guide in English and Russian.\r\nRequirements: Windows x64, Blender 5.2 or 5.3, Microsoft Visual C++ Redistributable 2015-2022 (x64). Remove the previous version and restart Blender before installing.",
+  "last_covered": "0.4.27",
+  "behind": 2,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "mitcad/Mitcad@v0.96.0",
+  "repo": "mitcad/Mitcad",
+  "name": "MitCad",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.96.0",
+  "title": "MitCad 0.96.0: calculate whether a part holds, and mill in more ways",
+  "url": "https://github.com/mitcad/Mitcad/releases/tag/v0.96.0",
+  "date": "2026-12-24T10:00:27Z",
+  "found_at": "2026-12-24T13:51:17Z",
+  "notes": "Merry Christmas from the MitCad team! Our present to you this year is\nSimulate, a new workspace.\n\nChoose a part, say where it is held and what loads it, and press Solve.\nMitCad shows in color on the part how far it bends and where it is\nstressed most. There are also studies for heat, 3D printed parts, model\naircraft, propellers and pumps.\n\nSimulate is new and experimental. It may have faults, some of them\nalready known, and its results can be wrong. Do not make anything by\nthem before you have checked them by hand or with another program.\n\nPlease try it over the holidays and tell us how it is to use: what was\nhard to find, which words were unclear, and where a result differs from\nwhat you know to be right. Help › Send Feedback takes your answer, and a\ndesign attached to it helps the most.\n\nCAM is still experimental too. If you have designs with Adaptive\nClearing, read the first points under Improved before you generate them\nagain.\n\nNew\n- Simulate (experimental): a new workspace, right after Design,\n  calculates how your parts behave in use. It has a tab for each kind of\n  study. (#653)\n- Simulate: Static shows how far a part bends, where it is stressed most\n  and how far it is from yielding. (#653)\n- Simulate: Modal shows the frequencies at which a part vibrates.\n- Simulate: Buckling shows the load at which a slender part gives way.\n- Simulate: Nonlinear calculates parts that bend a lot or stay bent.\n- Simulate: Fatigue shows how many times a part can be loaded before it\n  breaks. (#653)\n- Simulate: Thermal shows how warm a part gets, also over time. (#653)\n- Simulate: Thermal Stress shows what heat does to the part's shape and\n  stresses.\n- Simulate: Topology finds a stiff shape that uses less material and\n  makes a body of it.\n- Simulate: Print Strength calculates a 3D printed part with its walls,\n  infill and layers. (#653)\n- Simulate: Optimize Infill puts denser infill where the loads need it.\n  The 3MF file carries it to Bambu Studio, OrcaSlicer, QIDI Studio,\n  PrusaSlicer and UltiMaker Cura. (#653)\n- Simulate: Aerodynamics estimates how a model aircraft flies and tells\n  which weight to move.\n- Simulate: Test Flight lets you fly your model aircraft with the\n  keyboard.\n- Simulate: Propeller estimates a propeller's thrust and power.\n- Simulate: Pump estimates the pressure head and the power of a pump's\n  impeller.\n- Simulate: Airflow shows how air flows around a part. Its drag is not\n  checked at most speeds and sizes, and the results say so.\n- Simulate: Compare Results puts the results you kept side by side in\n  the aircraft, propeller, pump and airflow studies. (#653)\n- Simulate: the same studies can try a range of values of a parameter\n  and show the results of each. (#653)\n- Simulate: a study can have several load cases, each with results of\n  its own. (#653)\n- Simulate: a study can take an assembly's parts that touch, and the\n  bolts between them.\n- Simulate: a component placed several times can be studied in each of\n  its places.\n- Simulate: Save Report… writes the study as a web page or a PDF. (#653)\n- CAM: all of CAM is still experimental. Simulate every toolpath, and\n  run it first without stock.\n- CAM: 3D Adaptive Clearing roughs a 3D part. It cuts deep first at an\n  even load, and then comes back up the slopes in small steps.\n- CAM: Rest Machining in Adaptive Clearing clears only what a larger\n  tool left.\n- CAM: Predrill Positions in Adaptive Clearing lets the tool go down in\n  holes you have drilled.\n- CAM: V-Carve carves lettering, logos and imported outlines with a\n  pointed cutter. (reported in MitCad Cloud)\n- CAM: V-Carve can clear wide floors with end mills first. (#1280,\n  reported in MitCad Cloud)\n- CAM: V-Carve takes text that you type in its panel. (#1280, reported\n  in MitCad Cloud)\n- CAM: Trace runs the tool along lines, edges or text.\n- CAM: Deburr breaks the sharp edges of a part.\n- CAM: Helical Bore mills round holes to size.\n- CAM: Thread Milling cuts threads in holes and on round bosses.\n- CAM",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "jasonsutter87/sketchcraft@v0.3.26",
+  "repo": "jasonsutter87/sketchcraft",
+  "name": "SketchCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.3.26",
+  "title": "SketchCraft v0.3.26 — The picture first version",
+  "url": "https://github.com/jasonsutter87/sketchcraft/releases/tag/v0.3.26",
+  "date": "2026-12-24T10:07:39Z",
+  "found_at": "2026-12-24T13:51:17Z",
+  "notes": "The picture first version: windows show your model while you change it, there is a new welcome screen, and nine new plugins\nbuild decks, fences, furniture, plants, tiles, panels, gears, bolts and boxes.\n\n### Added\n- **Drop a SketchUp file on the window.** A `.skp` dragged in from your files is imported into the model you have open.\n  On a Mac, SketchCraft is also listed under **Open With** for `.skp` files; SketchUp stays the default if you have it.\n  Thanks to Fenrir.\n- **Nine new plugins to download**, from **Plugins** in the app or trysketchcraft.com/plugins. They are free and work offline.\n  - **Deck builder.** A deck from a size or a face, with its framing, posts, stairs and railing. Every part is named, so\n    Quantities and Cut list count them. The framing is a drawing aid: check your local building code.\n  - **Fences and gates.** Picket, privacy, slat, post and rail, wrought iron or mesh along a path, following sloping ground,\n    with single or double gates.\n  - **Furniture.** Tables, desks, benches, beds and chairs in Shaker, mid-century or modern styles, with soft edges, drawers\n    and wood grain.\n  - **Trees and plants.** Broadleaf trees, conifers, palms, birches, willows, shrubs, hedges, grasses and potted plants grown\n    from a seed, from low poly to detailed. Each is a component, so Scatter can spread it.\n  - **Tile and paving patterns.** Ten patterns, from herringbone to crazy paving, cut to the outline of any face, with a count\n    of whole and cut tiles and the waste.\n  - **Panels and lattices.** Honeycomb, Voronoi, louvre, slat, perforated, diamond and star panels, each one closed solid\n    ready for 3D printing.\n  - **Gears.** Spur, helical, herringbone, ring, rack and bevel gears with true involute teeth, and pairs that mesh.\n  - **Bolts, nuts and washers.** Metric M3 to M24 and inch 1/4 to 3/4 with real threads, a bolt set, and hole sizes. For parts\n    that matter, check the maker's data.\n  - **Finger-joint boxes.** Laser and CNC boxes with exact joints, lids and dividers, in one wood or two, put together or laid\n    flat for the Cut plan.\n\n### Changed\n- **Windows with your model in them.** Simplify, Print check, Bend / Taper / Twist and Render now show your model beside\n  the settings, and Simplify and Bend / Taper / Twist change it as you try things. Every window has one ✕ in its corner\n  and its actions along the bottom, the main one last. On a phone, windows come up from the bottom.\n- **A new welcome screen.** Pictures of the starter models, rendered in SketchCraft, with the one you point at shown\n  large. Each look is one card, in feet or metres depending on your language and region; Units changes it.\n- **Learn shows each lesson.** Lessons have their demo playing on the card.\n- **Settings has a list of its sections** on the left.\n\n### Fixed\n- Leaving Play or the Animate workspace while the animation runs always puts the model back as it was drawn; now and then it stayed posed.\n- **Textures from newer SketchUp files come in at the right size.** Floor tiles, wood and photos in files from SketchUp\n  2021 and later could show up many times too small, repeated over and over. They now use the size saved in the file,\n  and sit where they were placed on each face. Thanks to Fenrir.\n- **A preview never costs you a real step.** While Simplify or Bend / Taper / Twist shows its preview, shortcuts wait until\n  the window is closed, and Cancel takes back the preview and nothing else. If something else changed the model meanwhile,\n  the window says the preview stays in the model, stops previewing, and Undo takes the newest changes back.\n- In Build with friends, those windows no longer preview: each try used to change everybody's model, and a guest couldn't\n  take it back. Apply works as usual.\n- Simplify with nothing to cut (a box, say) no longer takes back your last edit when you close it.\n- With a dialog open, Space presses the button it is on. The drawing area used to take it. (In the panels beside the\n  draw",
+  "last_covered": "v0.3.23",
+  "behind": 3,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpenAEC-Foundation/open-pdf-studio@v2026.52.5",
+  "repo": "OpenAEC-Foundation/open-pdf-studio",
+  "name": "Open PDF Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.52.5",
+  "title": "Open PDF Studio v2026.52.5",
+  "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/tag/v2026.52.5",
+  "date": "2026-12-24T10:23:19Z",
+  "found_at": "2026-12-24T13:51:17Z",
+  "notes": "### What's New in v2026.52.5\n\n**Installer (Windows)**\n- The installer warns you when its file name was changed. It then says that it installs Open PDF Studio and where the official download is, and asks whether to go on. Updates and silent installations do not ask.\n- The first page shows who makes the program and that Cancel installs nothing.\n- The file properties show the maker and the original file name.\n\nPlease download Open PDF Studio only from [our releases page](https://github.com/OpenAEC-Foundation/open-pdf-studio/releases) or through the app's own updater. More about virus scanner warnings is in [this issue](https://github.com/OpenAEC-Foundation/open-pdf-studio/issues/1418).\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpenAEC-Foundation/open-pdf-studio@v2026.52.4",
+  "repo": "OpenAEC-Foundation/open-pdf-studio",
+  "name": "Open PDF Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.52.4",
+  "title": "Open PDF Studio v2026.52.4",
+  "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/tag/v2026.52.4",
+  "date": "2026-12-24T07:42:31Z",
+  "found_at": "2026-12-24T13:51:17Z",
+  "notes": "### What's New in v2026.52.4\n\n**Virus scanner warnings (Windows)**\n- Two things in our files that can make virus scanners suspicious are gone. The system files of Microsoft that we include keep their original signature, and the helper programs now show their name and version.\n- If your scanner still warns about this version, please tell us which scanner it is and the name of the detection, through the feedback button or in [this issue](https://github.com/OpenAEC-Foundation/open-pdf-studio/issues/1418).\n\n**Fixes**\n- Properties shows the line colour of a selected cloud or polygon.\n- Snapshot Tool in the right-click menu of a page captures an area. It only changed the cursor before.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "gromovsky84/CAD-Workbench@0.4.39",
   "repo": "gromovsky84/CAD-Workbench",
   "name": "CAD Workbench",
