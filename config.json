@@ -11,11 +11,15 @@
     },
     {
       "file": "addons.xml",
-      "title": "AEC Radar: add-ons & plugins (Blender, SketchUp, Rhino, Grasshopper, FreeCAD, Revit, IngeTrazo, SolidCraft)"
+      "title": "AEC Radar: add-ons & plugins (Blender, SketchUp, FreeCAD, Revit, IngeTrazo, SolidCraft)"
     },
     {
       "file": "environmental.xml",
       "title": "AEC Radar: environmental & building performance"
+    },
+    {
+      "file": "rhino.xml",
+      "title": "AEC Radar: Rhino & Grasshopper (Rhino Architect)"
     }
   ],
   "addon_words": [
@@ -180,7 +184,9 @@
         "rhino.inside OR rhinoinside",
         "topic:rhino3d",
         "topic:rhinoceros3d",
-        "rhinoscriptsyntax"
+        "rhinoscriptsyntax",
+        "\"rhino 8\" plugin",
+        "topic:rhino-plugin"
       ]
     },
     {
@@ -223,7 +229,10 @@
         "grasshopper component",
         "topic:grasshopper3d",
         "topic:grasshopper rhino",
-        "ghpython OR \"gh python\""
+        "ghpython OR \"gh python\"",
+        "\"grasshopper definition\"",
+        "\"grasshopper script\"",
+        "topic:grasshopper-plugin"
       ]
     },
     {
@@ -1057,6 +1066,13 @@
     ]
   },
   "routing": [
+    {
+      "tags": [
+        "RHINO",
+        "GRASSHOPPER"
+      ],
+      "feed": "rhino.xml"
+    },
     {
       "tags": [
         "LIGHTING",
