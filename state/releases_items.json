@@ -1,5 +1,24 @@
 [
  {
+  "id": "jasonsutter87/sketchcraft@v0.3.27",
+  "repo": "jasonsutter87/sketchcraft",
+  "name": "SketchCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.3.27",
+  "title": "SketchCraft v0.3.27 — The hands-on version",
+  "url": "https://github.com/jasonsutter87/sketchcraft/releases/tag/v0.3.27",
+  "date": "2026-12-25T06:58:26Z",
+  "found_at": "2026-12-25T13:44:26Z",
+  "notes": "The hands-on version: your own AI agent works on what you pick, phones get a screen of their own, and components can be\nopened inside components and swapped in place.\n\n### Added\n- **The AI panel: your own agent, in the model.** With Claude Code on your computer, open the **AI** tab, pick something\n  and say what you want (\"make it 5.2 m long and dark green\"). Only what you picked can change, deleting needs your yes,\n  and each answer shows what changed with an **Undo this** of its own. No SketchCraft account, credits or key (#947).\n- **The desktop app is an MCP server too.** The installed program answers `mcp --doc ...`, and the server has\n  `--only`, `--ask-deletes`, `--may-delete` and `--may-delete-also` to limit what an agent may change.\n- **Night renders and lighting per scene.** Render after sunset with Real sun, or choose Night, Moonlight or Artificial\n  lighting in More settings. Save a scene there to recall its camera, lighting, size and quality with the model.\n- **A new screen for phones.** The model fills it. Your five main tools are under your thumb, with the rest behind\n  **More tools**. Tap something to move, copy or delete it, or pull the drawer up for its properties. A tablet held upright\n  gets the same screen; on its side it has bigger buttons and the workspace tabs.\n- **Sharp corners on curves.** While you edit a curve, pick a point and choose **Sharp corner**: the curve is straight\n  between two corners and bends through the other points.\n- **Perspective on or off for a Layout view.** A 3D view on a page has a **Perspective** box; off, it is parallel and to scale.\n- **Longest side.** Type one length under Size to set the longest side of what's picked; the other sides grow or shrink\n  in the same proportion.\n- **Open a component inside a component.** Double-click a desk, then a leg in it, and edit the leg: every desk\n  changes. Esc or a click outside steps out one level. While a component is open you can select its parts, and placing\n  from the Library puts the new part inside it.\n- **Replace selected.** Select components, then right-click another one in the Library (one already in the model, a\n  saved part or a built-in) to swap them in place, in one undo step. Each keeps its tag, its material and the name you\n  gave it. A part inside a component keeps its top where it was. A part on its own in the model or in a group keeps its\n  bottom, and doors and windows keep their head height. **Replace selected, keep bottom** keeps any part's own bottom.\n\n### Changed\n- The `close` command steps out one level; `{\"cmd\":\"close\",\"all\":true}` goes back to the model. While a component is\n  open, `edit` opens only what is inside it.\n- **Make unique on several parts.** The selected copies of a component now get one new component to share. If you\n  select every copy, that component stays as it is.\n- **Make component from components.** Select components, alone or with faces and groups, to wrap them in a new one.\n\n### Fixed\n- **What a plugin builds stays selected.** On a slow computer or a big model, the part a plugin had just made could lose\n  its selection.\n- **Push/Pull opens the hole in more than one push.** A window or door pushed part way in, then on to the far side, goes\n  right through, as it does in one push. Before, the bottom of the pocket slid out of the back of the solid.\n- **Cut surfaces are filled inside their outlines only.** On a cut through parts that cross or touch themselves (a beam\n  through a post, a frame from a SketchUp file) the dark fill ran across the room, in the view and in renders (#942).\n- **No more black walls in parallel views.** The outline on the back of a thin board, such as drywall, was drawn in front of it.\n- **Back on Android closes one thing at a time:** a menu, a window, the drawer, the tool in hand, then the open group. Before, it\n  shut the app. With nothing open the app goes to the background and your model stays as it was.\n- **Zoom to fit shows the whole model in an upright window.** ",
+  "last_covered": "v0.3.23",
+  "behind": 4,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "ChanMeng666/archlang@v1.77.0",
   "repo": "ChanMeng666/archlang",
   "name": "ArchLang",
