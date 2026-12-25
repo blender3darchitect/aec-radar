@@ -1,5 +1,102 @@
 [
  {
+  "id": "ChanMeng666/archlang@v1.77.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.77.0",
+  "title": "v1.77.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.77.0",
+  "date": "2026-12-25T04:43:24Z",
+  "found_at": "2026-12-25T05:59:28Z",
+  "notes": "**Highlights**\n\n- `archlang context --for door` and six other topics print a typed signature: each clause, what it takes, and one error corrected.\n- A door, window or opening written a little beside its wall's line opens the wall right through.\n- `--overlay headroom` labels its clear-height lines in furnished rooms, and says why when a line gets no label.\n- Two hinged doors drawn as the leaves of one doorway count as one door and one entrance.\n- `lint` is faster on crowded storeys, and an `impact` reply no longer repeats a long text in every step.\n\nRead these before you upgrade; each has its entry below. Some plans get new warnings, so `--strict` can fail where it passed: `W_SWING_OBSTRUCTED`, `W_STAIR_TOO_STEEP`, `W_STAIR_SIDE_ENTRY`, `W_SWING_OVER_STAIR`, `W_OPENING_ABOVE_ROOF`, `W_ROOM_NO_CLEAR_PATH`, `W_DOOR_OFF_WALL`, `W_WINDOW_OFF_WALL`, `W_OPENING_OFF_WALL` and, with `--overlay headroom`, `W_HEADROOM_NOT_DRAWN`. `impact --lock` and `edit --lock` fail on a changed `clear` they used to pass. A plan with an opening beside its wall's line is drawn differently. `describe().access` lists a pair of door leaves as one edge, with the new `leaves` field. There is no new syntax and no new diagnostic code.\n\n### Added\n\n- `archlang context --for` gives a typed signature with the `door`, `window`, `opening`, `furniture`, `stair`, `void` and `level` topics (card AF18): each clause, whether it is required, what it takes and which kinds and placements take it; the statements it can name; diagnostic codes it can raise (not every one); and one error with its correction. It follows the spec's own line, which is unchanged. With `--json`, and in the MCP `reference` tool, it is the topic's `signature`. It is generated from the grammar lines, the kind tables and what the error catalogue's examples raise.\n- The hosted MCP viewer has \"Copy Plan JSON\" under a drawing compiled from `plan_json` (card RM9.163). In both MCP servers, a `compile` result for a call that passed `plan_json` now ends with `plan_json_hash`, the SHA-256 of that object's canonical text (RFC 8785: keys sorted, no whitespace). The viewer offers the copy only when that hash matches the call's own input, and the text it copies has that hash.\n- In the playground's editor, a plan that does not compile now says which text the drawing is of, and an error with no automatic fix shows its next step beside the message (card RM9.212). \"Copy for a report\" copies the diagnostic codes, the version and the words \"playground editor\", and nothing of your plan; a link opens the issue page. Where the compiler gives no code, the panel lists what to try instead.\n\n### Changed\n\n- `lint()` is faster on storeys crowded with walls, openings or rooms, with the same findings (card RM9.153). `W_WALL_END_SHORT` now tests only the walls in front of each wall end: 2,500 separate walls take about 20 ms where they took 0.7 s. `W_FLOOR_UNASSIGNED` reads each opening once and only the rooms and surfaces near each walled region: 361 walled regions beside 4,000 surfaces take about 0.2 s where they took about 4 s. `W_ANNOTATION_OVERLAP` words a door once, however many labels stand in its swing. The first two count this work. Where thousands of walls stand a few millimetres apart (4,900 walls 2 mm apart took 12 s), the wall-end check now stops at the storey's step budget, keeps the slits it found and files `enclosure-budget` (`point-tests`) in the coverage report, or `plan-budget` past the plan's total; `W_EXTERIOR_RING_OPEN` then reports nothing on that storey if a free end of its exterior walls was not reached, since the gap could be a slit.\n- **`@chanmeng666/archlang-3d` 0.15.0** (`packages/archlang-3d/CHANGELOG.md`): sections draw the finished lining a pitched roof declares, opened by its roof windows, voids and chimneys; roof plans tell apart roofs that share an oblique eave; and a list of slab, curved-wall and chimney cases drawn wrong is corrected. Its peer range stays `^1.76.0`.\n- **`@chanmeng666/archlang-mcp`",
+  "last_covered": "v1.74.1",
+  "behind": 3,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.76.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.76.0",
+  "title": "v1.76.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.76.0",
+  "date": "2026-12-25T00:57:29Z",
+  "found_at": "2026-12-25T05:59:28Z",
+  "notes": "**Highlights**\n\n- `archlang edit` changes one room's width by one number and refuses when an element you locked would change. It works on a plan of one storey, written without `level` blocks. The library and the MCP servers have it too.\n- `archlang impact` compares every storey, not only the lowest, and says what it did not compare.\n- Stairs: `flight … risers <n>` writes a flight's steps down, a door can stand on a stair landing, and a stair can end on winders.\n- Roofs: wall dormers, gables whose two sides differ, and a wing that meets the main roof at two valleys. The 3D package's sections and elevations now draw pitched roofs.\n- Checks are more exact: columns count at doors, fixtures and walks, attic openings are compared with the roof below, and hints that led to another warning are corrected or no longer given.\n\nRead these before you upgrade; each has its entry below. Some plans get new warnings, so `--strict` can fail where it passed: `W_FURN_CLEARANCE`, `W_SWING_OBSTRUCTED`, `W_WC_SIDE_CLEARANCE`, `W_FURNITURE_OVERLAP`, `W_DOORWAY_BLOCKED`, `W_ROOM_NO_CLEAR_PATH`, `W_PATH_TOO_NARROW`, `W_CIRCUITOUS_PATH`, `W_OPENING_ABOVE_ROOF`, `W_OPENING_ABOVE_LINING`, `W_ROOM_PAST_ROOF`, `W_EXTERIOR_RING_OPEN` and `W_ROOF_CONFLICT`. `impact --lock` fails on changes it used to pass. Some corners and curved walls are drawn differently, and areas and `bbox_outer` can move with them. Many overlapping arc walls can reach `E_DRAWING_LIMIT` earlier. In the library, call `treadCount` as `runs.map((r) => treadCount(r))`; TypeScript callers that construct a full `LintRuleset` must supply `frontBodyDepthMm` (`number | null`); a plugin that replaces a built-in kind must return every field the built-in returns, and a plugin wall whose `material` is outside the language's list is now rejected with `E_PLUGIN_SHAPE`. There are five new codes: `E_DOOR_LANDING`, `E_OUTDOOR_STEPS`, `E_ROOF_DORMER`, `E_ROOF_SIDE` and `E_STAIR_RAIL`. No code was removed.\n\n### Added\n\n- The editor example `tools/editor-host` has a third edit (card AF35): `shared-set.mjs` widens one placed bedroom set of the Kit of Parts example, or the shared component behind it, under a grant for one set, a grant for the component, or a trial. It compares the resolved plans on every storey and every import read, so a shared change that reaches a locked bed in another room is refused and the one-set edit is offered instead. `handoff.mjs` hands a draft to a second process with its permit and the next task, and refuses when either has a gap (card AF57). `grant.mjs` accepts a requested width change that moves other rooms by less than 10 mm, which it refused as outside the scope, and counts a draft that throws when it is read as a try, with the reason `unreadable-draft` (card RM9.332). `shared-wall.mjs` checks the clear spans from the same brief as the centreline widths (card RM9.333). An edit whose report left something out is refused (card RM9.506). The README says what a lock protects: the element it names, not what stands in a locked room, and never a piece without an `id=`.\n- `archlang impact` compares every storey (cards RM9.504 and RM9.381, #1909, reported by gerontec). The new `other_storeys` holds `changed`, `held`, `unknown` and `totals` for each storey other than the lowest that has a changed, held or unknown row, level with level, and the text lists them under `Changed on level 2` and `Held on level 2`. Every JSON report has `coverage`: per part (`elements`, `roofs`, `totals`, `diagnostics`, `keeps`, `id_deltas`, `other_storeys`) the storeys compared on each side, those that were not, such as one only one plan has, and `unresolved` when a side does not resolve. `not_read` names what was left out of a storey that was compared: of a wall, all but its line and thickness; of a roof above the lowest storey, its ceiling, `edges` words and `status`; of both, one marked `status demolish` and a move of 10 mm or less. The text says all this after `Changed` on a plan of several storeys, when t",
+  "last_covered": "v1.74.1",
+  "behind": 2,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "datadrivenconstruction/OpenConstructionDesign@v2.1.1",
+  "repo": "datadrivenconstruction/OpenConstructionDesign",
+  "name": "OpenConstructionDesign",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.1.1",
+  "title": "OpenConstructionDesign v2.1.1",
+  "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/tag/v2.1.1",
+  "date": "2026-12-25T00:42:07Z",
+  "found_at": "2026-12-25T05:59:28Z",
+  "notes": "OpenConstructionDesign v2.1.1.\n\n## Which file to download\n| Your computer | File |\n|---|---|\n| Windows 10/11 | the one ending in `-windows-x64.zip` |\n| Linux | the one ending in `-linux-x64.tar.gz` |\n| Linux on an ARM64 (aarch64) computer (beta) | the one ending in `-linux-arm64-beta.tar.gz` |\n| Mac with Apple silicon (beta) | the one ending in `-macos-arm64-beta.tar.gz` |\n| Mac with Intel (beta) | the one ending in `-macos-x64-beta.tar.gz` |\n\nUnpack it anywhere and start `ddc-app`. No installation and no account needed.\n\n## If the system warns you\n- **Windows:** the program is not signed yet. Choose **More info**, then **Run anyway**.\n- **Mac:** the beta is ad-hoc signed, not notarized, and was not tested on a Mac. Copy the app to Applications; if it is blocked, choose **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/OpenConstructionDesign.app`.\n- **Linux ARM64:** the beta is built by CI and was not tested on real ARM hardware yet. Please tell us how it runs on your device.\n- GitHub shows the SHA-256 of every file in the list below, so you can check your download.\n\n## What is new\n**Please check members, foundations and reinforcement that were sized with 2.0.7, 2.0.8 or 2.1.0.** Sections and footings could come out too small, and reinforcement too weak. This concerns timber beams and columns, steel beams without a slab on them, inner columns under beams that run over supports and their footings, round concrete columns, pads, strip and combined footings, pile caps, rafts, and the stirrups and top bars of concrete beams. The update changes no size and no bar that is already in a project. To redo them, delete the old foundations and reinforcement, then run member sizing, foundation sizing and reinforcement again: columns and walls that have a foundation, and elements that have bars, are skipped. Have the result checked by an engineer.\n\n### Structure: modal analysis and frame loads\n\n- Correction to 2.1.0 (and preview 1.5.0-preview.11): modal analysis left the own weight of slabs out of the mass, so periods were too short and base shear too small. The own weight of all slab layers and the permanent load cases are now counted, each once. Modal results made before are marked as out of date in the window, the report, the IFC file and the assistant's answers: run the analysis again and have the result checked by an engineer.\n- Variable loads and walls are not in the mass. Every result says so and gives the tonnes of slabs and loads that do not rest on the frame.\n- The weight of a layered slab is the sum of its layers. Before, the density of the thickest layer was used for the whole thickness, also in the static part of the modal analysis.\n- A slab without edge beams now rests on the columns under it, each with the area nearest to it. The same holds for the part of a slab beside an edge beam that is too short. Before, such loads were lost in the frame calculation without a warning, or only with a line in the list of warnings. The frame does not calculate the slab itself, nor punching. No released version had a place to enter load cases, so projects made with the app hold no static results to run again.\n- A slab with a full edge beam or wall still goes to that edge, even when other columns stand under it. Those columns get too little load, so the result is marked as one to check and names the slab.\n- A slab or load that finds no support marks the result as one to check, with the tonnes that are missing. Materials without a density are named with the result.\n\n### Structural sizing: sizes grow when it runs again\n\n- Floor loads were shared among beams, columns and walls on a coarse grid, and a piece as near to two of them went to one of them: on regular column grids of 5 to 9 m a single column could get clearly too little or too much load (2.0.7 to 2.1.0). Delete footings and bars sized with those versions first, then run the three commands again.\n- A column at a slab corner that p",
+  "last_covered": "v1.4.1",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpenAEC-Foundation/open-pdf-studio@v2026.52.7",
+  "repo": "OpenAEC-Foundation/open-pdf-studio",
+  "name": "Open PDF Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.52.7",
+  "title": "Open PDF Studio v2026.52.7",
+  "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/tag/v2026.52.7",
+  "date": "2026-12-24T23:22:50Z",
+  "found_at": "2026-12-25T05:59:28Z",
+  "notes": "### What's New in v2026.52.7\n\n**Printing**\n- Facing pages: print two consecutive pages side by side on one sheet at 100 %, without a gap. Two portrait A4 pages make one landscape A3. You can print the first page alone, as a cover. Works for a printer and for Save as PDF.\n\n**Rotated shapes and other editors**\n- Rectangles you rotate here now store their angle in the way other editors do.\n- A rectangle or ellipse that was turned in another editor opens with the new angle.\n- Rotated rectangles from other editors open at their real size, also on rotated pages.\n- Moving a rotated shape keeps its exact angle.\n\n**Markups**\n- Note icons from other editors look the way they were saved.\n- Clicking an area label that you dragged outside its area selects the area.\n- Changing a number in the ribbon no longer removes the cursor from the field you are typing in.\n\n**Drawing**\n- Very thin lines in certain colour gradients no longer disappear.\n\nWe tested facing pages with Save as PDF, not on a real printer. Please tell us through the feedback button if something does not print correctly.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.72.0",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.72.0",
+  "title": "SolidCraft v0.72.0",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.72.0",
+  "date": "2026-12-24T22:58:43Z",
+  "found_at": "2026-12-25T05:59:28Z",
+  "notes": "**Before you update:** keep a copy of a design before you save it in 0.72.0; 0.71.0 warns when it opens the newer file, and something may be missing. A few tools can still give a wrong part without a warning. They are under **Known problems**, after the highlights.\n\nSolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/bherbruck/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/bherbruck/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.72.0 is listed below, and the\n[roadmap detail](https://github.com/bherbruck/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations.\n\n**Highlights**\n- New:\n  - Forms: a **Surface / Cage** choice. Cage shows the control cage itself, and you edit that; Surface, the default, works as before ([#38225](https://github.com/tangency-labs/solidcraft/pull/38225)).\n  - Forms: Bridge takes segments, a twist and a blend, and joins openings with different numbers of points ([#38358](https://github.com/tangency-labs/solidcraft/pull/38358), thanks @GrumpyOldNerd).\n  - 3D sketch: 3D Blend Curve joins two curves with up to G4 continuity, and the blend follows when they change ([#35062](https://github.com/tangency-labs/solidcraft/pull/35062), thanks @thocsmith).\n  - Draft: turn on **Tangent** to fill the undercut below a round side with walls that touch it. Oblique pulls and freeform faces are refused ([#36563](https://github.com/tangency-labs/solidcraft/pull/36563), thanks @maxwxyz).\n  - Edit Face: the move of a control point can be an expression that follows the parameters ([#37565](https://github.com/tangency-labs/solidcraft/pull/37565)).\n  - For scripts, the CLI and AI agents: `inspect.terminals` lists the pads, pins and sockets of a part ([#32714](https://github.com/tangency-labs/solidcraft/pull/32714), thanks @oursland), and `inspect.holes` tells stepped bores apart by all their steps ([#37764](https://github.com/tangency-labs/solidcraft/pull/37764), thanks @raykholo).\n  - Loft: a section can be a flat loop of a 3D sketch ([#33026](https://github.com/tangency-labs/solidcraft/pull/33026), thanks @thocsmith).\n  - Sketch: groups can contain text ([#34554](https://github.com/tangency-labs/solidcraft/pull/34554), thanks @bciuca).\n  - Assistant: a **Save notes** checkbox, off by default, adds each request that changes the design to the design's notes ([#34907](https://github.com/tangency-labs/solidcraft/pull/34907), thanks @phobicdotno).\n- Fixed since 0.71.0:\n  - Extrude with a taper: a side no longer runs through the one across from it, and a small round that is used up goes on as a sharp corner. 0.71.0 and 0.70.0 could give a wrong part here without a message, so check older designs. Some outlines with round-ended slots are still refused ([#39182](https://github.com/tangency-labs/solidcraft/pull/39182); [#38211](https://github.com/tangency-labs/solidcraft/pull/38211), thanks @raykholo).\n  - Offset Face: moving a face past a round beside it leaves no extra material ([#38892](https://github.com/tangency-labs/solidcraft/pull/38892), thanks @PaddleStroke).\n  - Thicken and Offset Surface: a patch with round ends gets the right wall ([#38617](https://github.com/tangency-labs/solidcraft/pull/38617)).\n  - Sheet metal: overlapping holes through a bend no longer delete the bend ([#38815](https://github.com/tangency-labs/solidcraft/pull/38815)).\n  - Shell: walls beside a ball, on lofts and on thin ducts build again as in 0.70.0, and designs saved with one follow edits again ([#39070](https://github.com/tangency-labs/solidcraft/pull/39070); [#38766](https://github.com/tangency-labs/solidcraft/pull/38766); [#39354](https://github.com/tangency-labs/so",
+  "last_covered": "v0.66.0",
+  "behind": 8,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "flatlogic/cadground@v0.5.0",
   "repo": "flatlogic/cadground",
   "name": "cadground",
