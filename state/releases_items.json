@@ -1,5 +1,84 @@
 [
  {
+  "id": "layer87-labs/nosquare@v0.14.1",
+  "repo": "layer87-labs/nosquare",
+  "name": "Nosquare",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v0.14.1",
+  "title": "Release v0.14.1",
+  "url": "https://github.com/layer87-labs/nosquare/releases/tag/v0.14.1",
+  "date": "2026-12-26T10:04:08Z",
+  "found_at": "2026-12-26T13:01:14Z",
+  "notes": "### Fixes\n\n- A measured room with the datum point stays determined when rough coordinates are recorded for its corners as well, and so does what measurements join to it. Before, it was drawn dashed and `check` said that measurements are missing. A wall between such a room and corners that only the plan places stays dashed until measurements tie the two. (#215)\n\n### Assets\n\n| File | Size | SHA-256 |\n| --- | ---: | --- |\n| [SHA256SUMS](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/SHA256SUMS) | 805 B | `c00dbca16281ee96587190853bee629a5cd5e46c2e773cd0986340058cb2ed05` |\n| [SHA256SUMS.sigstore.json](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/SHA256SUMS.sigstore.json) | 9.9 KiB | `8dcd31dfc67fb168767d2ee434d527c203965b57f8acb3ff135f1ee5f1f07137` |\n| [nosquare_0.14.1_darwin_amd64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_darwin_amd64.tar.gz) | 17.1 MiB | `810b2b9181d6549ea0e08007491e15b87acfbe3f11d074a8bb707ed637cea91b` |\n| [nosquare_0.14.1_darwin_arm64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_darwin_arm64.tar.gz) | 15.8 MiB | `ba2b5f58ac06b420d62f14bb93c58ab15dfb8efa26817cee28a556291a514046` |\n| [nosquare_0.14.1_linux_amd64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_linux_amd64.tar.gz) | 16.8 MiB | `630b9b536d46551b1ebe9551c133cdc53e70cd4822c1ff212a740c1c05931b2b` |\n| [nosquare_0.14.1_linux_arm64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_linux_arm64.tar.gz) | 15.1 MiB | `e8770c812dee6badc6c8073535de0e07fb3407dbee6c4e901a5f5e12970c2268` |\n| [nosquare_0.14.1_program.spdx.json](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_program.spdx.json) | 73.4 KiB | `5e32835317d2f30d816d84fccd1fe72dbfd5ab182494ca749197b3c3c4db21b8` |\n| [nosquare_0.14.1_viewer.spdx.json](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_viewer.spdx.json) | 2.2 KiB | `10dc93927a50ce5df97ab7b0d9ecab9afc9925bb76eb77bb26c35d1e5b889b32` |\n| [nosquare_0.14.1_windows_amd64.zip](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_windows_amd64.zip) | 17.3 MiB | `a7ecf2d5d80c36b71e90d16cc05db642ed8b806ddb2c65e2bb0ab6d53992ba25` |\n| [nosquare_0.14.1_windows_arm64.zip](https://github.com/layer87-labs/nosquare/releases/download/v0.14.1/nosquare_0.14.1_windows_arm64.zip) | 15.3 MiB | `44490f7b60df43a8ee138edfa3efdc19e078aef23460ff1146b6d17b97b025f8` |",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.79.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.79.0",
+  "title": "v1.79.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.79.0",
+  "date": "2026-12-26T12:40:40Z",
+  "found_at": "2026-12-26T13:01:14Z",
+  "notes": "Read these before you upgrade; each has its entry below.\n\n**New warnings.** `--strict` can fail where it passed:\n\n- `W_DIMENSION_MISMATCH` is new: a ratio, a number per length, or a sum of a length and an area, read as a length, and a length read as an angle, in a plan that writes a length with a unit or reads a room-edge datum. `W_AREA_AS_LENGTH` now also reports two different lengths multiplied in such a plan, and, with no unit written, a circle room whose radius is a name times itself and an imported component whose body multiplies a name of its own file by itself (`let A = W*W`).\n- `W_JSON_RENAMED_ID` and `W_JSON_SWING_CONFLICT` are new, for Plan JSON documents only.\n- `W_SET_VALUE_WORD` names every key a `set` rule does not read, and `W_TITLE_OVERFLOW` a long Chinese, Japanese or Korean title.\n- `W_NO_ENTRANCE`, `W_ROOM_UNREACHABLE`: where a storey draws a street or a path, a door onto ground shut in on every side is no way in. A room walked to from the front door instead can get `W_PATH_TOO_NARROW` or another warning about the way to it.\n- `W_ROOM_DISCONNECTED`, `W_ROOM_UNREACHABLE`, `W_PATH_TOO_NARROW`: a room walled in again where a wall is demolished is cut off, and a passage a demolished wall leaves is measured between the faces of the walls that stay. A finer sheet scale on such a plan can bring `W_DRAWING_OVERFLOW`.\n- A `column` at a wall end that nothing meets is no longer taken for part of the wall, so it stands in the way: `W_SWING_OBSTRUCTED`, `W_PATH_TOO_NARROW`, `W_FURNITURE_OVERLAP` and the doorway warnings can appear there.\n- `W_DIM_INSIDE` reads four more points along the line, so it can report a dimension that runs from a room out into the garden.\n- Stairs: a floor above that was not walked now is, so `W_PATH_TOO_NARROW` can appear there. A stair counts for the room at the edge it is stepped onto or off, so one boarded in a room nobody can reach gives the floor above `W_NO_ENTRANCE`, and one stepped off in a bedroom gives the rooms behind it `W_ROOM_VIA_PRIVATE`.\n- `W_ROOM_NOT_EQUATOR_FACING` comes in place of `W_HABITABLE_NO_WINDOW` for a room lit only by glazed doors that face away from the equator side.\n- `W_HEADROOM_NOT_DRAWN` (with `--overlay headroom`) can name a line that had its label over a gap.\n\n**Warnings that stop** on plans that were right: `W_BATH_VIA_BEDROOM` in a studio; `W_HABITABLE_NO_WINDOW` and `W_BEDROOM_NO_WINDOW` in a room lit by a glazed door or a roof window; `W_ROOM_DISCONNECTED` and `W_ROOM_UNREACHABLE` for a room a stair or a lift reaches; `W_ROOM_VIA_PRIVATE` and `W_NO_ENTRANCE` over a stair whose middle, but not its end, lies under a bedroom or over a cupboard; `W_DIM_INSIDE` in the notch of an L-shaped house; `W_DOORWAY_BLOCKED` and `W_PATH_TOO_NARROW` at a wardrobe in a reach-in closet; and `W_EXTERIOR_RING_OPEN` beside some attic terraces.\n\n**Drawings and facts that change though the source does not:**\n\n- A wall end that nothing meets stops at its last point, where it ran on by half the wall's thickness. `bbox_outer`, net areas, wall quantities, the walk between rooms, the DXF and the 3D preview follow.\n- In a plan with `status demolish` walls, `dims auto` no longer draws the chains, radii and thickness figures of those walls, an `open between` runs on to the walls that stay (one of 2750 mm becomes 2900 mm), and a scale fitted to the sheet can be finer, because those walls no longer count as the building.\n- A coordinate exactly halfway between two `grid` lines on the negative side moves by one grid step, because a half now rounds away from zero. Rooms that shared an edge there can part without a message, so write such coordinates on the grid. The last printed decimal of a few negative numbers changes too.\n- The railing of a `void … polygon` whose ring has a small step is drawn deeper.\n- A door or opening on the landing of a stair that climbs past a storey stands at the height of the whole climb.\n- An imported component keeps the `set` rules of its own file, so its doors ma",
+  "last_covered": "v1.74.1",
+  "behind": 5,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "mitcad/Mitcad@v0.97.0",
+  "repo": "mitcad/Mitcad",
+  "name": "MitCad",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.97.0",
+  "title": "MitCad 0.97.0: make wings from airfoils, bend boards along saw cuts, and simulate rubber parts",
+  "url": "https://github.com/mitcad/Mitcad/releases/tag/v0.97.0",
+  "date": "2026-12-26T09:37:14Z",
+  "found_at": "2026-12-26T13:01:14Z",
+  "notes": "Wing makes a solid piece of a wing from the airfoils at its two ends.\nBend Board folds a board along the saw cuts you have made in it.\nSimulate can calculate rubber and TPU parts, which deform a lot.\n\nA drawing sheet has a Drafting tab with 2D tools for drawing on the\npaper. Place Component chooses the size of a screw by the hole you\nclick. Interference no longer lists a screw in its matching thread as a\nclash. Large sketches and assemblies answer sooner, and many faults you\nreported are mended. Thank you for every report.\n\nSimulate is still experimental: its results can be wrong. Do not rely on\nthem for a real part before you have checked them by hand or with\nanother program.\n\nCAM is still experimental too: check every toolpath and its machine code\nwith care before it runs on a machine. After the update, some of your\noperations are marked out of date once, such as Adaptive Clearing and\nDeburr. Generate them again before you post them.\n\nNew\n- Simulate: a nonlinear study can calculate rubber and TPU parts. If a\n  part folds onto itself, the study may stop before the full load is\n  reached. (#653)\n- Simulate: the Rubber group in Materials takes a rubber's constants,\n  the points of a tensile test or a Shore A hardness. MitCad brings no\n  rubber values of its own. (#653)\n- Simulate: in a nonlinear study with large displacements, touching\n  parts can separate, slide far and rub against each other. (#653)\n- Simulate: for a support that moves its faces, Results draws the force\n  against the movement. (#653)\n- Simulate: you can look at the load steps of a nonlinear study while it\n  is still being solved. (#1953)\n- Simulate: a vibration study tells how strongly a part shakes and how\n  large its stress gets. It has no tab yet: make it with an AI assistant\n  or a script. (#653)\n- Simulate: a drop study shows the highest stress in a part that falls\n  on a hard floor or is knocked, and what stays bent. It has no tab yet:\n  make it with an AI assistant or a script. (#653)\n- Simulate: a cooling study estimates how warm parts get in still or\n  moving air. It is not checked against measured heat sinks, and it has\n  no tab yet: make it with an AI assistant or a script. (#653)\n- Simulate: supports and loads show in the view while their panel is\n  open. (#1936)\n- Simulate: Results can show the supports and loads, the mesh edges and\n  a grid over the colors. (#1936)\n- Simulate: Color Scale offers Green to Red and Thermal beside Blue to\n  Violet. (#1936)\n- Simulate: Simulation Glyphs in Preferences draws supports and loads as\n  lines or shaded. (#1936)\n- Simulate: you choose what a report picture shows, such as mesh edges,\n  the color bar and a table of values.\n  ([report 2537](https://cloud.mitcad.org/feedback/2537))\n- Simulate: Save Report can also save each view as a PDF and an SVG.\n  ([report 2537](https://cloud.mitcad.org/feedback/2537))\n- Simulate: a warning tells you when a nearly flat mesh element may make\n  the largest stress of a body read too high. (#1945)\n- Simulate: a warning tells you when the strains of a stress-strain\n  curve look like percent, because MitCad expects fractions. (#1947)\n- CAM: Post Process and Simulate check a rack tool changer's own moves\n  against fixtures, keep-out zones and the stock.\n- 3D printing: nozzles you assigned by hand in a Bambu Studio project\n  are kept when you import it, and written back on export. (#1801)\n- 3D printing: Plate Settings assigns each filament of a plate to a\n  nozzle. (#1801)\n- Sketch: Airfoil draws a wing section from a NACA number, your own\n  values or a coordinate file.\n- Sketch: Flip Sketch in the Sketch Palette turns the open sketch over\n  and shows it from its new side. (#1980)\n- Sketch: the cursor snaps to the control polygon of a Control Point\n  Spline. (#1920)\n- Sketch: Coincident, Midpoint and Collinear take the lines of a\n  spline's control polygon. (#1920)\n- Sketch: the tip of a spline handle takes Coincident,\n  Horizontal/Vertical and dimensions. (#1931)\n- Sketch: a splin",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612260802",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612260802",
+  "title": "bonsai-0.9.1-alpha2612260802 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612260802",
+  "date": "2026-12-26T08:02:45Z",
+  "found_at": "2026-12-26T13:01:14Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
   "id": "478201622/architecture-agent-skills@v1.1.0",
   "repo": "478201622/architecture-agent-skills",
   "name": "Architecture Agent Skills",
