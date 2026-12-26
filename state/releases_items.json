@@ -1,5 +1,473 @@
 [
  {
+  "id": "478201622/architecture-agent-skills@v1.1.0",
+  "repo": "478201622/architecture-agent-skills",
+  "name": "Architecture Agent Skills",
+  "kind": "agent-skills",
+  "status": "watch",
+  "tag": "v1.1.0",
+  "title": "v1.1.0 · 建筑设计 Agent 技能集",
+  "url": "https://github.com/478201622/architecture-agent-skills/releases/tag/v1.1.0",
+  "date": "2026-12-24T09:09:00Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "## 建筑设计 Agent 技能集\n\n解压下方的 **architecture-agent-skills.zip**，进入包含 `install.py` 的文件夹。安装器需要 Python 3.10 或更高版本。Windows 和 macOS 共用同一个包。\n\n```sh\npython install.py --agent codex\npython install.py --agent codex --apply\n```\n\n第一条命令预览安装位置，第二条安装六个技能。Claude Code 用户将 `codex` 换成 `claude`，Gemini CLI 用户换成 `gemini`。macOS 可使用 `python3`。已有安装可先用 `--diff` 查看差异，确认替换后用 `--apply --backup` 保留旧版。\n\n### 本版更新\n\n- 可单独安装或更新技能，支持环境检查、文件差异预览和备份回滚。\n- 任务书分析支持 Word 附图与注释、低文字量 PDF 页图、Excel 跨表数据和 DXF 基础图元。\n- 案例研究增加图片解码、文件容量与路径检查。曲面演示改善输出冲突提示。\n- 补充跨客户端项目交接说明和英文指南。Windows、Ubuntu 严格测试均已通过。\n\n[中文安装说明](https://github.com/478201622/architecture-agent-skills/blob/v1.1.0/README.md#全局安装) · [English guide](https://github.com/478201622/architecture-agent-skills/blob/v1.1.0/README.en.md#get-started) · [在线三维演示](https://478201622.github.io/architecture-agent-skills/) · [测试记录](https://github.com/478201622/architecture-agent-skills/actions/runs/51550937954)",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "MahdiGenius/mahdicad@61269ef",
+  "repo": "MahdiGenius/mahdicad",
+  "name": "MahdiCAD",
+  "kind": "app",
+  "status": "watch",
+  "tag": "61269ef",
+  "title": "Remove numeric keypad; stop zoom-out at 100% fit view",
+  "url": "https://github.com/MahdiGenius/mahdicad/commit/61269efdc202aaa7317640694200fa2ddbf75b77",
+  "date": "2026-12-25T21:34:55Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "Remove numeric keypad; stop zoom-out at 100% fit view\n\nTouch shell: drop the on-screen numeric keypad entirely (phone/tablet/classic); commands, coordinates and lengths are typed with the device keyboard, with the 44px suggestion rows kept.\n\nView: zooming out (pinch, wheel, nav/rail buttons, ZOOM Window) now stops at the fit view and the readout confirms 'Zoom 100%'. Views below the new 100% are refitted on startup, restore, rotation/resize and Zoom Previous. The 'Fit drawing' locator is removed since the drawing can no longer shrink below the fit; opening fit now measures the single-document tab row correctly in landscape.\n\nTests: 101 files / 1119 tests.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "RDG-coop/ridge@v0.105.57",
+  "repo": "RDG-coop/ridge",
+  "name": "Ridge",
+  "kind": "blender-addon",
+  "status": "watch",
+  "tag": "v0.105.57",
+  "title": "Ridge 0.105.57",
+  "url": "https://github.com/RDG-coop/ridge/releases/tag/v0.105.57",
+  "date": "2026-12-25T00:46:48Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "## Ridge 0.105.57\n\n- **Section drawings: a building hides what is behind it.** Trees behind a building, or behind the far walls of one the section cuts through, showed through it. Buildings and plants are now drawn together, the farthest first, so a cut building is solid and shows its far walls.\n- **QGIS: the \"Hidden areas (point clouds)\" layer is out of sight unless it is being edited.** It is unticked in the Layers panel by default; pressing Edit on a row of a point cloud's Hide Areas list (or Tab) shows it while you edit; after Refresh it is unticked again.\n\n**Not tested**: in real windows or on a Mac.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "layer87-labs/nosquare@v0.14.0",
+  "repo": "layer87-labs/nosquare",
+  "name": "Nosquare",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v0.14.0",
+  "title": "Release v0.14.0",
+  "url": "https://github.com/layer87-labs/nosquare/releases/tag/v0.14.0",
+  "date": "2026-12-25T21:24:41Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "### Features\n\n- 3D view: a look into a single room. The walls in front of it step back as before and now keep a thin outline, without windows and doors, so the size of the room stays readable. Sockets, switches and pictures on such a wall go with it, unless they are planned and the plan is shown; furniture and radiators stay. (#208)\n- \"Walls in front\" beside the name of the room makes all its walls solid with one tap (key `F`). The link remembers it (`front=solid`). (#208)\n- A building with a single room opens with this look into the room. Closing the room, or \"House\", \"With plot\" and \"Plot only\", leads back out. (#208)\n- `check_plan` also names what does not fit in a floor plan, such as a chain that does not add up to its total, before anything is entered. Before, only `enter_plan` said so. (#210)\n\n### Fixes\n\n- AI clients no longer get e-mail addresses of members. Whoever had no name in the account was in the measurements and to-do entries with the address, and an AI client could read it. It now reads \"the person of this connection\", \"another member\" or \"somebody else\"; only the address of a former member that somebody typed into free text stays. The pages in the browser and the stored files stay as they are. (#210)\n- The descriptions of the tools for AI clients say what each tool does and give no more orders. The advice is in the answers and in a new chapter of the guide, `estimates`. (#210)\n- The notes on heat loss and radio reach say more clearly that this is a rough estimate, the way Nosquare computes it at present, that nobody can rely on it, and that a professional has to check it. (#210)\n- AI clients are told correctly which tools can replace something: `add_observations` and `import_sheet` can replace an earlier value, and `sheet_link` keeps a record of the sheet in place of the oldest one. Clients may ask you before they use these tools. Connections that may only read still get measuring sheets. (#210)\n- `read_model` with an unknown part names the part and lists those there are, also without a building. (#210)\n- A selected wall in front of a room can be looked through and no longer hides the room. (#208)\n- When the view is turned slowly, a wall no longer flickers between solid and see-through. (#208)\n- In a building with one storey, closing the room shows the whole building again, with its roof and plot. (#208)\n- On a phone, the blue frame around the 3D view no longer appears after a tap. It comes with the keyboard only. (#208)\n- On an upright tablet, the card of an object no longer covers the buttons above the view while a room is open. (#208)\n- Entering a plan into a very large building needs less memory, so it is no longer refused now and then with \"the computation takes too much memory\" (#207).\n\n### Assets\n\n| File | Size | SHA-256 |\n| --- | ---: | --- |\n| [SHA256SUMS](https://github.com/layer87-labs/nosquare/releases/download/v0.14.0/SHA256SUMS) | 805 B | `90ddec8ce7b69fb01cd97ee44e6fc63fa6b1a1a51295ef7c15e05ea043b57ebc` |\n| [SHA256SUMS.sigstore.json](https://github.com/layer87-labs/nosquare/releases/download/v0.14.0/SHA256SUMS.sigstore.json) | 10.0 KiB | `0ce8bec6e101900d81d650ffb209412d0aa871f611da1daa333588d4e0c9c63b` |\n| [nosquare_0.14.0_darwin_amd64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.0/nosquare_0.14.0_darwin_amd64.tar.gz) | 17.1 MiB | `bcefe40a15096c8bcabc9fdc0e8cef76467e2bb64440c45541b6a78dac4b7444` |\n| [nosquare_0.14.0_darwin_arm64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.0/nosquare_0.14.0_darwin_arm64.tar.gz) | 15.8 MiB | `e4835927ec62312a367ef6c08eb48feb7539446f9d73840464adc54cb1fba178` |\n| [nosquare_0.14.0_linux_amd64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.0/nosquare_0.14.0_linux_amd64.tar.gz) | 16.8 MiB | `96ac46a7790e3ca7dd68f0179be7c0b34481fb9e851377e60fb82e051c07d674` |\n| [nosquare_0.14.0_linux_arm64.tar.gz](https://github.com/layer87-labs/nosquare/releases/download/v0.14.0/nosquare_0.14.0_linux_a",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "iam4shish-png/sunsketch-studio@v1.1.1",
+  "repo": "iam4shish-png/sunsketch-studio",
+  "name": "SunSketch Studio",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v1.1.1",
+  "title": "SunSketch Studio v1.1.1 (Portable Windows EXE)",
+  "url": "https://github.com/iam4shish-png/sunsketch-studio/releases/tag/v1.1.1",
+  "date": "2026-12-23T06:45:36Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "Portable non-admin Windows x64 executable (SunSketch-Studio.exe, no admin rights required). Unzip to any folder and double-click SunSketch-Studio.exe.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "SPACIO-TECHTONICS/ingetrazo-twinmotion-livesync@v1.0.0",
+  "repo": "SPACIO-TECHTONICS/ingetrazo-twinmotion-livesync",
+  "name": "IngeTrazo Twinmotion LiveSync",
+  "kind": "ingetrazo-ext",
+  "status": "watch",
+  "tag": "v1.0.0",
+  "title": "v1.0.0",
+  "url": "https://github.com/SPACIO-TECHTONICS/ingetrazo-twinmotion-livesync/releases/tag/v1.0.0",
+  "date": "2026-12-26T05:52:40Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "YiK1991/SurfaceTexture-GH@v1.0.0",
+  "repo": "YiK1991/SurfaceTexture-GH",
+  "name": "SurfaceTexture-GH",
+  "kind": "gh-plugin",
+  "status": "watch",
+  "tag": "v1.0.0",
+  "title": "SurfaceTexture-GH v1.0.0",
+  "url": "https://github.com/YiK1991/SurfaceTexture-GH/releases/tag/v1.0.0",
+  "date": "2026-12-23T05:25:33Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "## SurfaceTexture-GH v1.0.0 (Windows x64 / Rhino 8)\n\n只需 2 个节点（`Texture Picker` + `Surface Texture`），把灰阶高度图变成可直接 `Bake`、可 3D 打印 / CNC 加工的真实封闭三维实体纹理网格。\n\n### 亮点特性\n- **开箱即带 12 款原创无缝高度图**：`Ribs`、`Diamond Knurl`、`Carbon Weave`、`Leather Grain`、`Wave Ripple`、`Bark Wood`、`Hexagon`、`Dimples`、`Isogrid`、`Brick`、`Voronoi`、`Cross Grid`，支持 `+` 导入自定义 PNG，选中贴图随 `.gh` 自动打包不丢图。\n- **自适应细分（`Auto`）+ 手动边长（`Manual`）**：按纹理起伏自动在棱线与花纹处加密、在平坦区省面，也可随时接入 `Target Edge` 切换手动目标边长。\n- **多形态封闭输出**：支持平面、多面盒体（折边斜接封闭）、闭合圆柱（周向无缝 + 端盖闭口）、闭合球体（六面均匀包裹无极点拧花）、自由 NURBS 与网格。\n- **调参防卡死与内存守卫**：内置 `Run` 零开销暂停、400 万面硬上限与 `>= 4 GiB` 空闲内存保护。\n\n### 3 步安装\n1. 下载下方附件 **`SurfaceTexture-v1.0.0-Rhino8-win.zip`** 并解压。\n2. 将压缩包内的 `SurfaceTexture` 文件夹（包含 `SurfaceTexture.Grasshopper.gha`、`SurfaceTexture.Core.dll`、`Hjg.Pngcs.dll` **3 个缺一不可的文件**）复制到 `%APPDATA%\\Grasshopper\\Libraries\\`。\n3. 对这 3 个文件分别 **右键 → 属性 → 勾选「解除锁定 (Unblock)」**，重启 Rhino 8，打开附带的 `Whole_Box_100mm.gh` 即可体验。\n\n> 协议：`Reciprocal + No Claude License (RNC-1.0)`（个人与商业正常使用及生成的 3D 模型完全免费无限制；源码再分发须同等开源；明确排除 `Anthropic, PBC`）。详见压缩包及仓库内 `LICENSE` 与 `THIRD_PARTY_NOTICES.md`。\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "tokiarch/1HopHighlight@v1.2.0",
+  "repo": "tokiarch/1HopHighlight",
+  "name": "1HopHighlight",
+  "kind": "gh-plugin",
+  "status": "watch",
+  "tag": "v1.2.0",
+  "title": "1HopHighlight 1.2.0",
+  "url": "https://github.com/tokiarch/1HopHighlight/releases/tag/v1.2.0",
+  "date": "2026-12-24T04:12:38Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "Grasshopper plug-in (.gha) for Rhino 8 and 9 on Windows. Unblock the file, copy it to the Grasshopper Components folder and restart Rhino. New in 1.2.0: Bypass Relays input.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "tokiarch/UltimateSorter@v0.1.0",
+  "repo": "tokiarch/UltimateSorter",
+  "name": "Ultimate Sorter",
+  "kind": "gh-plugin",
+  "status": "watch",
+  "tag": "v0.1.0",
+  "title": "Ultimate Sorter 0.1.0",
+  "url": "https://github.com/tokiarch/UltimateSorter/releases/tag/v0.1.0",
+  "date": "2026-12-24T09:38:44Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "First version. Grasshopper plug-in (.gha) for Rhino 8 (8.35 or newer) and Rhino 9 on Windows. Download only the file for your Rhino version, unblock it, copy it to the Grasshopper Components folder and restart Rhino. UltimateSorter-example.gh is an example file and needs the plug-in.",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "1500385678/rhinoissu@7cf23cc",
+  "repo": "1500385678/rhinoissu",
+  "name": "rhinoissu",
+  "kind": "rhino-script",
+  "status": "watch",
+  "tag": "7cf23cc",
+  "title": "fix: evict stale sys.modules cache when reloading scripts from moved directory",
+  "url": "https://github.com/1500385678/rhinoissu/commit/7cf23cc49d4ea9556c18780e5abd9b26247e7f64",
+  "date": "2026-12-24T13:04:30Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "fix: evict stale sys.modules cache when reloading scripts from moved directory",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "thoresenleo/flugwerk@fd02fa0",
+  "repo": "thoresenleo/flugwerk",
+  "name": "Flugwerk",
+  "kind": "rhino-script",
+  "status": "watch",
+  "tag": "fd02fa0",
+  "title": "Flugwerk 0.1.0-dev: automatic camera flights for Rhino models",
+  "url": "https://github.com/thoresenleo/flugwerk/commit/fd02fa0577d2ab7b8d88584f4b34505dd25fcfd9",
+  "date": "2026-12-24T19:02:45Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "Flugwerk 0.1.0-dev: automatic camera flights for Rhino models\n\nPublic snapshot of the development so far, without the internal task notes.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "architects-toolkit/Rhino3D-AxonometryToolkit@714180b",
+  "repo": "architects-toolkit/Rhino3D-AxonometryToolkit",
+  "name": "Axonometry Toolkit",
+  "kind": "rhino-plugin",
+  "status": "watch",
+  "tag": "714180b",
+  "title": "Version Packages",
+  "url": "https://github.com/architects-toolkit/Rhino3D-AxonometryToolkit/commit/714180b8d69998f765c88ea94b208ff632835195",
+  "date": "2026-12-24T13:46:23Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "Version Packages",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "AmirRezaMasaeli/ANASTOMOSIS@v0.5.0",
+  "repo": "AmirRezaMasaeli/ANASTOMOSIS",
+  "name": "ANASTOMOSIS Live",
+  "kind": "gh-plugin",
+  "status": "watch",
+  "tag": "v0.5.0",
+  "title": "ANASTOMOSIS Live 0.5.0 for Grasshopper",
+  "url": "https://github.com/AmirRezaMasaeli/ANASTOMOSIS/releases/tag/v0.5.0",
+  "date": "2026-12-24T15:21:53Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "## ANASTOMOSIS Live 0.5.0\r\n\r\nA preview of a Grasshopper component for growing planar networks from an origin and a set of destinations.\r\n\r\n**For Rhino 8 on Windows with Grasshopper 1.** Download **AnaLive-0.5.0-rh8-win.zip** under Assets. Extract it and follow **Start-Here.txt**. The download includes the plug-in, four sample curves in one Rhino model and third-party notices.\r\n\r\nYou can start with an empty canvas. Search for **AnaLive**, place it and press **Play**. Try the U-shaped boundary in the example file and adjust the number of loops.\r\n\r\n- Set hubs automatically or place them on a map.\r\n- Control branch density, loops, drawing width and seed.\r\n- Scrub the sequence from exploration through pruning.\r\n- Extract centerlines, closed outlines and per-channel values.\r\n\r\nThe compiled engine reached all 24 hubs and retained 8 loops in each of the four reference runs. Desktop installation and UI testing in Rhino 8 on Windows are still pending. This preview supports single planar boundaries.\r\n\r\n[User guide](https://github.com/AmirRezaMasaeli/ANASTOMOSIS/blob/main/docs/Guide.md) · [Report an issue](https://github.com/AmirRezaMasaeli/ANASTOMOSIS/issues/new)\r\n\r\nGitHub's automatic “Source code” archives contain the public documentation, examples and media. The plug-in source remains private.\r\n\r\n## SHA-256\r\n\r\nDownload ZIP\r\n\r\n`a6ca43f730d23c47657b8622e30c50ebf1d29a08c75e97f0e42b1e76a489ab93`\r\n\r\nExtracted AnaLive.gha\r\n\r\n`d07bea8007d761c832195808ae086b0a312e5952a5a5b56ad5866ab9dbfe9cbb`",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "PRE"
+  ],
+  "covered": false
+ },
+ {
+  "id": "taqialdean/WireSensei@v0.2.2",
+  "repo": "taqialdean/WireSensei",
+  "name": "WireSensei",
+  "kind": "gh-plugin",
+  "status": "watch",
+  "tag": "v0.2.2",
+  "title": "WireSensei v0.2.2 — Public Beta",
+  "url": "https://github.com/taqialdean/WireSensei/releases/tag/v0.2.2",
+  "date": "2026-12-23T15:24:15Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "## WireSensei 0.2.2 Beta\r\n\r\n**Grasshopper 1 · Rhino 8 and 9 · Windows**\r\n\r\nDrag from an input or output and release over empty canvas. You can start typing even while WireSensei is loading the component list.\r\n\r\n### What's changed\r\n\r\n- Search now checks the wire as soon as Grasshopper finishes handling the release. A fallback catches missed mouse-up events. Completed connections keep the search box closed.\r\n- The first results can load during a drag. When the catalog is still loading, search keeps your text and a pending Enter for an unchanged, nonempty query.\r\n- Numeric Panels now connect to free number inputs. Integer inputs accept whole numbers. Existing incoming wires stay in place.\r\n\r\n**Try it with Series.** Drag backwards from **Count** to empty canvas, type **//99** and press **Enter**. A Panel containing 99 connects to Count. Try Start and Step the same way.\r\n\r\n### Install or update\r\n\r\n1. Download and extract [WireSensei for Windows](https://github.com/taqialdean/WireSensei/releases/download/v0.2.2/WireSensei-0.2.2-Grasshopper-Windows.zip).\r\n2. In Grasshopper, open **File → Special Folders → Components Folder**. Save your work and close Rhino.\r\n3. Copy only **WireSensei.gha** into that folder. Replace the old copy and avoid duplicate installations.\r\n4. Restart Rhino, open Grasshopper and check **WireSensei → About WireSensei** for **0.2.2**.\r\n\r\n### Beta testing\r\n\r\nThe 0.2.2 build passed 327 automated checks. Before the version update, the same search and connection code passed 87 scripted wire releases in each of Rhino 8.37 and 9.2 with the Grasshopper editor active. Tests also confirmed all three Series inputs and normal wiring.\r\n\r\nLarge definitions and other plugins can affect timing. Some sockets still need manual wiring. Test on copies of important definitions. If a popup is missed, include **WireSensei → Last popup timing**, host version and socket names in your [issue report](https://github.com/taqialdean/WireSensei/issues).\r\n\r\n### Source, credits and license\r\n\r\n[Matching source ZIP](https://github.com/taqialdean/WireSensei/releases/download/v0.2.2/WireSensei-0.2.2-Source.zip) · [SHA-256 checksums](https://github.com/taqialdean/WireSensei/releases/download/v0.2.2/SHA256SUMS.txt) · [Build instructions](https://github.com/taqialdean/WireSensei/blob/v0.2.2/README.md#build-from-source)\r\n\r\n[WireSensei](https://github.com/taqialdean/WireSensei) by [Taqieddin](https://github.com/taqialdean) · Copyright © Taqieddin. Inspired by Blender Geometry Nodes’ wire search and Polymita’s reusable groups.\r\n\r\n[GNU GPL v3 only](https://github.com/taqialdean/WireSensei/blob/v0.2.2/LICENSE), without warranty. [NOTICE](https://github.com/taqialdean/WireSensei/blob/v0.2.2/NOTICE) covers section 7 attribution and additional linking permission, now covering Grasshopper 1 with Rhino 8 or 9. Host software and libraries are supplied separately. The Windows ZIP includes the matching source, LICENSE and NOTICE.\r\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "PRE"
+  ],
+  "covered": false
+ },
+ {
+  "id": "anshxgupta/crayon@v0.5.0",
+  "repo": "anshxgupta/crayon",
+  "name": "Crayon",
+  "kind": "rhino-plugin",
+  "status": "watch",
+  "tag": "v0.5.0",
+  "title": "Crayon 0.5.0",
+  "url": "https://github.com/anshxgupta/crayon/releases/tag/v0.5.0",
+  "date": "2026-12-21T12:17:19Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "Crayon 0.5.0 for Rhino 8: sketch on your model, pin comments, and let an AI agent build the geometry.\n\n**Windows:** close Rhino, run `CrayonSetup.exe`, click **Install Crayon**, then type `Crayon` in Rhino. The installer isn't signed, so Windows may warn about an unknown publisher: choose **More info → Run anyway**.\n\n**Mac (Rhino 8.17+):** quit Rhino, open `CrayonSetup.pkg`, follow the installer, then type `Crayon` in Rhino.\n\nSHA-256\n- CrayonSetup.exe: `F72F5AFAB795E24583028EBF09DAD11B312E1C2F33A1966B21791D87DBF10BBE`\n- CrayonSetup.pkg: `863E01739D79797DD222093B66AEF2AFE97EE0AAC7C8186E6A1FBFC663B66EDE`\n\nBuilt at the AEC Tech Hackathon 2026 by Varun A. Sridhar, Kevin Buschmann, Anmol Singla and Ansh Gupta.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "Ubermeisters/rhino_DeviationCheck@v1.0.1",
+  "repo": "Ubermeisters/rhino_DeviationCheck",
+  "name": "DeviationCheck",
+  "kind": "rhino-plugin",
+  "status": "watch",
+  "tag": "v1.0.1",
+  "title": "DeviationCheck 1.0.1",
+  "url": "https://github.com/Ubermeisters/rhino_DeviationCheck/releases/tag/v1.0.1",
+  "date": "2026-12-23T05:59:38Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "DeviationCheck is a Rhino 9 plugin that colors a CAD model or a 3D scan by how far apart they are.\r\n\r\n**Requires Rhino 9 for Windows.** Tested on 9.2. Rhino 8 and older and Rhino for Mac are not supported.\r\n\r\n### Install\r\n\r\n1. Download `DeviationCheck.rhp` below and put it in a folder you will keep.\r\n2. If Windows marks the file as blocked, right-click it, choose **Properties**, tick **Unblock** and press **OK**.\r\n3. Drag the file into Rhino 9, then type `DeviationCheck`.\r\n\r\n### Features\r\n\r\n- Compares any mix of meshes, surfaces, polysurfaces, extrusions and SubDs\r\n- Measures both ways: how accurate the model is, and how much of the scan it covers\r\n- Marks areas with no reference data\r\n- Adjustable tolerance, limits and colors\r\n- Point labels and a jump to the worst point\r\n\r\nThis is not certified inspection software.\r\n\r\n**1.0.1:** areas that cannot be checked are now labeled \"No reference data\".",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "tjwnsdhfz/grasshopper-site-ranker@v1.2.0",
+  "repo": "tjwnsdhfz/grasshopper-site-ranker",
+  "name": "Grasshopper Site Ranker",
+  "kind": "gh-definition",
+  "status": "watch",
+  "tag": "v1.2.0",
+  "title": "Grasshopper Site Ranker 1.2 · View limit",
+  "url": "https://github.com/tjwnsdhfz/grasshopper-site-ranker/releases/tag/v1.2.0",
+  "date": "2026-12-22T07:45:19Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "**View limit for daylight repair / 일조 개선 시 조망 하락 한도**\n\nStage 11B can now protect views while it improves daylight. Switch on **View limit** and set **Max loss %p**, the largest drop in the open-view estimate you accept (0–20 percentage points). The drop is measured against the ranked baseline across all steps. The limit is off by default, and results then match v1.1.0 in the three cases tested.\n\nIrregular example, rank 1, 313 homes:\n\n| Setting | Below 2 h | Mean solar hours | Open view |\n| --- | ---: | ---: | ---: |\n| Ranked baseline | 63 | 3.562 | 48.06% |\n| Limit 0 | 35 | 3.676 | 48.61% |\n| Limit 1 | 31 | 3.751 | 47.51% |\n| No limit | 29 | 3.695 | 46.55% |\n\nIn the courtyard example views already improve, so the limit does not change the result (8 → 0 homes below 2 h).\n\nThe skill export now also records the 11B settings in `Selection.json`.\n\n**한국어** · 11B에서 **View limit**를 켜고 **Max loss %p**에 원안 대비 조망 개방률의 최대 하락폭을 입력하세요. 여러 번 이동해도 누적 하락폭을 원안과 비교합니다. 기본값은 꺼짐입니다. 비정형 예제에서 한도를 0으로 두면 조망을 떨어뜨리지 않고 일조 2시간 미만 세대가 63세대에서 35세대로 줄어듭니다. 한도가 없을 때(29세대)보다 미달은 6세대 많습니다.\n\nDefinitions saved with v1.1.0 do not gain the new controls. Download SiteRanker.gh again or rebuild with the updated skill.\n기존에 저장한 v1.1.0 정의에는 새 입력이 추가되지 않습니다. SiteRanker.gh를 다시 받거나 새 스킬로 정의를 만드세요.\n\nBounded grid search on simplified sun and view samples, not a compliance assessment. The included video shows the original rank switch workflow. MIT.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "miraclema999/Flare@v1.12.7",
+  "repo": "miraclema999/Flare",
+  "name": "Flare",
+  "kind": "gh-plugin",
+  "status": "watch",
+  "tag": "v1.12.7",
+  "title": "Flare 1.12.7",
+  "url": "https://github.com/miraclema999/Flare/releases/tag/v1.12.7",
+  "date": "2026-12-20T19:10:53Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "Flare 1.12.7 — Rhino 8 / Rhino 9 Yak packages\n\n- Core ABI 4\n- Rule version `1.11.0-r3`\n- 27 C# Grasshopper components + 3 material Value List `.ghuser` user objects\n- 8 example templates (including `TemplateOPPO.gh`)\n\n### Packages\n- Rhino 8.20–8.37: `flare-1.12.7-rh8_20-win.yak`\n- Rhino 8.38+: `flare-1.12.7-rh8_38-win.yak`\n- Rhino 9.1+: `flare-1.12.7-rh9_1-win.yak`\n\n### Changes\n- Packaging metadata and version-sync update; functionality, numerical results, ABI 4, rule version and component pins are identical to 1.12.6.\n- Shortens the Yak package `description` to a concise summary (the 1.12.6 manifest description contained the accumulated 1.7.1–1.12.6 changelog; published Yak versions are immutable, so 1.12.7 supersedes it).\n- Synchronizes product version 1.12.7 across the manifest, C# report headers and version checks, native FFI version string, user/Agent manuals, interface docs and the embedded `FlareSolver, Version=1.12.7.0` template references.\n- Includes the `disk_integration_` grazing-footprint fix from 1.12.6, GPU mixed culling default (1.12.5) and all earlier compliance/reader features.\n\n### Installation\nClose Rhino, then install with Yak (or use Rhino PackageManager):\n\n```powershell\n& \"C:\\Program Files\\Rhino 8\\System\\Yak.exe\" install \"flare-1.12.7-rh8_38-win.yak\"\n# Rhino 8.20–8.37: flare-1.12.7-rh8_20-win.yak\n# Rhino 9.1+: flare-1.12.7-rh9_1-win.yak\n```\n\nSee `docs/Flare_1.12.7_Delivery_20261221.md` in the repository for verification records and SHA-256 hashes.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "datadrivenconstruction/OpenConstructionDesign@v2.1.2",
+  "repo": "datadrivenconstruction/OpenConstructionDesign",
+  "name": "OpenConstructionDesign",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.1.2",
+  "title": "OpenConstructionDesign v2.1.2",
+  "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/tag/v2.1.2",
+  "date": "2026-12-26T02:07:54Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "OpenConstructionDesign v2.1.2.\n\n## Which file to download\n| Your computer | File |\n|---|---|\n| Windows 10/11 | the one ending in `-windows-x64.zip` |\n| Linux | the one ending in `-linux-x64.tar.gz` |\n| Linux on an ARM64 (aarch64) computer (beta) | the one ending in `-linux-arm64-beta.tar.gz` |\n| Mac with Apple silicon (beta) | the one ending in `-macos-arm64-beta.tar.gz` |\n| Mac with Intel (beta) | the one ending in `-macos-x64-beta.tar.gz` |\n\nUnpack it anywhere and start `ddc-app`. No installation and no account needed.\n\n## If the system warns you\n- **Windows:** the program is not signed yet. Choose **More info**, then **Run anyway**.\n- **Mac:** the beta is ad-hoc signed, not notarized, and was not tested on a Mac. Copy the app to Applications; if it is blocked, choose **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/OpenConstructionDesign.app`.\n- **Linux ARM64:** the beta is built by CI and was not tested on real ARM hardware yet. Please tell us how it runs on your device.\n- GitHub shows the SHA-256 of every file in the list below, so you can check your download.\n\n## What is new\n**Straight walls under pitched roofs are trimmed to the roof; exceptions are listed below.** In an existing project the thin spikes are gone without any edit. A wall gets a new top when it or its roof is edited, for example when you move the wall or change the slope or overhang of the roof, or when a new wall joins it at a corner; one undo takes it back. A top you set by hand stays, and one attached by hand still follows its roof.\n\n- Straight walls under a pitched roof no longer shoot up in thin spikes through the roof at their ends and around windows.\n- Straight walls that meet at a corner under a pitched roof follow it to the outer edge of the corner.\n- A straight wall thicker than the pitched roof above it no longer comes out of the roof on its low face.\n- A thick wall under a pitched roof now ends below the roof surface at its outer face too, so its top can be lower than in 2.1.1. This happens at ordinary roof angles too, when the wall is thick and the roof is thin (measured: 116 mm for a 0.5 m wall under a 0.10 m roof at 45 degrees), and it can be more on steeper roofs. A window or door whose head is within that strip is reported as \"opening above wall top\", and the model cannot be published to the ERP until you lower the opening or raise the roof. A project from 2.1.1 is affected only after the wall or its roof is edited or a new wall joins it at a corner.\n- The free end of a straight inner wall that runs out from under a pitched roof now follows the roof instead of standing above it. The top of a straight wall that runs out past the eave in line with a gable wall comes down to the height of the roof edge too, unless most of that line lies outside the roof, other walls go on from its end or another building stands beside it; in an existing project, change the roof's \"Offset from level\" a little and set it back by hand (not with Undo) to bring such walls to it. Any other wall near the edge of the roof keeps its height past it. Where a door, window or opening in the part outside the roof would no longer fit, that part keeps its height.\n- A straight wall that touches the edge of a pitched roof from outside is trimmed by it when the wall or the roof is drawn or edited, if the other walls of its house stand under that roof. A facade behind a lower annex, a fire wall, parapets and a top released by hand stay. With a door, window or opening that would no longer fit, the whole wall keeps its height.\n- A parapet higher than a flat roof keeps its height when the roof is drawn to its axis. In an existing project, change the roof's \"Offset from level\" a little and set it back by hand (not with Undo), and such walls get their height back.\n- Copings and rainwater pipes no longer float above a pitched roof whose walls it trims.\n- Moving a wall under a finished roof trims the walls that follow it agai",
+  "last_covered": "v1.4.1",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.73.0",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.73.0",
+  "title": "SolidCraft v0.73.0",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.73.0",
+  "date": "2026-12-26T01:42:13Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/bherbruck/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/bherbruck/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.73.0 is listed below, and the\n[roadmap detail](https://github.com/bherbruck/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations.\n\n**Highlights**\n- New:\n  - Surfaces: **Inset Surface** trims a sheet back from its edges by a distance measured along it ([#36052](https://github.com/tangency-labs/solidcraft/pull/36052); [#36100](https://github.com/tangency-labs/solidcraft/pull/36100)).\n  - **Split Body** can cut with a solid, along the solid's own faces ([#38585](https://github.com/tangency-labs/solidcraft/pull/38585)), and **Surface Trim** can cut a sheet with a solid and keep what is inside or outside ([#36279](https://github.com/tangency-labs/solidcraft/pull/36279), thanks @thocsmith).\n  - **Unstitch** can open a body along the edges you pick, to give a tube a seam for example. The faces stay one body ([#35672](https://github.com/tangency-labs/solidcraft/pull/35672), thanks @thocsmith).\n  - Align: **Match frames** lines up two reference frames, so a part also turns the right way ([#37749](https://github.com/tangency-labs/solidcraft/pull/37749), thanks @maxwxyz).\n  - Edit Face: pick a whole row, column or region of control points. From scripts and the MCP server, a move can also fade out over the points around it ([#37852](https://github.com/tangency-labs/solidcraft/pull/37852); [#37870](https://github.com/tangency-labs/solidcraft/pull/37870)). Thanks @amywork777 too.\n  - Pattern on Path: copies can be spread evenly over the rest of the path or one closed lap ([#34729](https://github.com/tangency-labs/solidcraft/pull/34729), thanks @00anwi).\n  - Project to Surface: a curve that runs past the face's edge can go on along the face's surface ([#36065](https://github.com/tangency-labs/solidcraft/pull/36065)).\n  - Hole, Box, Cylinder, Sphere, Torus, Cone and Wedge can take their target bodies from earlier features. When a pattern or mirror before them makes more bodies, those are cut too ([#34980](https://github.com/tangency-labs/solidcraft/pull/34980), thanks @s3er).\n  - Extrude To Next also stops on cones, balls and other turned surfaces ([#36028](https://github.com/tangency-labs/solidcraft/pull/36028), thanks @ignacio-rocco).\n  - Forms: Add face builds a triangle or quad between the points you click ([#38703](https://github.com/tangency-labs/solidcraft/pull/38703), thanks @GrumpyOldNerd).\n  - Stitch: an option keeps a closed result a surface body ([#35179](https://github.com/tangency-labs/solidcraft/pull/35179), thanks @theironchef).\n  - Frame Member: give several corners one type and gap at once ([#21167](https://github.com/tangency-labs/solidcraft/pull/21167), thanks @EliteEng).\n  - Sketch: text can take its font from a shared text parameter ([#35128](https://github.com/tangency-labs/solidcraft/pull/35128), thanks @bciuca). The font list shows each font in its own typeface ([#37074](https://github.com/tangency-labs/solidcraft/pull/37074), thanks @bciuca).\n  - 3D sketch: dimension an arc by its diameter or length ([#39080](https://github.com/tangency-labs/solidcraft/pull/39080), thanks @donmahallem). Offset Curve also takes a 3D line or a 3D spline through points ([#37542](https://github.com/tangency-labs/solidcraft/pull/37542), thanks @PaddleStroke).\n  - STEP export: choose AP242 Edition 3 or 4 ([#38947](https://github.com/tangency-labs/solidcraft/pull/38947), thanks @maxwxyz).\n- Fixed: could give a wrong part without a message:\n  - Extrude with a deep inward taper: a plate with a s",
+  "last_covered": "v0.66.0",
+  "behind": 10,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612260551",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612260551",
+  "title": "bonsai-0.9.1-alpha2612260551 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612260551",
+  "date": "2026-12-26T05:51:55Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612260542",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612260542",
+  "title": "bonsai-0.9.1-alpha2612260542 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612260542",
+  "date": "2026-12-26T05:42:35Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612260539",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612260539",
+  "title": "bonsai-0.9.1-alpha2612260539 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612260539",
+  "date": "2026-12-26T05:39:47Z",
+  "found_at": "2026-12-26T05:52:40Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
   "id": "ChanMeng666/archlang@v1.78.0",
   "repo": "ChanMeng666/archlang",
   "name": "ArchLang",
