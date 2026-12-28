@@ -1,5 +1,123 @@
 [
  {
+  "id": "taqialdean/WireSensei@v0.3.0.2",
+  "repo": "taqialdean/WireSensei",
+  "name": "WireSensei",
+  "kind": "gh-plugin",
+  "status": "watch",
+  "tag": "v0.3.0.2",
+  "title": "WireSensei v0.3.0.2 Beta - Grasshopper 2 (GH2)",
+  "url": "https://github.com/taqialdean/WireSensei/releases/tag/v0.3.0.2",
+  "date": "2026-12-27T23:32:39Z",
+  "found_at": "2026-12-28T06:20:51Z",
+  "notes": "## WireSensei 0.3.0.2 Beta — Grasshopper 2 (GH2)\n\n**Grasshopper 2 · Rhino 9 · Windows**\n\nWireSensei is published as two host-specific versions with distinct numbers: **0.3.0.1 is the Grasshopper 1 (GH1) build** and **0.3.0.2 is the Grasshopper 2 (GH2) build**. Both share the 0.3 feature set; install the version for your editor. This release contains the Grasshopper 2 build.\n\n**Rhino Package Manager (Yak):** the Package Manager version is also **WireSensei 0.3.0.2**, matching this build; its description identifies it as Grasshopper 2 (GH2). The Grasshopper 1 build is [WireSensei 0.3.0.1](https://github.com/taqialdean/WireSensei/releases/tag/v0.3.0.1).\n\n### What's new for Grasshopper 2\n\n- Drag-to-search workflow in Grasshopper 2 with native catalog search, content-aware typed queries and smart connections.\n- Quick creation: Number Slider, native Text Input, native Value and Expression, with forward and reverse wiring and one-step undo. Three-number slider ranges use `lower..current..upper` and must ascend: `0.00..50..200.00` works; `0.00..50..20.00` is rejected because 50 is above 20.\n- Three popup designs (Grasshopper, Minimal, Soft), three preview layouts (Preview & description, Preview only, No sidebar), custom palettes, popup motion and a configurable search shortcut.\n- Favorites with Ctrl + right-click, a Favorites & Groups rail, and saved groups captured from the canvas with layout, settings, internal wires and boundary connections where available.\n- Optional local statistical and continuous learning in its own `WireSensei-GH2.wslearn` profile, with statistics, export/import and reset.\n- Branded Options, Statistics and About windows, plus a search shortcut that works without dragging a wire, even on an empty canvas.\n- Grasshopper 2 stores its settings in `%APPDATA%\\Grasshopper2\\Settings` and never reads or writes Grasshopper 1 data.\n\n### Try it\n\n- Type `z` (World Z), `cnr` (Circle From Normal) or `dbd` (Divide By Distance) in the popup search.\n- Drag from Scale and choose Weave — the wire lands on `List 0`.\n- Drag from a numeric slider output, type `f(x)=x*2` and press **Enter** to create and connect an Expression.\n- Expression and Value contracts follow the value type, so a curve output or text Value cannot wire into a numeric Expression input while numeric sources still connect.\n\n### Install or update\n\n1. Download [WireSensei-0.3.0.2-GH2-Windows.zip](https://github.com/taqialdean/WireSensei/releases/download/v0.3.0.2/WireSensei-0.3.0.2-GH2-Windows.zip) (or install **WireSensei 0.3.0.2** from Rhino Package Manager).\n2. Extract `WireSensei-GH2.rhp` into a permanent folder you will keep.\n3. In Rhino 9, run `GH2Plugins`, click **Install...** and select `WireSensei-GH2.rhp`.\n4. Keep only one registered copy. Load Grasshopper 2 and check **WireSensei → About WireSensei** for **0.3.0.2 beta**.\n\nBoth host plugins can be installed together in Rhino 9; they use separate settings and do not share data. To uninstall Grasshopper 2, close Rhino, remove the plugin in the Grasshopper 2 plugin manager and delete the file. Your local settings and saved groups remain. The Grasshopper 1 build (0.3.0.1) is separate and runs in Rhino 8 and 9.\n\n### Beta notes and known differences\n\nThis is a beta release. Test on copies of important definitions. Dynamic sockets, ambiguous inputs, generic types and third-party shortcuts may still need manual wiring; check **WireSensei → Last popup timing** if a popup or connection is missed. Grasshopper 2 has no Grasshopper 1 starter group presets and no `.gh`/`.ghx` file-learning importer; create groups from your canvas selection. Quick text and value objects use native Grasshopper 2 Text Input and Value components instead of Grasshopper 1 Panels. Verified socket-specific rules are more extensive in Grasshopper 1. Expression variables: Grasshopper 1 creates a single-variable Expression; Grasshopper 2 supports up to two variables and maps a declared variable name to `x`. When reporting an issue, include your Rh",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "PRE"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.81.1",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.81.1",
+  "title": "v1.81.1",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.81.1",
+  "date": "2026-12-28T05:38:08Z",
+  "found_at": "2026-12-28T06:20:51Z",
+  "notes": "### Added\n\n- In the repository only: [receiver examples](tools/receiver/) count and price furniture, check one door width and read Plan JSON and GeoJSON with Python. An offline replay compares the hob warning in npm releases 1.70.0 and 1.81.0.\n- In the repository only: the [host-side replay](tools/host-side/README.md) shows when a door follows a translated partition, how reversing the wall changes the panel side and why a split needs confirmation.\n- In the repository only: the [bedside access example](tools/bed-access/README.md) checks furniture overlap, the entrance door swing, a chosen bedside area and the clear width of a passage to it in one rectangular room.\n\n### Fixed\n\n- `finish` can now furnish an empty kitchen under `walls from rooms`. When a wall has no writable id, the kitchen fixtures name the room edge and their offsets along it. `lint` checks the new fixtures like any others, so a plan can gain advisories such as `W_HOB_NO_LANDING`.\n- The playground can draw a plan with terrain or `keep site` before its description loads. It blocks drawing exports when terrain or site checks could not load. If the drawing description also fails to load, the page shows both warnings (RM9.663).\n- `repair` leaves furniture in place when a move would cross a solid run of a folded wall. Off-wall fixes measure curves along their arcs and no longer suggest putting a sliding door on a curve. `finish --only sheet --reissue` keeps comments inside `paper` and `scale`. `applyFixes` retains insertions into empty source. A straight window near the modelling limit no longer counts its width across the wall (RM9.637).\n- Off-wall fixes respect a named wall or category, flag equally near positions on one wall for review, and check both jambs and nearby openings. A fix can use a distance when a rounded percentage would cross a wall end (RM9.637b).\n- `repair` leaves furniture in place if moving it would increase the area without floor beneath its inset footprint. Off-wall suggestions explain why a wide window cannot fit at a point on an arc or why the arc centre is ambiguous. Off-wall, door and window clause, and door `open` range fixes require review when they would reprint a multiline statement and could remove a comment (RM9.637b).\n- Off-wall fixes can place a cased opening flush with a meeting wall, pair two leaves at one latch and use a placed component's wall. Automatic edits skip positions past a wall end, across a meeting wall or too close to another opening. When two walls tie and only the second fits, the fix suggests it for review (RM9.637b).\n- In the repository only: `check:quick` points to `npm run gen:3d-assets` for edited example sources with stale 3D hashes and finds more sample and release compatibility tests. The local gate reads continued commands in nested shells. The Playground library generator reuses equivalent payloads up to 10% larger per module and accepts `--force` to re-encode them. `release:ship` checks for withdrawals before merging and before creating a tag. Only the owner can approve a release head.\n- For an opening on a room edge or between rooms, a bare offset such as `at 1500` can now suggest `at 1500 from start` and `at 1500 from end` when both placements fit. If no position on the host fits the width, `E_OPENING_NIB` can suggest a narrower width at the same centre (RM9.657).\n- Equal areas round alike on outdoor labels and on room labels with no wall\n  deduction. For example, 9.45 m² reads 9.5. A 9.075 m² room reads 9.08 in\n  the schedule, `describe`, Plan JSON and quantities.\n- `W_ROOM_TOO_SMALL` and total-area requirements show more digits when rounding\n  would hide a difference from the limit. For example, a 5.002 m² bedroom\n  reads 5.002 against a 5.003 m² minimum.\n- `diff` and `impact` round room and roof areas in change descriptions directly\n  from the measured outlines. For example, 8.245 m² reads 8.2 and 9.45 m² reads 9.5.\n- A room named `exterior` keeps its interior doors and neighbours. A sealed plan with",
+  "last_covered": "v1.74.1",
+  "behind": 8,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.81.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.81.0",
+  "title": "v1.81.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.81.0",
+  "date": "2026-12-27T23:20:12Z",
+  "found_at": "2026-12-28T06:20:51Z",
+  "notes": "Read these before you upgrade; each has its entry below.\n\n**Warnings in more plans.** `--strict` can fail where it passed: `W_BED_HEAD_AT_WINDOW` (new), `W_GRID_SNAPPED`, `W_STAIR_NO_LANDING`, `W_STAIR_HEAD_VOID`, `W_STAIR_NO_VOID`, `W_STAIR_PAST_ROOF`, `W_PATH_TOO_NARROW`, `W_EXIT_APPROACH_BLOCKED`, `W_OPENING_AT_JUNCTION` and `W_OPENING_OVERLAP` on curved walls, and `W_JSON_IGNORED_FIELD` (new) for Plan JSON.\n\n**Refused now:** a hinged or double door or a cased opening too wide for its curved wall (`E_ARC_DOORWAY_WIDTH`); a repeated parameter name (`E_REDEF`); a zero scale term on `paper` (`E_NON_FINITE`); a call to a function alias declared later (`E_UNKNOWN_FN`); malformed optional values in Plan JSON; and CLI values starting with `-` passed as separate arguments (exit 3).\n\n### Added\n\n- Documented which public authoring records preserve lint verdicts and where per-brief token counts and source diagnostics are missing.\n- The worked example in `tools/stair-elevations/` follows one stair from the floor plan and height checks to two sections and the 3D preview. It shows which heights change when one floor moves (card AF102).\n- Nightly opens or updates one `flaky` issue with run links when a Playwright case passes only on retry in at least three distinct runs within 14 days. Nightly writes up to 20 such issues per run and warns if more qualify.\n- The [analysis guide](docs/analysis.md#where-does-the-walk-to-the-bedroom-first-fail) uses seven small plans to show how to check a chosen route from the entrance to a bedroom, including when the readings can only narrow down where the walk falls short.\n- `archlang fix <file> --refactor relative-room:<id>` can replace a room's literal `at (x,y)` with an exact relation such as `right-of hall align top` (AF16). It requires no level blocks and exactly one earlier reference eligible for a provenance hint. Strip members and polygons do not count. Only the room's placement and the two corresponding counts in `describe().freedom` may change. Even a shifted lint span prevents the write.\n- Contributors can run an offline smoke test of the built MCP server over stdio and [look up the tests that pin each part of the CI workflow](docs/agents/ci-pins.md).\n- The checkout example [`window-pages.ts`](scripts/dxf-receiver/WINDOW-PAGES.md) links a ground-floor window across three HTML sheets. It checks the destination against the plan, north elevation and schedule, and can print the drawing numbers without links.\n- Added an offline example in `tools/candidate-comparison` that checks window positions and entry layouts against the original requirements before ranking them. It also compares clear spans with centreline widths at 13 partition positions.\n- The [cross-storey review example](tools/cross-storey/README.md) shows which parts of a two-storey edit remain unchecked and verifies the delivered plan against the recorded choice.\n- The offline example in `tools/dishwasher-door` compares a dishwasher's closed and open footprints with furniture, door swings and route lines. Supply the door travel in millimetres or get `unknown` for the open state. It adds no lint rule.\n- An offline example in [tools/solver-host](tools/solver-host/README.md) checks the same two-room layout from a script, an existing plan and a host's own objects. It reopens Plan JSON and DXF files and shows when the host can keep its own checks and skip the conversion.\n- `W_BED_HEAD_AT_WINDOW` warns when the head of a `bed` or `double_bed` overlaps more than 100 mm of an exterior window with a sill below 1500 mm. A plan that passed `validate --strict` may now fail, and the warning caps `score --taste` at 0.5. Move the bed to solid wall or set `bedHeadSillMm: null` to disable this advice. `finish` keeps the bed and names the warning in the room's report. TypeScript callers that construct a full `LintRuleset` object must now supply `bedHeadSillMm` (`number | null`). Partial lint overrides can still omit it.\n\n### Changed\n\n- The compiler now chec",
+  "last_covered": "v1.74.1",
+  "behind": 7,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "HakanSeven12/OpenCADStudio@v2026.53",
+  "repo": "HakanSeven12/OpenCADStudio",
+  "name": "Open CAD Studio",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v2026.53",
+  "title": "2026.53",
+  "url": "https://github.com/HakanSeven12/OpenCADStudio/releases/tag/v2026.53",
+  "date": "2026-12-28T06:00:02Z",
+  "found_at": "2026-12-28T06:20:51Z",
+  "notes": "# OpenCADStudio - Release v2026.53 (2026-12-28)\n\n> **Summary:** **Point clouds** from LAS files, with ground and class detection, fitting and adjusting scans onto each other, comparison with a surface and weeding; **dynamic corridors** that rebuild from their alignment, profile, assembly and targets; **sheets from a plan** with `PLANSHEETS`, `VIEWTEMPLATE`, `VIEWTITLE`, `SCALEBAR` and `SECTIONSHEETS`; `PARTSLIST` and `AUTOBALLOON`; **text as its author saw it**, with the letter widths of every font, installed or not; **architectural objects** drawn and edited from their own data; `PROPERTYSET`, `KEYNOTE`, `SWEPTPATH`, surface texture and welding symbols, and ISO fits on dimensions; cut/fill maps, end-area volumes and alignment reports; a map behind the drawing (`GEOMAP`), ECW images and `DRAPEIMAGE`; an **External References** palette with filter, rename, draw order and unloading of nested references; a large round of **plot and PDF** fixes; **Plugin API v82–v108**, with plugins that no longer depend on the file codec's types; and large drawings that open, zoom and switch sheets much faster.\n\n### 🌟 Notable Release Notes\n\n* **Point Clouds:** `POINTCLOUDATTACH` takes LAS files with their colours and classes, and asks whether a cloud is georeferenced and scaled to the grid. `POINTCLOUDCLASSIFY` finds ground, vegetation, buildings and noise, and `SURFACEFROMPOINTCLOUD` can build a surface from the ground points alone. `POINTCLOUDALIGN` fits a scan onto placed ones, `POINTCLOUDADJUST` adjusts all overlapping scans together with a report, `POINTCLOUDCOMPARE` colours a cloud by its distance from a surface, `POINTCLOUDWEED` writes a thinned copy that stays finer at edges, and `POINTCLOUDHIDE` gives each view clouds of its own. *(@jeanvall, @jespinolao, @Nozzit, and @HakanSeven12)*\n* **Corridors, Alignments & Volumes:** `REBUILDCORRIDOR` works a corridor out from its alignment, profile, assembly and targets, and it then follows their edits. `EDITCORRIDORPROPERTIES` sets width and elevation targets to 3D polylines, feature lines and alignments. `SECTIONVOLUMES` gives cross sections, end-area volumes and the mass table, `SECTIONSHEETS` draws the cross sections on numbered sheets, `ALIGNMENTREPORT` writes the geometry report and set-out table, and `EXTENDGRADE` carries a design edge on at the road's grade. *(@david-oliveira88, @jeanvall, and @HakanSeven12)*\n* **Surfaces, Grading & Quick Profile:** `CUTFILLMAP` maps cut and fill between two surfaces, `CHANGEELEVATION` sets the levels of mixed objects, `SURFACEEXPLORER` lists every surface and what it is made of, `ADDSURFACEBREAKLINES` and `ADDSURFACEBOUNDARIES` extend a surface, and `SURFACEELEVATIONS` has mountain, depth and blue-to-yellow schemes. Gradings to a distance, an elevation or a surface are saved as the drawing's own grading records and open as gradings again, and the grading windows and elevation editor were reworked. Quick Profile opens each section in a tab, shows point clouds, IFC objects and solids, measures on the chart, steps along an alignment, prints to PDF or JPG and can keep a section in the drawing. *(@ramox81, @jeanvall, and @HakanSeven12)*\n* **Sheets from a Plan:** `PLANSHEETS` splits a large plan over layouts at an exact scale, with match lines, \"continued on\" labels, a key plan and a margin for each side. `VIEWTEMPLATE` keeps the same layers and scale in several viewports, including layers added later. `VIEWTITLE` and `SCALEBAR` follow the scale of their viewport. `VPAREAS` outlines in the Model tab what each viewport shows, and Print All takes a paper and an orientation for each layout. *(@travisjhughes and @david-oliveira88)*\n* **Parts Lists & Balloons:** `PARTSLIST` places a table of the parts a layout viewport shows with their quantities, down to a chosen level of the assembly, and `AUTOBALLOON` numbers them with balloons whose leaders keep clear of each other. `PARTSLISTEDIT` changes numbers, names and order. *(@david-oliveira88 and @HakanSeven12)*\n* **Text",
+  "last_covered": "v2026.49",
+  "behind": 3,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "francisreboucas/constructcad@v0.18.1",
+  "repo": "francisreboucas/constructcad",
+  "name": "ConstructCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.18.1",
+  "title": "ConstructCraft v0.18.1",
+  "url": "https://github.com/francisreboucas/constructcraft/releases/tag/v0.18.1",
+  "date": "2026-12-27T23:46:57Z",
+  "found_at": "2026-12-28T06:20:51Z",
+  "notes": "\n### Fixed\n\n- SVG and PDF exports keep the **weight of each line** (#785): lines of one color and dash pattern but different weights were all written with the weight of the first one drawn.\n\n",
+  "last_covered": "v0.16.0",
+  "behind": 3,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "getcadcraft/detailcraft@detailcraft-v0.17.0",
+  "repo": "getcadcraft/detailcraft",
+  "name": "DetailCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "detailcraft-v0.17.0",
+  "title": "DetailCraft in CadCraft Studio 0.17.0",
+  "url": "https://github.com/getcadcraft/detailcraft/releases/tag/detailcraft-v0.17.0",
+  "date": "2026-12-28T04:54:07Z",
+  "found_at": "2026-12-28T06:20:51Z",
+  "notes": "DetailCraft 0.17 is part of the CadCraft family of eight apps, and this release is its browser edition: the app as plain files you can put on any web server. 0.17 follows 0.16 and brings many new connections and shapes, dapped ends, hand-placed bars and stricter checks.\n\n## Your work is safer\n\n- Bolted gusset braces: bolts could be placed outside the steel on a joint away from the model's origin. They now sit on the plate. 0.16 has the same fault, so check gusset joints made there. Designer is responsible for confirming values.\n- IFC: property sets given to an element as a named set are kept when the file is saved.\n\n## New\n\n- Connections: clip angles (shop or site welded), bolted flange plates, haunched end plates, splices between two sizes with fillers, tube braces through a slotted gusset, purlin cleats and CJP or PJP groove welds. Designer is responsible for confirming values.\n- Shapes and cuts: rounded and angled copes, holes in angles and round tubes, bent plates, curved (rolled) members, saddle cuts on tubes, and ends cut plumb or at an angle.\n- Imported IFC models: turn loose plates, holes and bolts into connections you can edit.\n- Clash check grouped by assembly and cause, with proposals that were tried first.\n- Drawings: control over dimensions, a title block down the right side, A0, ANSI E, upright and custom sheets, DWG and DXF dimension objects, 3D view on assembly drawings, detail numbers on plans.\n- Lengths typed in feet and inches; select similar; drag a member by its end.\n- Concrete: cross-ties in rectangular columns, 135 degree hooks on ties and stirrups. Designer is responsible for confirming values.\n- Title blocks take your office's name, address and drawn by.\n- DetailCraft Dapped ends tab: the notched end of a precast beam checked (nib steel, direct shear, hanger steel, diagonal tension, bearing, anchorage) from ACI 318-19 formulas, drawn to scale, in US or SI units. A first check for an engineer to review.\n- DetailCraft places reinforcing bars by hand on a concrete face, a level or a grid plane, one bar or a set spaced along a path that turns corners and slopes, counted in the bar schedule and carried in IFC.\n- Placed bars take a hook or end fitting at each end and cranks set by numbers, can be flipped, and a set can be split in two without moving a bar.\n- Beam main bars can be set out by a largest spacing, or as a number of bars at a typed spacing centered in the width.\n- DetailCraft beam laps: a grip on each lapped bar moves that bar's lap alone (Shift moves the whole layer), places are kept per layer and per bar, and the lap length follows the share of bars lapped there.\n- DetailCraft places a dapped end on a concrete beam and a corbel on a column face, with their bars, in 3D, on the member's drawing and in IFC, ties a beam to the corbel it sits on, and copies concrete members with what is placed on them.\n- DetailCraft places bars with their own radius at each corner or out of one plane, typed or clicked in space, and cuts them into lapped pieces that the schedule, the sheets and IFC keep with their radii.\n- DetailCraft cuts a hand-placed bar of any shape longer than the stock length into pieces, keeps the laps clear of its bends, draws them in three ways and lists each piece in the bar schedule and IFC.\n- The bar bending schedule, its CSV and the printed sheet show the steel volume of each bar mark and a total line for each bar size.\n- My objects can be kept as files in a folder you choose, with no sign-in; a shared or synced folder carries them to your other computers.\n\nWhere these show engineering results or design values: Designer is responsible for confirming values.\n\n## Fixed\n\n- Run your checks again: several checks that passed too much are stricter now, so a result that passed in 0.16 can fail. Designer is responsible for confirming values.\n- Footing checks: hook development follows ACI 318-19, concrete strength is read in its own units, and column loads come from the analysis. Mat, pile group an",
+  "last_covered": "detailcraft-v0.14.2",
+  "behind": 4,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "layer87-labs/nosquare@v0.16.0",
   "repo": "layer87-labs/nosquare",
   "name": "Nosquare",
