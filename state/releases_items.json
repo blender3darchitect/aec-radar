@@ -1,5 +1,169 @@
 [
  {
+  "id": "jasonsutter87/sketchcraft@v0.3.30",
+  "repo": "jasonsutter87/sketchcraft",
+  "name": "SketchCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.3.30",
+  "title": "SketchCraft v0.3.30",
+  "url": "https://github.com/jasonsutter87/sketchcraft/releases/tag/v0.3.30",
+  "date": "2026-12-29T08:31:01Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "\nThe feel-at-home version: your tools where SketchUp has them, and objects that line up and land on the ground.\n\n### Added\n- **Line up and space evenly.** Pick a few groups or components and the Channel Box lines them up by a side or the middle, or\n  makes the gaps between them the same. Point at a button to see where things go, and choose one that stays put. (Refs #1022)\n- **Drop to the ground.** Press End to put what you picked on the ground, each object by itself. The Channel Box can also drop\n  them together, as they stand to each other. (Refs #1023)\n- **\"Open with\" for SketchUp files on Windows.** Right-click a `.skp` file and SketchCraft is in the Open with list. Your default\n  app for `.skp` files stays what it is. Suggested by Fenrir.\n- **Coming from SketchUp?** The welcome screen now asks, and one click puts the tools and panels where they are in SketchUp on the\n  desktop or SketchUp for Web. The same two themes, Harbor Desktop and Harbor, now lead the Themes window with a picture each.\n  Prompted by Praveenduddu. (Refs #1038)\n- **A brown leather chair in the Warehouse**, the newest model from the community, by Praveenduddu. (#1013)\n- **Two more supporters in About**: yangtzu520, and one who'd rather stay private. All the Craft apps now thank the same sponsors,\n  because one signing covers them all. Thank you!\n\n### Fixed\n- **Updates clean up after themselves on Windows.** Every update left its installer in the Temp folder. SketchCraft now deletes\n  the ones it left there, a day after the update. Thanks to Fenrir.\n\n",
+  "last_covered": "v0.3.23",
+  "behind": 7,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "storytold/photocraft@v0.25.0",
+  "repo": "storytold/photocraft",
+  "name": "PhotoCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.25.0",
+  "title": "PhotoCraft v0.25.0",
+  "url": "https://github.com/storytold/photocraft/releases/tag/v0.25.0",
+  "date": "2026-12-28T19:49:04Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "## Highlights\r\n\r\n- **PSD files** retain more editable layer effects on export. Keywords from DNG photos also carry over when you save as PSD.\r\n- **RAW Defaults** now lets you choose resolution units.\r\n- **TIFF and PNG exports** respect your layer choice for TIFF and retain compact PNG settings. PhotoCraft remembers export settings after a successful export.\r\n- **Sharpen** applies the same strength to uniformly translucent layers as to opaque ones. Fully transparent pixels keep their hidden colors.\r\n- **Add Anchor Point** now lets you press Delete immediately after placing a point to remove that point and keep the layer.\r\n\r\n[Full changelog since v0.24.6](https://github.com/storytold/photocraft/compare/v0.24.6...v0.25.0)\r\n",
+  "last_covered": "v0.23.1",
+  "behind": 7,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.77.0",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.77.0",
+  "title": "SolidCraft v0.77.0",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.77.0",
+  "date": "2026-12-29T13:00:04Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/tangency-labs/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/tangency-labs/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.77.0 is listed below, and the\n[roadmap detail](https://github.com/tangency-labs/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations.\n\n**Highlights**\n- Please read: some saved sketches move:\n  - A line, circle or arc that is tangent to a spline, conic or ellipse now really touches it. Before, it could be off by up to 0.77 mm in the cases we measured and still say that the sketch is solved. A saved sketch with such a tangent can move when you open the design. SolidCraft then names the sketch and says how far it moved. A body made from it stays as you saved it, and Undo shows the rebuilt one. A sketch without a body is only named, and Undo doesn't bring its old position back ([#40107](https://github.com/tangency-labs/solidcraft/pull/40107), thanks @dudedagger42).\n- New:\n  - Section Analysis: measure between the edges and corners of a cut ([#40194](https://github.com/tangency-labs/solidcraft/pull/40194), thanks @maxwxyz).\n  - Rib and Web can grow along a direction you choose, to lean past an obstruction ([#36697](https://github.com/tangency-labs/solidcraft/pull/36697), thanks @maxwxyz).\n  - Notes on the model can have a colour ([#40285](https://github.com/tangency-labs/solidcraft/pull/40285), thanks @0rdnungsamt). PMI: check measured points on a flat face against its form and orientation tolerances ([#40812](https://github.com/tangency-labs/solidcraft/pull/40812), thanks @maxwxyz).\n  - Joint: **Apply** makes the joint and keeps the window open for the next one ([#42625](https://github.com/tangency-labs/solidcraft/pull/42625), thanks @0rdnungsamt), and a right-click on a part hides or isolates it while the window is open ([#42692](https://github.com/tangency-labs/solidcraft/pull/42692), thanks @0rdnungsamt). Free Move: **Move from pivot** picks a destination for the handle ([#41467](https://github.com/tangency-labs/solidcraft/pull/41467), thanks @maxwxyz).\n  - Frame Member takes cross-sections from DXF and SolidCraft files ([#33300](https://github.com/tangency-labs/solidcraft/pull/33300), thanks @paulgcrabb). Insert Part has the 69 series of ball bearings, 691 to 6910 ([#42881](https://github.com/tangency-labs/solidcraft/pull/42881), thanks @ahad-hossin).\n  - Forms: select an edge ring, grow, shrink or invert the selection, and step along a loop or ring ([#38207](https://github.com/tangency-labs/solidcraft/pull/38207), thanks @GrumpyOldNerd). Delete Edges and Delete Points work on refined Forms ([#40236](https://github.com/tangency-labs/solidcraft/pull/40236), thanks @GrumpyOldNerd). **Form Revolve** turns a profile about an axis into an editable Form ([#36222](https://github.com/tangency-labs/solidcraft/pull/36222), thanks @GrumpyOldNerd).\n  - Pattern on Path: **Even** spreads the copies evenly along the path ([#42937](https://github.com/tangency-labs/solidcraft/pull/42937), thanks @0rdnungsamt). A sketch can sit on a flat face of a stitched body and follow it ([#40540](https://github.com/tangency-labs/solidcraft/pull/40540), thanks @felixkarevo).\n  - Surface Loft continues smoothly from a chain of edges that spans several faces ([#41718](https://github.com/tangency-labs/solidcraft/pull/41718), thanks @thimo). Press Pull moves a flat face and a fillet's round face together when both are selected ([#41695](https://github.com/tangency-labs/solidcraft/pull/41695), thanks @AlexanderMech).\n  - Drawings: the Dimension tool measures from a tube's side to an edge, a hole or another ",
+  "last_covered": "v0.66.0",
+  "behind": 14,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612291006",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612291006",
+  "title": "bonsai-0.9.1-alpha2612291006 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612291006",
+  "date": "2026-12-29T10:06:04Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612291001",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612291001",
+  "title": "bonsai-0.9.1-alpha2612291001 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612291001",
+  "date": "2026-12-29T10:01:19Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612290957",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612290957",
+  "title": "bonsai-0.9.1-alpha2612290957 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612290957",
+  "date": "2026-12-29T09:57:30Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612290953",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612290953",
+  "title": "bonsai-0.9.1-alpha2612290953 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612290953",
+  "date": "2026-12-29T09:53:17Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612290948",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612290948",
+  "title": "bonsai-0.9.1-alpha2612290948 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612290948",
+  "date": "2026-12-29T09:48:43Z",
+  "found_at": "2026-12-29T15:03:12Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
   "id": "Jitong-LI/CoilPath@v0.3.1",
   "repo": "Jitong-LI/CoilPath",
   "name": "CoilPath",
