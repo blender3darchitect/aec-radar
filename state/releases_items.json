@@ -1,5 +1,82 @@
 [
  {
+  "id": "Jitong-LI/CoilPath@v0.3.1",
+  "repo": "Jitong-LI/CoilPath",
+  "name": "CoilPath",
+  "kind": "gh-definition",
+  "status": "watch",
+  "tag": "v0.3.1",
+  "title": "CoilPath v0.3.1 · Verified exports and tight-turn preview",
+  "url": "https://github.com/Jitong-LI/CoilPath/releases/tag/v0.3.1",
+  "date": "2026-12-29T01:23:46Z",
+  "found_at": "2026-12-29T01:55:49Z",
+  "notes": "[Download v0.3.1](https://github.com/Jitong-LI/CoilPath/releases/download/v0.3.1/CoilPath-v0.3.1.zip) · [中文说明](https://github.com/Jitong-LI/CoilPath/blob/v0.3.1/README.zh-CN.md) · [Feedback / 反馈](https://github.com/Jitong-LI/CoilPath/issues/new/choose)\n\nExtract the folder and open **Start.html**. Use **CoilPath.en.gh** in Rhino 8 or inspect sample paths offline in **Preview.html**.\n\n- Validates complete motion files, ramp data and matching job identifiers. The new CSV column job_id is text. Legacy files without IDs are marked.\n- Verifies staged files and commits motion last. Keep matching data together.\n- Corrects the inner preview strip at tight turns. Adds a spacing warning where a spiral meets a level pass. Motion and target volume in the four examples are unchanged.\n\nTested with Rhino 8.38 on macOS and Chrome. Geometry estimates only. Windows and physical prints remain unverified. The exported G-code contains XYZ motion without machine setup or extrusion control. Do not run it directly on a printer.\n\n## 中文\n\n完整解压后打开 **Start.html**。在 Rhino 8 中使用 **CoilPath.gh**，或打开 **Preview.html** 离线看案例。\n\n- 新增运动文件完整性检查、挤出量复算和作业配对。CSV 末列 job_id 请按文本读取。旧版无编号时会提示。\n- 写入前暂存并复读文件，最后提交运动文件。修复紧弯处的内侧网格反折，增加平接圈低间距预警。四个案例的运动指令和挤出量保持不变。\n- 已在 macOS 的 Rhino 8.38 和 Chrome 中验证。平接处仍可能重复沉积，请按提示复核。Windows 和实物打印尚未验证。文件只含局部 XYZ 运动，不能直接上机。\n\n[Noncommercial license / 非商业许可](https://github.com/Jitong-LI/CoilPath/blob/v0.3.1/LICENSE) · jitong@dotmail.com\n\nSHA-256 `247d9482b65ef5211a911345a8c9a40409b84e59a6f3e2110d60685f67a7f731`\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "datadrivenconstruction/OpenConstructionDesign@v2.1.4",
+  "repo": "datadrivenconstruction/OpenConstructionDesign",
+  "name": "OpenConstructionDesign",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.1.4",
+  "title": "OpenConstructionDesign v2.1.4",
+  "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/tag/v2.1.4",
+  "date": "2026-12-28T22:34:01Z",
+  "found_at": "2026-12-29T01:55:49Z",
+  "notes": "OpenConstructionDesign v2.1.4.\n\n## Which file to download\n| Your computer | File |\n|---|---|\n| **Windows 10 or 11**: the installer (start here) | `OpenConstructionDesign-2.1.4-windows-x64-setup.exe` |\n| Windows 10 or 11, without installation: unzip, then run `ddc-app.exe` | `OpenConstructionDesign-v2.1.4-windows-x64.zip` |\n| **Mac with an Apple chip** (M1, M2, M3 or later), beta | `OpenConstructionDesign-v2.1.4-macos-arm64-beta.dmg` |\n| **Mac with an Intel processor**, beta | `OpenConstructionDesign-v2.1.4-macos-x64-beta.dmg` |\n| **Linux**, ordinary PC (x64): unpack, then run `./ddc-app` | `OpenConstructionDesign-v2.1.4-linux-x64.tar.gz` |\n| Linux on an ARM64 (aarch64) computer, beta | `OpenConstructionDesign-v2.1.4-linux-arm64-beta.tar.gz` |\n| Mac with an Apple chip, plain archive instead of the `.dmg` | `OpenConstructionDesign-v2.1.4-macos-arm64-beta.tar.gz` |\n| Mac with Intel, plain archive instead of the `.dmg` | `OpenConstructionDesign-v2.1.4-macos-x64-beta.tar.gz` |\n\nTo see which Mac you have: Apple menu > About This Mac. \"Chip: Apple M...\" is an Apple chip, \"Processor: ... Intel\" is Intel.\nThe web page [openconstructiondesign.com/download.html](https://openconstructiondesign.com/download.html) offers the same files.\n\n## Please note: bridges with intermediate piers, and ramps\n**The sizes of piers and footings can be too small in this version.** Do not use them without a check by an engineer. The repair comes in 2.1.5.\n\n## What you will see at the first start\nThe program is not code-signed yet, so Windows and macOS warn at the first start. Get the file only from this page or the website.\n- **Windows:** the browser may ask whether to keep the download; keep it. Starting the file shows \"Windows protected your PC\" with an unknown publisher: choose **More info**, then **Run anyway**. This allows this one file; leave the protection of your computer switched on. If there is no **Run anyway** button (a work computer, or Smart App Control), Windows will not start unsigned programs there: use the [web editor](https://openconstructiondesign.com/demo/) instead.\n- **Mac:** the beta is ad-hoc signed, not notarized; it was started and checked automatically on both kinds of Mac (Apple silicon and Intel). Drag the app to Applications and open it. If it is blocked, choose **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/OpenConstructionDesign.app`.\n- **Linux:** needs glibc 2.35 or newer (Ubuntu 22.04, Debian 12 or later), an X11 or Wayland desktop and a graphics driver with Vulkan or OpenGL. If the window stays empty on Ubuntu: `sudo apt install mesa-vulkan-drivers`.\n- **Linux ARM64:** the beta is built by CI and was not tested on real ARM hardware yet. Please tell us how it runs on your device.\n\nNo account is needed. To check a download, compare its SHA-256 (shown beside each file below, and listed in `SHA256SUMS.txt`).\n\n## What is new\n### New\n\n- A saved picture of the 3D view: in the view properties, \"Camera and render\", \"Save picture\" writes the view as it is now into a PNG of the width, height and resolution set there, in the background, with its stage and Cancel. It hides what the view hides. Pictures made from the command line show the linked models too, and end with the reason if one does not finish loading.\n- A click in 3D picks an element of a linked model, read only: the status line names it, and Hide and Isolate work on it. What is hidden there is also left out of the plan and gives no snaps. A click on a linked model no longer switches the current level.\n- Rules for the gap between two elements: with two elements selected, Properties shows the free distance and lets you ask for at least, exactly or at most a given gap. The 3D view draws the gap while a part is dragged, the status line names a broken rule and the Checks tab lists all of them. Copies of both elements keep the rule; otherwise the program says how many rules were not carried over.\n- Preliminary check of s",
+  "last_covered": "v1.4.1",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "materializr-cad/materializr@v1.8.1",
+  "repo": "materializr-cad/materializr",
+  "name": "Materializr",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.8.1",
+  "title": "1.8.1",
+  "url": "https://github.com/materializr-cad/materializr/releases/tag/v1.8.1",
+  "date": "2026-12-29T00:24:33Z",
+  "found_at": "2026-12-29T01:55:49Z",
+  "notes": "## Materializr 1.8.1\n\nThis one is mostly about projects staying right: after you change an earlier step, after you reopen a project, and when saving goes wrong. It also has everything from the two 1.8.1 betas.\n\n**Coming from 1.8.0: the Y axis now points the other way**, so parts arrive in other programs where you put them. Your projects keep their shapes, but their Y values show with the opposite sign.\n\n### New\n- **Russian and Traditional Chinese**, nine languages in all (Settings > Appearance).\n- **The Corner tool works on curves**, not only between straight lines.\n- **SVG import with exact sizes:** width, height, angle, and mirroring. Projection has a typed depth.\n- **Tool windows can be resized**, open in one place, and stay on the screen.\n- **Tabs can be reordered**, and closed without switching to them.\n- **The AI Assistant can be switched off** completely in the Settings.\n\n### Faster\n- **Threads** are no longer cut again when you change something else on the part.\n- **Projects open faster.** Save an older project once to get it.\n- **Lathe parts with a curved profile** show in about a second instead of 40 at the highest quality.\n\n### Safer\n- **Saving can no longer damage the saved project**, even when the disk is full or the program crashes.\n- **Windows:** projects can be saved in folders with letters such as ü, Я or 李, and a double-click opens them.\n- **Changed steps count as unsaved changes**, and recovery after a crash keeps the history.\n- **Fillets, chamfers, pockets, engravings and moved faces** stay where they belong when you change an earlier step, also in a reopened project.\n- **Move Face** no longer fills holes or removes parts of the body without a word.\n\n### Touch and phones\n- **A number you typed counts**, also without tapping Enter first.\n- **Phones:** buttons no longer overlap on an upright screen, and stay clear of the camera and rounded corners. Materializr is made for tablets, so phones are best effort.\n\n### Known issue\nA chamfer built on another chamfer can lose its edges when the sketch under it is moved by certain distances. It is switched off with a message rather than drawn wrongly; deleting and re-applying it helps.\n\n### Thanks\n- **@TechHQUSA** for a large part of the fixes for reopened and edited projects, and the speed log.\n- **@Freestyle-Tech** for the Multi-Select fixes in the sketch.\n- **@yoyomaimai** for the Traditional Chinese translation.\n- **@Iron47wd** for testing and many detailed reports, and everyone who sent one from the app or here.\n\nFull details are in the [changelog](https://github.com/materializr-cad/materializr/blob/main/docs/changelog.md).\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "jasonsutter87/sketchcraft@v0.3.29",
+  "repo": "jasonsutter87/sketchcraft",
+  "name": "SketchCraft",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.3.29",
+  "title": "SketchCraft v0.3.29",
+  "url": "https://github.com/jasonsutter87/sketchcraft/releases/tag/v0.3.29",
+  "date": "2026-12-28T21:57:22Z",
+  "found_at": "2026-12-29T01:55:49Z",
+  "notes": "The maker's version: place ready-made shapes, cut holes with them, and print just the part you picked.\n\n### Added\n- **Ready-made shapes.** The new Shapes tab has a box, cylinder, sphere, cone, pyramid, wedge, half sphere and tube. Click\n  one, click where it goes, and type its exact sizes in the Channel Box, now or later. (Refs #1020)\n- **Holes.** Turn any closed solid into a hole, put it in another and choose Group and cut the holes. Ungroup gives the\n  shapes back to move or resize, even after you save, move or turn the part. Exports and renders only show the finished,\n  cut part. (Refs #1021)\n- **Print just one part.** With something selected, STL and 3MF export ask whether you want only that or the whole model.\n  (Refs #1019)\n- **Native Windows ARM64 builds.** An installer, portable ZIP and command-line build for Windows on Arm.\n  Thanks to dimitarsp. (#1014)\n- **Smaller tools and panels.** In Themes, under UI size, make the toolbar icons, the panels or both compact, for more room\n  around your model. Each size remembers the panel widths you set. Thanks to dimitarsp. (#1031)\n- **Reports and ideas in Help › About.** The people who reported problems and suggested things are thanked there by name,\n  beside those who wrote code.\n\n### Changed\n- **A model you share keeps its colours.** Pictures on materials still stay behind, but the colours they show now go with\n  the model, so a leather chair arrives brown and not white. (Refs #1012)\n- **Too heavy to share? Make it lighter from there.** The Share window now opens Simplify set to the right amount and comes\n  back when it is done. A shared model may be 8 MB, twice as much as before. Thanks to Praveenduddu. (Refs #1012)\n- **The Outliner goes to what you pick.** Click a group or component in the model and the Outliner opens the groups around it\n  and scrolls to its row. Thanks to needbrew. (#1011)\n\n### Fixed\n- **Small parts are checked finely enough.** A closed part a few millimetres across, with very short edges, could be called\n  not solid. (Refs #1021)\n- **A hollow that touches the outside is no mistake.** The solid check could call such a part not solid, and Fix model could\n  turn the hollow inside out. (Refs #1021)\n- **A damaged file no longer stops the solid check.** A face without corners made the solid check, Print check and Fix model\n  fail; now they skip it.\n- **Simplify after opening a heavy file.** The window that offers to simplify it could open with nothing to work on, show an\n  error and say \"Counting triangles…\" for good. It now always works on the model you opened. Thanks to Praveenduddu. (#1012)\n- **Painted corners in quick pictures.** Colours painted on corners came out darker there than in the view.\n",
+  "last_covered": "v0.3.23",
+  "behind": 6,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "maercioviana/ArchBIM@archbim-0.43.0",
   "repo": "maercioviana/ArchBIM",
   "name": "ArchBIM",
