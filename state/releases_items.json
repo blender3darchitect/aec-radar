@@ -1,5 +1,210 @@
 [
  {
+  "id": "MahdiGenius/mahdicad@2ccaff8",
+  "repo": "MahdiGenius/mahdicad",
+  "name": "MahdiCAD",
+  "kind": "app",
+  "status": "watch",
+  "tag": "2ccaff8",
+  "title": "Load the font parser lazily instead of bundling it upfront",
+  "url": "https://github.com/MahdiGenius/mahdicad/commit/2ccaff8341697524b5615286c49b4d19c9709281",
+  "date": "2026-12-30T17:52:23Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "Load the font parser lazily instead of bundling it upfront",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "architects-toolkit/Rhino3D-AxonometryToolkit@94f793b",
+  "repo": "architects-toolkit/Rhino3D-AxonometryToolkit",
+  "name": "Axonometry Toolkit",
+  "kind": "rhino-plugin",
+  "status": "watch",
+  "tag": "94f793b",
+  "title": "Version Packages",
+  "url": "https://github.com/architects-toolkit/Rhino3D-AxonometryToolkit/commit/94f793bd64f3d6d631cace551fac5368fcc00325",
+  "date": "2026-12-30T18:07:22Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "Version Packages",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.85.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.85.0",
+  "title": "v1.85.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.85.0",
+  "date": "2026-12-30T22:42:26Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "### Added\n\n- Place a door, window or cased opening by its nearest edge. With `at 600 from face end to jamb`,\n  the gap from the end face stays at 600 mm when you change the width. Use one straight\n  horizontal or vertical segment, a room edge or a shared edge. On a room edge or a shared edge, Plan JSON\n  keeps the offset in `openings[].relation.at`. On a named wall it exports only the centre\n  point, so keep the source. To use `transform --scale`, first rewrite the position as\n  a distance to the centre.\n- Put one point inside each room with `room id=hall from walls at (1000,1000)` to trace its\n  outline from horizontal and vertical walls. If two points claim the same floor, the\n  diagnostic marks both so you can check for a missing divider.\n  Check the point for `E_ROOM_SEED_WALL` or `E_ROOM_SEED_OUTSIDE`, and the enclosure for\n  `E_ROOM_NOT_ENCLOSED` or `E_ROOM_SEED_DUPLICATE`.\n  Every standing wall on that storey must be straight and horizontal or vertical. For\n  `E_ROOM_WALL_SHAPE`, straighten the wall, check its joints or draw the room explicitly.\n  For `E_ROOM_WALL_DEPENDENCY`, draw the walls independently of the room.\n  For `E_ROOM_WALL_LIMIT`, simplify the walls or give the room an explicit outline.\n  Plan JSON exports the measured room shape, so keep the source to edit the point.\n- After `clear front` or `clear sides`, name a furniture kind that may stand in that space with\n  `allow`. On the sides you can also limit how far it reaches from the back of the piece.\n  For example, `clear sides 750 allow bedside_table within 600` lets a table stand by the\n  head of the bed and gives a move hint if it reaches too far. Use a furniture kind\n  after `allow`. The words `any`, `door`, `wall` and `column` are rejected.\n- Plan JSON records these exceptions in `clear_allow.front` and `clear_allow.sides`.\n  For each zone, `describe()` lists up to 50 qualifying ids in source order in `allowed`,\n  fewer if the list reaches its work limit. `allowed_omitted` counts the rest.\n- Library users can call `spelling(name, choices)`, which returns `{ word, unique }` for the\n  closest choice or `null`, and use the\n  `FurnitureAllow` type for entries in `frontAllow` and `sidesAllow`. The syntax tree\n  records the room point in `seed` and the opening measurement in `jamb`.\n  On resolved elements, `_jamb` gives the measured gap and `_clear` carries the\n  evaluated allowances.\n- `windowFacingPage` takes an optional sixth argument, `tol` in millimetres, for\n  deciding when to check for floor just past a thick wall's faces.\n\n### Changed\n\n**Calls that now fail**\n\n- In MCP, correct a likely misspelling of a missing argument, such as `locks` for `lock`,\n  and retry. Other unused names appear in `ignored_arguments`, with any remainder counted\n  in `ignored_arguments_omitted`. A call with more than 64 unknown\n  arguments is refused, so remove the unused ones. `edit` gives the `reason` as\n  `unknown-argument` or `too-many-arguments`.\n- Give at least one name or omit the flag. Empty lists now exit 3 for `describe --room`,\n  `--zone`, `--facts` and `--select`, and for `--code` on `lint` and `validate`.\n- Use `--accessible` only for SVG in `compile`, `watch`, `batch` and `md` (exit 3 for\n  other formats). In MCP `compile`, drop `accessible: true` for TXT and PNG.\n- Remove connections from a room to itself, even through another name. `validate`\n  now reports the room ids in `graph.self_connections` and the CLI exits 2.\n- A brief with `count: {max: 0}` now rejects matching rooms left unclaimed by other entries,\n  including a hall excused by the total room count. Remove the exclusion if you want the hall.\n- Convert Markdown to UTF-8 before running `archlang md`. Invalid UTF-8 now exits 2\n  (`invalid-text`) before writing Markdown or images. If you use the\n  `arch-render` action, change its ref to `@v1.85.0`. An older ref with the default\n  `version: latest` runs the new CLI and can report success without writing output for a\n  refused file. From `v1.85.0` the job",
+  "last_covered": "v1.74.1",
+  "behind": 13,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.84.1",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.84.1",
+  "title": "v1.84.1",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.84.1",
+  "date": "2026-12-30T14:47:07Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "**Bundling for Node with esbuild** — Install `pdfkit` beside the bundle for `toPdf` and\n`@resvg/resvg-js` for `renderPng`. Both now load at runtime, so the build can succeed even\nif a missing package will make the export fail. As before, copy the font directory\n`node_modules/@chanmeng666/archlang/dist/assets` to `assets` beside the bundle.\n\n### Fixed\n\n- Vite 6 and 8 apps can now import `@chanmeng666/archlang` in development and build for production\n  without extra configuration. In 1.84.0, a missing `clipper2-wasm` could stop Vite 8 from loading\n  the app or Vite 6 from building it. Vite 6 could also fail to load the native PNG module in development.\n- For a curved wall tangent to a straight wall face, `archlang describe --json` now reports\n  `net_area_m2` even when rounding leaves the arc a fraction of a micrometre short of the\n  tangent point. The room label shows the smaller net area without the `*` that marked the\n  outline area. The room schedule now shows the net area in the room row and the total.\n  Residential advisory profiles now check this net area instead of the outline area, so\n  `archlang lint` can report `W_ROOM_TOO_SMALL` and exit 2 with `--strict`.\n",
+  "last_covered": "v1.74.1",
+  "behind": 12,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.78.0",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.78.0",
+  "title": "SolidCraft v0.78.0",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.78.0",
+  "date": "2026-12-30T15:32:16Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/tangency-labs/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/tangency-labs/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.78.0 is listed below, and the\n[roadmap detail](https://github.com/tangency-labs/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations.\n\n**Highlights** (thank you to everyone named beside a change)\n- Check first: copies made by Pattern or Mirror of features now have the material and colour of what they copy, in older designs too. The weight of such a design can change when you open it; its shape doesn't. Paste does the same for new copies ([#43019](https://github.com/tangency-labs/solidcraft/pull/43019), @jremillard).\n- New:\n  - Bodies, faces and components can glow like a lit LED. The glow is saved in the design and goes into GLB exports ([#40816](https://github.com/tangency-labs/solidcraft/pull/40816), @raykholo).\n  - Rib and Web: each end can be set on its own, so a rib can stop short of one side and run out to a support on the other ([#36693](https://github.com/tangency-labs/solidcraft/pull/36693), @maxwxyz).\n  - Zebra Analysis has a second pattern, **Isophotes**, whose stripes stay on the model when you turn the view ([#40706](https://github.com/tangency-labs/solidcraft/pull/40706), @maxwxyz).\n  - Patch fills a closed loop of 3D sketch curves that doesn't lie in a plane ([#35151](https://github.com/tangency-labs/solidcraft/pull/35151), @thocsmith). Pattern and Mirror copy a Split Face ([#39765](https://github.com/tangency-labs/solidcraft/pull/39765), @toddzilla1).\n  - Sketch: a taper such as `1:10` can be typed as a dimension between a profile and its axis ([#42837](https://github.com/tangency-labs/solidcraft/pull/42837), @bciuca). Overall Slot keeps its two outer ends and an overall centre line, to snap to and dimension ([#40988](https://github.com/tangency-labs/solidcraft/pull/40988), @bciuca). Bold works in every font ([#43353](https://github.com/tangency-labs/solidcraft/pull/43353), @theironchef). Project to Surface runs curves over several faces picked with Shift+click ([#43342](https://github.com/tangency-labs/solidcraft/pull/43342), @theironchef).\n  - Forms: **Edit by Curve** shapes a chain of cage edges with a curve through a few handles ([#38915](https://github.com/tangency-labs/solidcraft/pull/38915), @GrumpyOldNerd).\n  - Delete Face has a Tangent Chain switch that takes smooth walls with one click, and Apply goes on with the next pick ([#43556](https://github.com/tangency-labs/solidcraft/pull/43556), @theironchef). Mirror shows when Join would fill a notch, and offers to mirror the cut instead ([#42955](https://github.com/tangency-labs/solidcraft/pull/42955), @novesce).\n  - Insert Fastener has an offset along the axis of the fastener ([#42171](https://github.com/tangency-labs/solidcraft/pull/42171), @CiN7919). Insert Part has large washers (ISO 7093-1, ISO 7094) and coupling nuts (DIN 6334) ([#40798](https://github.com/tangency-labs/solidcraft/pull/40798), @ElPaule).\n  - Offset Plane and Plane at Angle go through a construction point, the middle of an edge or the origin ([#39692](https://github.com/tangency-labs/solidcraft/pull/39692), @maxwxyz). Points, axes and planes snap to the corners of a mesh body ([#42698](https://github.com/tangency-labs/solidcraft/pull/42698), @Carvahalll).\n  - More options in the window that only scripts had: Offset Surface, Stitch, Unstitch and Untrim ([#40629](https://github.com/tangency-labs/solidcraft/pull/40629), @thocsmith), Surface Extend with **Back to Bounds** and extending the target too ([#40628](https://github.com/tang",
+  "last_covered": "v0.66.0",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpeningDesign/bonsaiPR@v0.9.0-alpha2612301828",
+  "repo": "OpeningDesign/bonsaiPR",
+  "name": "bonsaiPR Frankenstein",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "v0.9.0-alpha2612301828",
+  "title": "Frankenstein_BonsaiPR v0.9.0-alpha261230-af94cf3 [rec]",
+  "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301828",
+  "date": "2026-12-30T18:35:45Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "IfcOpenShell source commit (before PR merging): [`a08db32`](https://github.com/IfcOpenShell/IfcOpenShell/commit/a08db32be551d89b37b0e8522e84d12586d3f9b0)\nMerge order: recorded (the sequence recorded by the curation profile)\nBranch used to create this release: [Frankenstein_build-0.9.0-alpha2612301828](https://github.com/OpeningDesign/IfcOpenShell/tree/Frankenstein_build-0.9.0-alpha2612301828)\n\nThis is an automated build of BonsaiPR with the latest pull requests merged from the IfcOpenShell repository.\n\n_New here? The background, how to contribute, and how to make your own build are at the end of these notes._\n\n## 📋 Merge Order: Recorded\n\nPRs were merged in **recorded — the order this profile's curator merged in**. BonsaiPR produces **up to three releases per automation run** — ascending (lowest PR# first), descending (highest PR# first), and by-updated (most recently updated PR first) — to maximise the number of PRs that can be included. When two PRs conflict with each other (but not with the base branch), only one order can include both; the other is skipped and may appear in the companion **ascending, descending or by-updated** release. If a PR you need is listed under *“Skipped – Conflict with other PRs”* below, check the companion release for that PR.\n\n## 🧩 Install in Blender\n\nAdd this build's feed as a remote extension repository (Blender 4.2 or later), and Blender offers each new build as an update:\n\n```\nhttps://raw.githubusercontent.com/OpeningDesign/bonsaiPR/main/profiles/openingdesign/index.json\n```\n\n1. **Edit → Preferences → Get Extensions**. Allow online access if asked.\n2. Open the **Repositories** dropdown (top right), click **+**, then **Add Remote Repository**.\n3. Paste the URL, tick **Check for Updates on Startup**, and click **Create**.\n4. Search `bonsai` and **Install** BonsaiPR.\n5. In **Add-ons**, enable Bonsai or BonsaiPR, never both, then restart Blender.\n\n## 📦 Available Downloads\n\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301828-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301828/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301828-macos-arm64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301828-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301828/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301828-linux-x64.zip)\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301828-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301828/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301828-macos-arm64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301828-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301828/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301828-windows-x64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301828-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301828/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301828-linux-x64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301828-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301828/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301828-windows-x64.zip)\n\n## 📊 Build Statistics\n- **Total PRs Processed**: 210\n- **Successfully Merged**: 210\n- **Skipped (draft PRs)**: 0\n- **Skipped (conflict with other PRs)**: 0\n- **Failed PRs**: 0\n- **Success Rate**: 100.0%\n\n### 🔁 Changes since last build _(merge order: recorded)_\n\n**Updated (new commits) (4)**\n- [#10347](https://github.com/IfcOpenShell/IfcOpenShell/pull/10347) — Bonsai: edit several representation items at once\n- [#10348](https://github.com/IfcOpenShell/IfcOpenShell/pull/10348) — Bonsai: edit extrusion depth and direction with a handle in edit mode\n- [#10368](https://github.com/IfcOpenShell/IfcOpenShell/pull/10368) — Bon",
+  "last_covered": "v0.9.0-alpha2611292117",
+  "behind": 11,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpeningDesign/bonsaiPR@v0.9.0-alpha2612301701",
+  "repo": "OpeningDesign/bonsaiPR",
+  "name": "bonsaiPR Frankenstein",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "v0.9.0-alpha2612301701",
+  "title": "Frankenstein_BonsaiPR v0.9.0-alpha261230-c924b17 [rec]",
+  "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301701",
+  "date": "2026-12-30T17:08:36Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "IfcOpenShell source commit (before PR merging): [`a08db32`](https://github.com/IfcOpenShell/IfcOpenShell/commit/a08db32be551d89b37b0e8522e84d12586d3f9b0)\nMerge order: recorded (the sequence recorded by the curation profile)\nBranch used to create this release: [Frankenstein_build-0.9.0-alpha2612301701](https://github.com/OpeningDesign/IfcOpenShell/tree/Frankenstein_build-0.9.0-alpha2612301701)\n\nThis is an automated build of BonsaiPR with the latest pull requests merged from the IfcOpenShell repository.\n\n_New here? The background, how to contribute, and how to make your own build are at the end of these notes._\n\n## 📋 Merge Order: Recorded\n\nPRs were merged in **recorded — the order this profile's curator merged in**. BonsaiPR produces **up to three releases per automation run** — ascending (lowest PR# first), descending (highest PR# first), and by-updated (most recently updated PR first) — to maximise the number of PRs that can be included. When two PRs conflict with each other (but not with the base branch), only one order can include both; the other is skipped and may appear in the companion **ascending, descending or by-updated** release. If a PR you need is listed under *“Skipped – Conflict with other PRs”* below, check the companion release for that PR.\n\n## 🧩 Install in Blender\n\nAdd this build's feed as a remote extension repository (Blender 4.2 or later), and Blender offers each new build as an update:\n\n```\nhttps://raw.githubusercontent.com/OpeningDesign/bonsaiPR/main/profiles/openingdesign/index.json\n```\n\n1. **Edit → Preferences → Get Extensions**. Allow online access if asked.\n2. Open the **Repositories** dropdown (top right), click **+**, then **Add Remote Repository**.\n3. Paste the URL, tick **Check for Updates on Startup**, and click **Create**.\n4. Search `bonsai` and **Install** BonsaiPR.\n5. In **Add-ons**, enable Bonsai or BonsaiPR, never both, then restart Blender.\n\n## 📦 Available Downloads\n\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301701-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301701/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301701-windows-x64.zip)\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301701-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301701/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301701-macos-arm64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301701-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301701/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301701-linux-x64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301701-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301701/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301701-windows-x64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301701-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301701/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301701-linux-x64.zip)\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301701-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301701/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301701-macos-arm64.zip)\n\n## 📊 Build Statistics\n- **Total PRs Processed**: 210\n- **Successfully Merged**: 210\n- **Skipped (draft PRs)**: 0\n- **Skipped (conflict with other PRs)**: 0\n- **Failed PRs**: 0\n- **Success Rate**: 100.0%\n\n### 🔁 Changes since last build _(merge order: recorded)_\n\n_No PR-level changes since the previous build._\n## 📄 Full per-PR breakdown\n\nThe complete per-PR tables — **0** failed, **0** skipped (conflict with other PRs), **0** skipped (draft), and **210** successfully merged — are in the full report: [`v0.9.0-alpha2612301701.md`](https://github.com/OpeningDesign/bonsaiPR/blob/main/automation/reports/archive/v0.9.0-alpha2",
+  "last_covered": "v0.9.0-alpha2611292117",
+  "behind": 10,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpeningDesign/bonsaiPR@v0.9.0-alpha2612301628",
+  "repo": "OpeningDesign/bonsaiPR",
+  "name": "bonsaiPR Frankenstein",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "v0.9.0-alpha2612301628",
+  "title": "Frankenstein_BonsaiPR v0.9.0-alpha261230-21d8432 [rec]",
+  "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301628",
+  "date": "2026-12-30T16:35:30Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "IfcOpenShell source commit (before PR merging): [`a08db32`](https://github.com/IfcOpenShell/IfcOpenShell/commit/a08db32be551d89b37b0e8522e84d12586d3f9b0)\nMerge order: recorded (the sequence recorded by the curation profile)\nBranch used to create this release: [Frankenstein_build-0.9.0-alpha2612301628](https://github.com/OpeningDesign/IfcOpenShell/tree/Frankenstein_build-0.9.0-alpha2612301628)\n\nThis is an automated build of BonsaiPR with the latest pull requests merged from the IfcOpenShell repository.\n\n_New here? The background, how to contribute, and how to make your own build are at the end of these notes._\n\n## 📋 Merge Order: Recorded\n\nPRs were merged in **recorded — the order this profile's curator merged in**. BonsaiPR produces **up to three releases per automation run** — ascending (lowest PR# first), descending (highest PR# first), and by-updated (most recently updated PR first) — to maximise the number of PRs that can be included. When two PRs conflict with each other (but not with the base branch), only one order can include both; the other is skipped and may appear in the companion **ascending, descending or by-updated** release. If a PR you need is listed under *“Skipped – Conflict with other PRs”* below, check the companion release for that PR.\n\n## 🧩 Install in Blender\n\nAdd this build's feed as a remote extension repository (Blender 4.2 or later), and Blender offers each new build as an update:\n\n```\nhttps://raw.githubusercontent.com/OpeningDesign/bonsaiPR/main/profiles/openingdesign/index.json\n```\n\n1. **Edit → Preferences → Get Extensions**. Allow online access if asked.\n2. Open the **Repositories** dropdown (top right), click **+**, then **Add Remote Repository**.\n3. Paste the URL, tick **Check for Updates on Startup**, and click **Create**.\n4. Search `bonsai` and **Install** BonsaiPR.\n5. In **Add-ons**, enable Bonsai or BonsaiPR, never both, then restart Blender.\n\n## 📦 Available Downloads\n\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301628-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301628/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301628-macos-arm64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301628-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301628/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301628-linux-x64.zip)\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301628-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301628/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301628-macos-arm64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301628-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301628/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301628-windows-x64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301628-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301628/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301628-linux-x64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301628-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301628/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301628-windows-x64.zip)\n\n## 📊 Build Statistics\n- **Total PRs Processed**: 210\n- **Successfully Merged**: 210\n- **Skipped (draft PRs)**: 0\n- **Skipped (conflict with other PRs)**: 0\n- **Failed PRs**: 0\n- **Success Rate**: 100.0%\n\n### 🔁 Changes since last build _(merge order: recorded)_\n\n_No PR-level changes since the previous build._\n## 📄 Full per-PR breakdown\n\nThe complete per-PR tables — **0** failed, **0** skipped (conflict with other PRs), **0** skipped (draft), and **210** successfully merged — are in the full report: [`v0.9.0-alpha2612301628.md`](https://github.com/OpeningDesign/bonsaiPR/blob/main/automation/reports/archive/v0.9.0-alpha2",
+  "last_covered": "v0.9.0-alpha2611292117",
+  "behind": 9,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "OpeningDesign/bonsaiPR@v0.9.0-alpha2612301534",
+  "repo": "OpeningDesign/bonsaiPR",
+  "name": "bonsaiPR Frankenstein",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "v0.9.0-alpha2612301534",
+  "title": "Frankenstein_BonsaiPR v0.9.0-alpha261230-db60271 [rec]",
+  "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301534",
+  "date": "2026-12-30T15:41:20Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "IfcOpenShell source commit (before PR merging): [`a08db32`](https://github.com/IfcOpenShell/IfcOpenShell/commit/a08db32be551d89b37b0e8522e84d12586d3f9b0)\nMerge order: recorded (the sequence recorded by the curation profile)\nBranch used to create this release: [Frankenstein_build-0.9.0-alpha2612301534](https://github.com/OpeningDesign/IfcOpenShell/tree/Frankenstein_build-0.9.0-alpha2612301534)\n\nThis is an automated build of BonsaiPR with the latest pull requests merged from the IfcOpenShell repository.\n\n_New here? The background, how to contribute, and how to make your own build are at the end of these notes._\n\n## 📋 Merge Order: Recorded\n\nPRs were merged in **recorded — the order this profile's curator merged in**. BonsaiPR produces **up to three releases per automation run** — ascending (lowest PR# first), descending (highest PR# first), and by-updated (most recently updated PR first) — to maximise the number of PRs that can be included. When two PRs conflict with each other (but not with the base branch), only one order can include both; the other is skipped and may appear in the companion **ascending, descending or by-updated** release. If a PR you need is listed under *“Skipped – Conflict with other PRs”* below, check the companion release for that PR.\n\n## 🧩 Install in Blender\n\nAdd this build's feed as a remote extension repository (Blender 4.2 or later), and Blender offers each new build as an update:\n\n```\nhttps://raw.githubusercontent.com/OpeningDesign/bonsaiPR/main/profiles/openingdesign/index.json\n```\n\n1. **Edit → Preferences → Get Extensions**. Allow online access if asked.\n2. Open the **Repositories** dropdown (top right), click **+**, then **Add Remote Repository**.\n3. Paste the URL, tick **Check for Updates on Startup**, and click **Create**.\n4. Search `bonsai` and **Install** BonsaiPR.\n5. In **Add-ons**, enable Bonsai or BonsaiPR, never both, then restart Blender.\n\n## 📦 Available Downloads\n\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301534-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301534/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301534-macos-arm64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301534-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301534/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301534-linux-x64.zip)\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301534-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301534/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301534-macos-arm64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301534-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301534/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612301534-windows-x64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301534-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301534/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301534-linux-x64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301534-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612301534/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612301534-windows-x64.zip)\n\n## 📊 Build Statistics\n- **Total PRs Processed**: 210\n- **Successfully Merged**: 210\n- **Skipped (draft PRs)**: 0\n- **Skipped (conflict with other PRs)**: 0\n- **Failed PRs**: 0\n- **Success Rate**: 100.0%\n\n### 🔁 Changes since last build _(merge order: recorded)_\n\n**Updated (new commits) (2)**\n- [#10624](https://github.com/IfcOpenShell/IfcOpenShell/pull/10624) — Migrate IfcDoorStyle/IfcWindowStyle when upgrading to IFC4X3\n- [#10681](https://github.com/IfcOpenShell/IfcOpenShell/pull/10681) — Bonsai: show the drawing SVG live in its camera view\n## 📄 Full per-PR breakdown\n\nThe complete per-PR tables — **0** failed, **0** sk",
+  "last_covered": "v0.9.0-alpha2611292117",
+  "behind": 8,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IfcOpenShell/IfcOpenShell@bonsai-0.9.1-alpha2612302154",
+  "repo": "IfcOpenShell/IfcOpenShell",
+  "name": "Bonsai (BonsaiBIM)",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "bonsai-0.9.1-alpha2612302154",
+  "title": "bonsai-0.9.1-alpha2612302154 (unstable)",
+  "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612302154",
+  "date": "2026-12-30T21:54:43Z",
+  "found_at": "2026-12-30T23:41:04Z",
+  "notes": "See README in https://github.com/IfcOpenShell/bonsai_unstable_repo/ on how to setup autoupdates for daily Bonsai builds.",
+  "last_covered": "bonsai-0.9.1-alpha2611232324",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
   "id": "architects-toolkit/Rhino3D-AxonometryToolkit@c971e72",
   "repo": "architects-toolkit/Rhino3D-AxonometryToolkit",
   "name": "Axonometry Toolkit",
