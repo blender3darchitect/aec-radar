@@ -1,5 +1,64 @@
 [
  {
+  "id": "architects-toolkit/Rhino3D-AxonometryToolkit@c971e72",
+  "repo": "architects-toolkit/Rhino3D-AxonometryToolkit",
+  "name": "Axonometry Toolkit",
+  "kind": "rhino-plugin",
+  "status": "watch",
+  "tag": "c971e72",
+  "title": "fix(ci): authenticate git before pushing release tags",
+  "url": "https://github.com/architects-toolkit/Rhino3D-AxonometryToolkit/commit/c971e72cad3c3c73a27676d0ca5fa27548537d27",
+  "date": "2026-12-30T08:29:33Z",
+  "found_at": "2026-12-30T14:19:07Z",
+  "notes": "fix(ci): authenticate git before pushing release tags",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.84.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.84.0",
+  "title": "v1.84.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.84.0",
+  "date": "2026-12-30T11:54:25Z",
+  "found_at": "2026-12-30T14:19:07Z",
+  "notes": "**When upgrading** — Plain `archlang fix` can now turn a bathroom fixture\n180° if its back faces into the room beside a thick wall. For example, a WC\nagainst a 900 mm wall can now trigger `W_FIXTURE_BACK_TO_ROOM` in place of\n`W_FIXTURE_FLOATING`. Preview the rotation with `archlang fix plan.arch --dry-run`.\n\nOn a `grid 25.4`, a room placed with `gap 12.7` can now move one grid step,\nbecause halfway positions snap away from zero. At positive coordinates,\na `right-of` or `strip` gap that used to disappear can become 25.4 mm, so\n`walls from rooms` can report `E_ROOMS_NOT_TILING`. Write `gap 0` if the rooms\nshould touch, or a whole number of grid steps for a gap.\n\nPlans that compiled in 1.83.0 can now fail if they assign to a built-in name\nwithout `let`, use a range beyond ±2⁵³, or have a room edge that crosses one\nof its own arcs (`E_ROOM_POLY_SELF_INTERSECT`). Rename anything called `true`\nor `false` that triggers `W_BOOLEAN_NAME_DEPRECATED` before 2.0. Scripts should\nexpect `E_INTENT_UNMEASURED` instead of `E_INTENT_ROOM_COUNT` when a plan does\nnot resolve, exit 2 from `md --in-place` on invalid UTF-8, and `headroom_omitted`\nin place of `headroom_mm` when a slab leaves no height.\n\nRecheck stair landings, floor openings and routes that change lifts. You may\nsee new `W_STAIR_NO_LANDING`, `W_STAIR_NO_VOID`, `W_STAIR_HEAD_VOID` or\n`W_PATH_TOO_NARROW` warnings. Review `score --taste` results for shared\nwindows, circular rooms and doors near the corner threshold. Count required\ncirculation rooms in your brief's `rooms` total to avoid `E_INTENT_ROOM_COUNT`.\n\nIf you read JSON, check `voids[].room` for a different room and handle\n`voids[].room_omitted` and `vertical.transfers_omitted` when present. After\na lift transfer, a room may move from `circulation.unmeasured` to\n`circulation.rooms` with an `entranceId`. For a change of placement rule\nalone, expect `changed` in place of `rehosted` in `diff`, `impact` and lock\nviolations.\n\nFor `E_ROOF_WINDOW_FACE`, move the entire roof window onto one exposed\nroof face. A window marked for demolition must fit the roof before the work.\nIf a ceiling now gives `E_ROOF_CEILING` because opposite inner wall faces\nmeet or cross, increase the clear span between them. Recheck headroom under\ndormers and lower window heads that trigger `W_OPENING_ABOVE_LINING`.\nIf a dormer's finished ceiling meets the floor inside a room, `lint` can\nnow report `W_ROOM_PAST_ROOF`. Move the room edge inside the clear area\nor raise the ceiling where the roof allows.\n\nScripts using `fix` should check `stopReason` for a rolled-back pass.\nOn standard input, `fix - --json` and `finish - --json` now report\n`wrote: false` even when the proposed text changes.\n\n### Added\n\n- Write a horizontal or vertical wall by its measured edge with `face left` or\n  `face right`, including corners where walls of different thicknesses meet.\n  For `E_WALL_FACE`, use two distinct points on one axis. For `E_WALL_FACE_GRID`,\n  choose a grid that divides half the thickness. For `E_WALL_FACE_CORNER`, check\n  the shared point and sides. `W_WALL_FACE_OVERRUN` marks a projecting unpaired end.\n  `transform --scale` refuses `face` walls. Write them by their centrelines first.\n- The language manifest lists `face` as an attribute and `WallNode.face` records\n  its side and source span.\n  In the TypeScript declarations, rooms in `ResolveCtx.datums` can include the\n  resolved `size`, room boxes can carry curved `edges`, and array values can mark\n  a failed item with `poisoned: true`.\n- Parser extensions can use the optional `ParseCtx.failCode(code, msg)` to\n  report a specific diagnostic. Three optional properties on intent results\n  are non-enumerable and omitted from JSON — `AssertionResult.excessRooms`,\n  `AssertionResult.cutOffStorey` and `IntentViolation.floorAssumption`.\n- With `schedule outdoor`, read the printed figures with\n  `archlang describe plan.arch --json --select schedule_outdoor_totals`.\n  The optional field on `SceneSummary` and `LevelSummary` has a ",
+  "last_covered": "v1.74.1",
+  "behind": 11,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "mitcad/Mitcad@v0.99.0",
+  "repo": "mitcad/Mitcad",
+  "name": "MitCad",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.99.0",
+  "title": "MitCad 0.99.0: many fixes and improvements, and new tools for modeling aircraft and more",
+  "url": "https://github.com/mitcad/Mitcad/releases/tag/v0.99.0",
+  "date": "2026-12-30T08:50:30Z",
+  "found_at": "2026-12-30T14:19:07Z",
+  "notes": "This version brings many fixes and improvements all over MitCad. There\nare new features too, among them tools for modeling aircraft: Propeller\nmakes a hub with its blades, and a wing can now have skins, ailerons,\nflaps, winglets and joints where it comes apart. Many of the fixes come\nfrom your reports: thank you for every one.\n\nSimulate is still experimental: its results can be wrong. Check them by\nhand or with another program before you rely on them for a real part.\n\nCAM is still experimental too: check every toolpath and its machine code\nwith care before it runs on a machine. Some milling toolpaths change when\nyou generate them again.\n\nOlder versions of MitCad cannot open designs that use some of the new\nfeatures.\n\nNew\n- Simulate: Palette has two new choices, the Rainbow Palette and the\n  Purple to Yellow Palette. (#2075)\n- Simulate: the color bar can stand upright beside the picture, with the\n  highest value at the top. (#2075)\n- Simulate: Separate Color Bar in Add View to Report saves the model and\n  its color bar in files of their own. (#2075)\n- Simulate: an Aircraft study can take its shape from a wing of the\n  design, with its ailerons and flaps. It does not count the effect of a\n  winglet.\n- CAM: the settings of milling operations, setups and patterns are on\n  tabs down the side of the panel. The Tabs button in the title row\n  brings back the single list.\n- CAM: a red dot marks a tab with a value to put right.\n- CAM: an operation's notes tell you where a cut is too short for its\n  ramp or helix, so that the tool goes straight down. (#2077)\n- Sawing: the new Saw tab in Make is for plywood, board and other plates\n  that you cut with a saw.\n- Sawing: Convert Solids to Sheet Parts finds the plates in your design\n  and makes them sheet parts in one step.\n- Sawing: Saw Plan lays the parts out on sheets for straight cuts from\n  edge to edge.\n- Sawing: a saw plan has a page for each different sheet, with the cuts\n  in order, to print or save as a PDF.\n- Sawing: Find Savings shows how many sheets you need when you change a\n  length, such as the depth of a cabinet.\n- 3D printing: MitCad warns when a body prints at 100 % infill in a\n  pattern that does not work at it.\n- 3D printing: a warning names the settings that a slicer keeps only\n  once per project, when your bodies differ in them. (#2046)\n- Sketch: Multiple Viewports in the View menu shows a 3D sketch from the\n  top, front, right and a corner at the same time. (#2065)\n- Sketch: you can draw, snap and drag in any of these viewports, and all\n  of them show the result while you work. (#2065)\n- Sketch: 3D Curves in the Curves menus lets you choose a line, an arc\n  or a spline first, and then its plane. (#2100)\n- Modeling: Propeller makes a hub and equal blades from sections that\n  you give along the radius.\n- Modeling: the blades of a propeller take one pitch, or an angle of\n  their own at each section.\n- Modeling: a propeller's tip can be flat, rounded, elliptical, raked or\n  pointed.\n- Modeling: Propeller makes one solid, a hub with separate blades, or a\n  single blade.\n- Modeling: Propeller does not check thrust, noise or strength. A\n  propeller study in Simulate can estimate the thrust.\n- Modeling: Wing Structure can cover a wing with skins, or make it a\n  hollow shell for printing.\n- Modeling: Wing Structure can add wood along the leading and trailing\n  edges.\n- Modeling: Wing Structure can cut openings that make the ribs lighter.\n- Modeling: a wing can come apart at joints, with joiners, sleeves and\n  pins.\n- Modeling: Wing Structure can cut ailerons and flaps from the wing,\n  with their hinges.\n- Modeling: a wing can end in a winglet, or in a tip that follows two\n  curves you draw.\n- Modeling: the panels of a wing can run smoothly into each other,\n  without an edge between them.\n- Modeling: Wing Parts lists what a wing is cut from, and saves the\n  parts as DXF and STEP files.\n- Modeling: Wing Parts can lay the flat parts of a wing out on sheets.\n- Modeling: Wing Paramet",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "OpeningDesign/bonsaiPR@v0.9.0-alpha2612300043",
   "repo": "OpeningDesign/bonsaiPR",
   "name": "bonsaiPR Frankenstein",
