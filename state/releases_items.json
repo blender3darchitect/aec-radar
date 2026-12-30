@@ -1,5 +1,26 @@
 [
  {
+  "id": "OpeningDesign/bonsaiPR@v0.9.0-alpha2612300043",
+  "repo": "OpeningDesign/bonsaiPR",
+  "name": "bonsaiPR Frankenstein",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "v0.9.0-alpha2612300043",
+  "title": "Frankenstein_BonsaiPR v0.9.0-alpha261230-98e4883 [rec]",
+  "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612300043",
+  "date": "2026-12-30T00:52:10Z",
+  "found_at": "2026-12-30T06:17:40Z",
+  "notes": "IfcOpenShell source commit (before PR merging): [`a08db32`](https://github.com/IfcOpenShell/IfcOpenShell/commit/a08db32be551d89b37b0e8522e84d12586d3f9b0)\nMerge order: recorded (the sequence recorded by the curation profile)\nBranch used to create this release: [Frankenstein_build-0.9.0-alpha2612300043](https://github.com/OpeningDesign/IfcOpenShell/tree/Frankenstein_build-0.9.0-alpha2612300043)\n\nThis is an automated build of BonsaiPR with the latest pull requests merged from the IfcOpenShell repository.\n\n_New here? The background, how to contribute, and how to make your own build are at the end of these notes._\n\n## 📋 Merge Order: Recorded\n\nPRs were merged in **recorded — the order this profile's curator merged in**. BonsaiPR produces **up to three releases per automation run** — ascending (lowest PR# first), descending (highest PR# first), and by-updated (most recently updated PR first) — to maximise the number of PRs that can be included. When two PRs conflict with each other (but not with the base branch), only one order can include both; the other is skipped and may appear in the companion **ascending, descending or by-updated** release. If a PR you need is listed under *“Skipped – Conflict with other PRs”* below, check the companion release for that PR.\n\n## 🧩 Install in Blender\n\nAdd this build's feed as a remote extension repository (Blender 4.2 or later), and Blender offers each new build as an update:\n\n```\nhttps://raw.githubusercontent.com/OpeningDesign/bonsaiPR/main/profiles/openingdesign/index.json\n```\n\n1. **Edit → Preferences → Get Extensions**. Allow online access if asked.\n2. Open the **Repositories** dropdown (top right), click **+**, then **Add Remote Repository**.\n3. Paste the URL, tick **Check for Updates on Startup**, and click **Create**.\n4. Search `bonsai` and **Install** BonsaiPR.\n5. In **Add-ons**, enable Bonsai or BonsaiPR, never both, then restart Blender.\n\n## 📦 Available Downloads\n\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-macos-arm64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-linux-x64.zip)\n- **macOS (Apple Silicon)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-macos-arm64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-macos-arm64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-windows-x64.zip)\n- **Linux (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-linux-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-linux-x64.zip)\n- **Windows (x64)**: [Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-windows-x64.zip](https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-windows-x64.zip)\n\n## 📊 Build Statistics\n- **Total PRs Processed**: 210\n- **Successfully Merged**: 210\n- **Skipped (draft PRs)**: 0\n- **Skipped (conflict with other PRs)**: 0\n- **Failed PRs**: 0\n- **Success Rate**: 100.0%\n\n### 🔁 Changes since last build _(merge order: recorded)_\n\n_No PR-level changes since the previous build._\n## 📄 Full per-PR breakdown\n\nThe complete per-PR tables — **0** failed, **0** skipped (conflict with other PRs), **0** skipped (draft), and **210** successfully merged — are in the full report: [`v0.9.0-alpha2612300043.md`](https://github.com/OpeningDesign/bonsaiPR/blob/main/automation/reports/archive/v0.9.0-alpha2",
+  "last_covered": "v0.9.0-alpha2611292117",
+  "behind": 7,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP",
+   "PRE"
+  ],
+  "covered": true
+ },
+ {
   "id": "MahdiGenius/mahdicad@ae3f16e",
   "repo": "MahdiGenius/mahdicad",
   "name": "MahdiCAD",
