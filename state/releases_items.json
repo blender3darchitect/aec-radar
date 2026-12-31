@@ -1,5 +1,64 @@
 [
  {
+  "id": "MahdiGenius/mahdicad@053b123",
+  "repo": "MahdiGenius/mahdicad",
+  "name": "MahdiCAD",
+  "kind": "app",
+  "status": "watch",
+  "tag": "053b123",
+  "title": "Match AutoCAD text defaults and previews: Polar/OTrack off, free cursor, MTEXT first-corner options ",
+  "url": "https://github.com/MahdiGenius/mahdicad/commit/053b123dc84d4aa9cb7aab1f7ebb2601ebbde272",
+  "date": "2026-12-31T11:58:41Z",
+  "found_at": "2026-12-31T14:31:35Z",
+  "notes": "Match AutoCAD text defaults and previews: Polar/OTrack off, free cursor, MTEXT first-corner options + abc, legible box at far zoom",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.86.1",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.86.1",
+  "title": "v1.86.1",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.86.1",
+  "date": "2026-12-31T13:34:26Z",
+  "found_at": "2026-12-31T14:31:35Z",
+  "notes": "### Added\n\n- The docs site has a page [What it's for](https://archlang.uk/use-cases): the five jobs one by one,\n  each with who has it, a picture, examples to open, the steps to do it, and its limit. For a business with\n  measured buildings there is a text to copy, for your room sizes, doors and windows, to send to your AI. The home page now\n  says who ArchLang is for and links there, and so does `llms.txt`.\n\n### Changed\n\n- In the playground, the buttons on the drawing say what they do: **Checks** is now **Check for problems**,\n  **Paths** is **Walking paths** and **Walk** is **Walk inside**. **Source** has the note \"plan text\". The\n  Checks tab and the Walk button in the 3D view keep their names. The line under\n  the drawing gives one floor area, measured inside the walls, on a phone too, and on a phone it\n  names the storey it is of. The area to wall centre lines is in the Facts tab: press Source, then Facts.\n  That line also calls a hall or another such space by its name on the drawing (\"Entry\"), and by its kind\n  only when it has no name.\n- The playground opens on the resizable one-bed flat (`examples/knob-flat.arch`) instead of Laneway House, so a first visit can change the plan by dragging a number, without opening Source. The product line sits beside the plan's name, on the first screen of a desktop and of a phone. The first-visit tip names one action on a control that is on screen, and on a screen too small for it the tip is not shown, including after the Knobs panel is opened.\n- The README and the docs home page now open with \"Floor plans your AI can write, and you can check.\",\n  followed by what ArchLang does in plain words. The descriptions of the `@chanmeng666/archlang` and\n  `@chanmeng666/archlang-mcp` packages, the VS Code README and `llms.txt` now carry that plain description\n  too, the MCP registry entry says the same in short, and the playground's product line is the new headline.\n- The prompt to copy for a coding agent (README, home page, `/start`, playground) now runs `@chanmeng666/archlang@latest`.\n  Without a version, `npx` can run an older copy already on the computer, such as a global install. The install\n  guide says how to get the newest one.\n- The docs home page opens on a small plan you can change: set the living room's width, or take a door\n  out, and the drawing, its text and ArchLang's message follow. Below it are five jobs ArchLang is for,\n  each with a picture, what you get, and a link to its examples, steps and limit.\n- On a phone, the three proofs, the projects by other people and the example plans on the docs home page are\n  each a row to swipe.\n- The README now shows five things ArchLang is for, each with a picture, examples and its limit, before\n  it asks you to install or paste anything, and there is less than half as much to read. The two programs for a\n  first extension moved from the README to `examples/write-an-extension.md`, which the package includes for\n  work offline. How to pin a version and check where it was built is now on the\n  [install page](https://archlang.uk/install#pin-a-version-and-check-where-it-was-built).\n- The docs site's [packages page](https://archlang.uk/extend) groups community projects by what they are\n  for, and each opens with what it makes. The page now also lists what outside contributors added to\n  ArchLang, with the pull request for each change.\n\n### Fixed\n\n- On the docs site, \"Plan source\" on the [3D page](https://archlang.uk/3d) and \"Raw source\" under a\n  gallery plan open the plan's text. A click showed the site's 404 page.\n- A second `expect` before the same element now gets an error that says an element takes only one\n  and names the warning already expected. It points to the second `expect`, as before.\n  The old message was `Expected a valid target for …`, which did not name the limit (#2608).\n",
+  "last_covered": "v1.74.1",
+  "behind": 15,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "chisomobanzi/Serpentine3D@v0.18.0",
+  "repo": "chisomobanzi/Serpentine3D",
+  "name": "Serpentine3D",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.18.0",
+  "title": "Serpentine3D 0.18.0 — Smarter Mesh Conversion, Improved Rendering & Portable Windows Builds",
+  "url": "https://github.com/chisomobanzi/Serpentine3D/releases/tag/v0.18.0",
+  "date": "2026-12-31T09:37:27Z",
+  "found_at": "2026-12-31T14:31:35Z",
+  "notes": "Serpentine3D 0.18.0 can turn a triangulated part back into an editable solid. It also adds soft contact shadows, fixes perspective navigation through open space, and introduces a portable Windows download.\n\n## What's new\n\n- **Recover editable solids from meshes.** `meshtobrep` recognises straight extrusions, round holes and slots, merges flat faces, and checks each result. Parts it cannot rebuild stay as meshes. Use `Method=Faceted` for one face per triangle. [#270](https://github.com/chisomobanzi/Serpentine3D/pull/270)\n- **Separate a mesh into parts.** `meshparts` keeps cavities and nearby fragments with the part they belong to. Use `splitdisjointmesh` to separate every disconnected piece. [#184](https://github.com/chisomobanzi/Serpentine3D/issues/184)\n- **See where surfaces meet.** Rendered mode adds ambient occlusion and soft contact shadows in the viewport and exported images, with broader reflections and softer outlines. [#268](https://github.com/chisomobanzi/Serpentine3D/pull/268)\n- **Navigate through open space.** The perspective wheel keeps moving between buildings and reverses along the same path. Zooming accounts for geometry under the pointer, and point markers remain visible over filled floors. [#277](https://github.com/chisomobanzi/Serpentine3D/issues/277) · [#278](https://github.com/chisomobanzi/Serpentine3D/pull/278)\n\n## Windows downloads\n\n- **[Installer (x86-64, 125 MB)](https://github.com/chisomobanzi/Serpentine3D/releases/download/v0.18.0/Serpentine3D-Setup-x86_64.exe)** — The Windows installer is **unsigned**. Windows may show an unknown publisher warning. You can verify the download against [SHA256SUMS.txt](https://github.com/chisomobanzi/Serpentine3D/releases/download/v0.18.0/SHA256SUMS.txt) before running it.\n- **[Portable ZIP (x86-64, 195 MB)](https://github.com/chisomobanzi/Serpentine3D/releases/download/v0.18.0/Serpentine3D-Portable-x86_64.zip)** — Extract the whole ZIP to a writable folder and run `serp3d.exe` for Vulkan or `launch-with-direct3d.cmd` for Direct3D 12. Preferences and recovery files still go in your user profile. This release fixes translucent triangles under Zink and preserves the chosen renderer across restarts. [#275](https://github.com/chisomobanzi/Serpentine3D/pull/275)\n- **Windows ARM64** — The source includes [build instructions](https://github.com/chisomobanzi/Serpentine3D/blob/v0.18.0/packaging/windows/arm64-portable.md) for a native portable ZIP and standalone EXE, plus a fix for a crash in `Patch`. These builds require custom native dependencies. The Windows installer and portable ZIP target x86-64. [#274](https://github.com/chisomobanzi/Serpentine3D/pull/274) · [#276](https://github.com/chisomobanzi/Serpentine3D/pull/276)\n\nThe `.serp` format is unchanged. Official builds still use Open CASCADE 7.9.3. The code also supports OCP 8 bindings ([#271](https://github.com/chisomobanzi/Serpentine3D/pull/271)). The [website and documentation](https://serpentine3d.com/) have moved, and existing GitHub Pages bookmarks redirect there ([#269](https://github.com/chisomobanzi/Serpentine3D/pull/269)).\n\nThanks to [@SlapBackers](https://github.com/SlapBackers) for the mesh and OCP work, [@dimitarsp](https://github.com/dimitarsp) for the Windows packages and fixes, and [@marlenadorotam](https://github.com/marlenadorotam) for the navigation report and test scenes.\n\n## Verification\n\n- [Linux x86-64](https://github.com/chisomobanzi/Serpentine3D/actions/runs/52922838478) — 7,123 passed, 50 skipped. The headless geometry and export checks passed.\n- [Linux ARM64](https://github.com/chisomobanzi/Serpentine3D/actions/runs/52922838413) — 7,123 passed, 50 skipped. The AppImage passed its self-test and package checks.\n- [Windows](https://github.com/chisomobanzi/Serpentine3D/actions/runs/52922842355) — 7,102 passed, 71 skipped. The portable ZIP and the installer upgrade from 0.17.1 passed their checks. The [Windows build](https://github.com/chisomobanzi/Serpentine3D/actions/runs/52922836783) failed at the ",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "Jitong-LI/CoilPath@v1.0.0",
   "repo": "Jitong-LI/CoilPath",
   "name": "CoilPath",
