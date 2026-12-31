@@ -1,5 +1,44 @@
 [
  {
+  "id": "Jitong-LI/CoilPath@v1.0.0",
+  "repo": "Jitong-LI/CoilPath",
+  "name": "CoilPath",
+  "kind": "gh-definition",
+  "status": "watch",
+  "tag": "v1.0.0",
+  "title": "CoilPath v1.0.0 · Continuous paths from surface to print",
+  "url": "https://github.com/Jitong-LI/CoilPath/releases/tag/v1.0.0",
+  "date": "2026-12-31T02:51:13Z",
+  "found_at": "2026-12-31T06:16:40Z",
+  "notes": "**软件仅在 macOS 的 Rhino 8.38 上验证。Windows Rhino 尚未验证。**  \n**Software tested only on macOS with Rhino 8.38. Windows remains unverified.**\n\n[下载 / Download CoilPath-v1.0.0.zip](https://github.com/Jitong-LI/CoilPath/releases/download/v1.0.0/CoilPath-v1.0.0.zip) · [中文说明](https://github.com/Jitong-LI/CoilPath/blob/v1.0.0/README.zh-CN.md) · [English guide](https://github.com/Jitong-LI/CoilPath/blob/v1.0.0/README.md)\n\n## 斜口花瓶 · A sloped rim in one stroke\n\n<a href=\"https://github.com/Jitong-LI/CoilPath/blob/v1.0.0/docs/H2S-vase.md\"><img src=\"https://raw.githubusercontent.com/Jitong-LI/CoilPath/v1.0.0/docs/prints/h2s-vase.png\" width=\"69%\" alt=\"Finished H2S vase\"> <img src=\"https://raw.githubusercontent.com/Jitong-LI/CoilPath/v1.0.0/docs/prints/h2s-rim.jpg\" width=\"28.8%\" alt=\"Detail of the rounded turns\"></a>\n\n作者用 Bambu Lab H2S 和 PLA Basic 完成了这只单壁花瓶。前 222 层闭合，到了斜口，51 次圆弧折返把 52 层开弧连成一笔。工单使用 0.4 mm 喷嘴、0.20 mm 层高和 0.60 mm 线宽。[查看实打照片与工单参数](https://github.com/Jitong-LI/CoilPath/blob/v1.0.0/docs/H2S-vase.md)\n\nThe author printed this vase on a Bambu Lab H2S with PLA Basic. After 222 closed sections, 51 rounded reversals connect 52 open arcs along the rim. The job used a 0.4 mm nozzle, 0.20 mm layers and a 0.60 mm line width. [Print record](https://github.com/Jitong-LI/CoilPath/blob/v1.0.0/docs/H2S-vase.md)\n\n## v1.0.0\n\n- 曲面和自定义曲线输入、接缝渐变、自适应层高、局部图像纹理。Plan surface or curve paths with adaptive pitch, a gradual seam transition and local image relief.\n- 离线路径分析、方案对比、材料标定试样与数据导出。Inspect and compare paths offline, generate calibration samples and export analysis data.\n- 导出后可选 H2S 或 A1 转写。附带独立 Bambu V2 插件。Convert a single path for H2S or A1 after export. The standalone Bambu V2 definition is also included.\n\n完整解压后打开 **Start.html**。GH 原始 XYZ 运动文件不能直接上机。转写后请核对设备及耗材。实机验证仅限本次 H2S 花瓶，A1 仅做过软件验证。\n\nExtract the full ZIP and open **Start.html**. Do not send raw GH motion files to a printer. Verify the converted job against your hardware and filament. Physical testing covers this H2S vase only. A1 has software checks only.\n\n欢迎扩展更多拓竹机型，也欢迎开发其他打印机的转写插件。Contributions for more Bambu Lab models and adapters for other printers are welcome. [Discussions](https://github.com/Jitong-LI/CoilPath/discussions) · [Noncommercial license](https://github.com/Jitong-LI/CoilPath/blob/v1.0.0/LICENSE)\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.86.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.86.0",
+  "title": "v1.86.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.86.0",
+  "date": "2026-12-31T01:31:28Z",
+  "found_at": "2026-12-31T06:16:40Z",
+  "notes": "### Added\n\n- Ask for clear space on one side of a piece with `clear left <mm>` or `clear right <mm>`, for example\n  a single bed with its other side against a wall. Left and right are the piece's own and turn with it, and\n  `mirror` swaps them. Write both to give each side its own depth and `allow`. `clear sides` already\n  asks for both, so `clear left` or `clear right` beside it is `E_FURN_CLEAR`. A short side is\n  `W_FURN_CLEAR_SIDES`, and on a turned piece the hint names the edge on the page. `describe()` reports\n  `clear.left` and `clear.right`, and Plan JSON has `clear_left`, `clear_right` and the same keys in `clear_allow`.\n\n### Fixed\n\n- `archlang suggest`, the MCP tool and the playground now try each door or window in your plan before\n  offering it. Every suggestion compiles and clears the warning it answers. Before, one could be\n  too tall for a low wall, name two walls at once, reuse an ID or open an entrance onto water.\n  Among similar places, those that add no new warning come first. With nothing to offer, also when\n  nothing is wrong, the command prints `No suitable opening was found.` instead of\n  `no topology suggestions`.\n- `suggest --json` also gives `insertAt` on a plan without storeys when its last `}` is inside a comment.\n  Insert the statement there. Without `insertAt`, the last `}` is still the right place.\n",
+  "last_covered": "v1.74.1",
+  "behind": 14,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "MahdiGenius/mahdicad@2ccaff8",
   "repo": "MahdiGenius/mahdicad",
   "name": "MahdiCAD",
