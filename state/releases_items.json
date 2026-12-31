@@ -1,5 +1,45 @@
 [
  {
+  "id": "cekuhnen/blender-nurbs@v0.21.1",
+  "repo": "cekuhnen/blender-nurbs",
+  "name": "NURBS Proto",
+  "kind": "blender-addon",
+  "status": "workshop",
+  "tag": "v0.21.1",
+  "title": "NURBS Proto 0.21.1",
+  "url": "https://github.com/cekuhnen/blender-nurbs/releases/tag/v0.21.1",
+  "date": "2026-12-31T21:49:10Z",
+  "found_at": "2026-12-31T23:37:17Z",
+  "notes": "NURBS Proto 0.21.1 for Blender 5.0 or newer (tested on Blender 5.2.1), built from `509bf41`.\n\n**Download the zip for your system:**\n\n| System | File |\n|---|---|\n| macOS, Apple Silicon (M1 or newer) | `nurbs_modeling-0.21.1-macos_arm64.zip` |\n| Windows, 64-bit (x64) | `nurbs_modeling-0.21.1-windows_x64.zip` |\n| Linux, 64-bit (x64) | `nurbs_modeling-0.21.1-linux_x64.zip` |\n| Any of the three (larger) | `nurbs_modeling-0.21.1.zip` |\n\n**Install:** in Blender, Edit > Preferences > Get Extensions, the menu at the top right > *Install from Disk...*, pick the zip. Or drag the zip into Blender's window. Intel Macs and Windows on ARM are not supported yet.\n\nBuilt from the same files that passed the headless test suite on all three systems; every zip passed Blender's extension validator.\n\n## What's new in 0.21.1\n\n### STEP import\n\n- Much faster on files with many parts: a boat of 513 bodies now imports in about 5 seconds instead of 37 (measured on one Mac).\n- New Mesh Detail option. Whole Model, the default, gives small parts of a large model a coarser display mesh. Each Part keeps the old density. The exact surfaces are the same either way.\n- Full detail comes back when a part is edited, or with Rebuild or Re-tessellate on selected parts.\n\n### Big assemblies\n\n- The 3D view rotates smoothly with hundreds of bodies, and no longer stands still for many seconds after an import.\n- The selection readout measures larger selections in the background. With more than 50 unmeasured bodies it waits for the new Measure button in Analyze > Selection.\n- With the readout switched off, nothing is measured automatically any more.\n\n### Thicken\n\n- Mirrored objects thicken to the side the preview shows. Offset of trimmed or joined sheets had the same fault and is fixed too. Models saved with earlier versions keep the side they were built on.\n- No more spikes at the corners of smooth sheets.\n- Where a smooth sheet bends tighter than the wall is thick, Thicken now says so, with the radius and where it is.\n",
+  "last_covered": "v0.17.0",
+  "behind": 6,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.79.0",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.79.0",
+  "title": "SolidCraft v0.79.0",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.79.0",
+  "date": "2026-12-31T15:26:39Z",
+  "found_at": "2026-12-31T23:37:17Z",
+  "notes": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/tangency-labs/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/tangency-labs/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.79.0 is listed below, and the\n[roadmap detail](https://github.com/tangency-labs/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations.\n\n**Highlights** (thank you to everyone named beside a change)\n- Changed: AI agents can read, write and delete files in every folder you can. This applies to AI apps connected to SolidCraft over MCP, and to agents installed on your computer that you use in the Assistant, such as Claude Code and Codex. Existing setups change when you update.\n  - The folders under Preferences > Assistant > Allowed folders no longer limit where an installed agent's SolidCraft tools open and save. There is no folder limit for an installed agent any more. With the default permission, **Make edits**, its file actions in SolidCraft run without a question. To be asked before an installed agent saves or opens a file with SolidCraft's tools, set its permission to **Ask first**. The agent's own tools follow the agent's own permissions. The list still applies to models used through an API, and to what Claude Code may read with its own tools.\n  - SolidCraft writes these files itself, so an agent's own sandbox doesn't limit them.\n  - To limit an AI app connected over MCP, start its server with `--allow-path DIR`. A server that already has it stays limited, unless it's also started with `--allow-any-path`. A server started with `--require-allow-path` and no `--allow-path` no longer starts.\n  - Models used through an API, and plugins, keep their folder limits. ([#45219](https://github.com/tangency-labs/solidcraft/pull/45219), [#45227](https://github.com/tangency-labs/solidcraft/pull/45227))\n- New:\n  - Sizes you can pull in the model: boxes, cylinders, spheres and the other base shapes ([#41203](https://github.com/tangency-labs/solidcraft/pull/41203), @maxwxyz), a hole's diameter, counterbore and countersink ([#41533](https://github.com/tangency-labs/solidcraft/pull/41533), @maxwxyz), Shell, Dome and Bounding Solid ([#41532](https://github.com/tangency-labs/solidcraft/pull/41532), @maxwxyz), and the total angle and spacing of a Circular Pattern or a Pattern on Path ([#41534](https://github.com/tangency-labs/solidcraft/pull/41534), @maxwxyz).\n  - Sweep: **Square to Faces** keeps the profile at a fixed angle to the curved faces its path lies on, for a lip or a screw flight on a drum ([#44058](https://github.com/tangency-labs/solidcraft/pull/44058), @maxwxyz).\n  - Section Analysis: **Cut with: Box** cuts a box around the parts you pick ([#41537](https://github.com/tangency-labs/solidcraft/pull/41537), @maxwxyz).\n  - Extrude, thin walls: **Close Ends** closes the start, the far end or both, so a thin extrude makes a tray or a hollow part ([#43958](https://github.com/tangency-labs/solidcraft/pull/43958), @theironchef).\n  - Chamfer: **Keep edges** stops a chamfer that is larger than its face at the face's far edge, as in Fillet ([#44264](https://github.com/tangency-labs/solidcraft/pull/44264), @theironchef).\n  - Boundary Surface: Curvature works on curves of both directions, on all four sides of a patch ([#44049](https://github.com/tangency-labs/solidcraft/pull/44049), @maxwxyz).\n  - Joints: **Reverse direction** turns a revolute joint the other way for the same value ([#43864](https://github.com/tangency-labs/solidcraft/pull/43864), @theironchef), and a **+90°** button turns the angle by a quarter ([#44110](https://github.com/tangency-labs/solidcraft/pull/44110), @Ehuntabi).\n  - ",
+  "last_covered": "v0.66.0",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "MahdiGenius/mahdicad@053b123",
   "repo": "MahdiGenius/mahdicad",
   "name": "MahdiCAD",
