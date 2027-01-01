@@ -1,5 +1,162 @@
 [
  {
+  "id": "MaciejPapke/arc@9f29172",
+  "repo": "MaciejPapke/arc",
+  "name": "Arc",
+  "kind": "app",
+  "status": "watch",
+  "tag": "9f29172",
+  "title": "Launch: public repo, live demo, update status",
+  "url": "https://github.com/MaciejPapke/arc/commit/9f291726fc8822416e2fc43324a3d2fd563d8723",
+  "date": "2027-01-01T18:03:38Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "Launch: public repo, live demo, update status",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "MahdiGenius/mahdicad@1e62970",
+  "repo": "MahdiGenius/mahdicad",
+  "name": "MahdiCAD",
+  "kind": "app",
+  "status": "watch",
+  "tag": "1e62970",
+  "title": "Full Amiri/Arimo fonts, HarfBuzz shaping, UAX#9 bidi and pixel-matched in-place text editor",
+  "url": "https://github.com/MahdiGenius/mahdicad/commit/1e6297014535fbb9ee7eda862d52aacaed9a77cf",
+  "date": "2027-01-01T12:27:21Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "Full Amiri/Arimo fonts, HarfBuzz shaping, UAX#9 bidi and pixel-matched in-place text editor",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.90.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.90.0",
+  "title": "v1.90.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.90.0",
+  "date": "2027-01-01T13:47:06Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "### Added\n\n- Draw a furniture footprint with `furniture <kind> polygon (x,y) …`. The outline is used for collision,\n  clearance and walking checks, appears in `describe()` and round-trips through Plan JSON. The 3D preview shows\n  a plain block and records the approximation (#2783, thanks to @bemky).\n  - After its points the form takes only `label` and `in <room>`, no `size`, `rotate` or `against`. An outline with\n    fewer than three corners, crossing edges or no area is `E_FURN_POLYGON`.\n  - Lint reads the outline for overlaps, walls, columns, door swings, doorways, exits, stairs, voids, windows,\n    `clear` zones, walking routes, the worktop beside a hob, the table a seat faces and the room a piece is in. A\n    piece drawn this way has no front, back or sides, so the checks that need one of its own leave it out. A\n    U-shaped worktop in front of a sink, basin or WC can still be reported by `W_FURN_CLEARANCE` when the middle\n    is clear. Where an outline was left out of a measure, `clearances` in `describe()` has `outlines_unread: true`.\n  - `transform --scale` scales the outline with the plan. `repair` does not move such a piece. Where lint flags one\n    for an overlap, a wall, a doorway, a door swing, a stair or the wrong room, `unresolved` names it.\n- `symbolSeating(category, { w, h })` in the library says where a symbol that draws its own seats puts\n  its top and each seat, measured from the centre of the piece: a `dining_table`, `meeting_table`,\n  `outdoor_table`, `workstation`, `reception_desk`, `bar_counter`, `vanity`, `piano` or `picnic_table`,\n  by any of its names. A piano has a bench only where its space is deep enough for one. It gives\n  nothing for other furniture. The 3D preview builds these pieces from it.\n  No drawing, fact or check changes.\n- The editor example `tools/editor-host` names a room that only gains or loses net area when its host did\n  not list it, for a room's width, a shared set, a door type and one door's width. The receipt in\n  `packages/web-component/examples/streamdown` names such rooms too. The example is not part of the npm\n  package.\n- In the repository only: [tools/quantity-review](https://github.com/ChanMeng666/archlang/blob/main/tools/quantity-review/README.md) also lists the walls\n  to check again when the plan did not change, by height, remodel status and category. A renamed or\n  split wall is offered as a candidate to confirm, never matched on its own.\n- A program that calls the library can set the clear depth `W_FURN_CLEARANCE` asks in front of a piece, by\n  category: `lint(source, { ruleset: { frontClearanceByCategoryMm: { wc: 533 } } })`. The figure may be deeper or\n  shallower than the catalogue's, and the hints follow it. It is measured to furniture, never to a wall or a\n  door, and under a deeper figure a piece that walls hide completely doesn't count. A shallower `clear front` in the plan still doesn't\n  silence the warning. Only a category with a clearance in the catalogue can be set; any other name, or a\n  figure that is not a number above 0, is `E_RULESET_VALUE`. Unset, nothing changes. `furnish` and\n  `finish` keep the catalogue's figures (#2773).\n- `lint(source, { ruleset })` reports `E_RULESET_VALUE` when `minRoomAreaByUseM2`, `minRoomShortSideByUseMm`,\n  `minPathClearWidthByUseMm` or `frontClearanceByCategoryMm` is not a plain object, such as a number, an\n  array, a `Map` or `null`. The three older tables used to ignore one or read an array's positions as uses.\n\n### Changed\n\n- The playground downloads less code before it first draws. What draws schedules, legends, notes and outdoor\n  areas, measures `keep` rules and checks suggested edits loads before the first drawing only for a plan that\n  needs it or comes from a link or a draft, and otherwise just after it. Every drawing and message is the same as\n  before. If a plan needs that code and it does not load, the page says so and does not draw the plan without it.\n  The next drawing asks for it again; some browsers, Sa",
+  "last_covered": "v1.74.1",
+  "behind": 19,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.89.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.89.0",
+  "title": "v1.89.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.89.0",
+  "date": "2027-01-01T09:42:20Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "### Added\n\n- Ask for the corner between a bed's foot and its side with `clear corners`, for example\n  `clear front 750 clear sides 750 clear corners`. It keeps free the rectangle where the front meets each side you\n  wrote, takes no depth of its own, and needs `clear front` and a side. A short corner is `W_FURN_CLEAR_SIDES`,\n  with the shortest move that clears it and the direction. `clear corners allow bench` lets that kind of piece stand there. `describe --json` reports each corner in\n  `furniture[].clear.corners`, and Plan JSON carries `clear_corners` and `clear_allow.corners`. Plans without it are unchanged.\n- Completion after a furniture `clear` offers the zones the statement has not written yet.\n- Measure from an opening already placed on the same segment with `at 400 from sky.start to jamb`\n  or `at 400 from sky.end to jamb`. The editor offers available jambs and follows their ids\n  for rename and go to definition.\n  Lint hints that suggest moving or resizing `sky` name the openings that go with it.\n  A position quoted by `W_OPENING_AT_JUNCTION`, `W_OPENING_OVERLAP`, `W_OPENING_PAST_WALL_END` or\n  `W_CONNECTOR_AMBIGUOUS`, a narrower width and the `W_DOORWAY_BLOCKED` fix are checked with them\n  where they land, in the same rooms.\n- The playground now loads its compiler in the background after you open it, even if nothing on the\n  page is moving. In Chromium browsers, that load could wait until something on the page was redrawn.\n  With data saving on, or on a 2g connection, it still loads only when you need it.\n- The editor example `tools/editor-host` says why each wall move failed (card AF107). `wall-move.mjs`\n  takes the positions to try and the host's own record. It tells apart rounding by the grid, an\n  opening that does not fit and an entrance that now opens into another room. A check that never ran reads\n  `not checked`, never a pass or a broken lock. Each fix the compiler suggests is applied to the\n  draft and listed with the requirement it gives up. The example is not part of the npm package.\n- An example for a person who receives drawings, run from a checkout of the repository\n  (`scripts/dxf-receiver`). `door-move.ts` measures a moved door's wall opening, leaf and swing arc\n  in the DXF files themselves and checks that all three moved by the ordered distance. It names the entity that\n  stayed behind and how far off it is, and answers `undetermined` when a file does not settle the question.\n  It changes no command and no drawing.\n- In the repository only: [tools/quantity-review](https://github.com/ChanMeng666/archlang/blob/main/tools/quantity-review/README.md) reads two traced\n  records that draw the same plan and shows which window follows the wall when the room grows.\n  Coordinates alone stay pending. So does a note with a mismatched scale, end or storey.\n- In the repository only: the [door width example](https://github.com/ChanMeng666/archlang/blob/main/tools/door-widths/README.md) lists each doorway with its\n  drawn width, its leaves, the deduction behind `estimatedClearWidth` and the narrowest figure on the\n  route to each room, a doorway or a stair flight. Supply a section of the real door to add the widths at the stop and at the\n  handle. Without one they read as unknown, with the reason (card AF106).\n- The editor example `tools/editor-host` can widen a room whose width is an expression (card AF105).\n  When `edit` answers `expression`, `parameter-edit.mjs` changes the one number the host allows, lists\n  everything that moved and checks the draft against the host's own record. It stops when the number\n  reaches anything the host did not list. The example is not part of the npm package.\n- The editor example `tools/editor-host` records what became of each tool call (card AF110).\n  `receipts.mjs` tells the next person or program which checks never ran, which are unknown because no\n  reply came back, and which passed or failed. A call cancelled before it was sent is never read as a\n  refused drawing. It keeps t",
+  "last_covered": "v1.74.1",
+  "behind": 18,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "mitcad/Mitcad@v0.100.0",
+  "repo": "mitcad/Mitcad",
+  "name": "MitCad",
+  "kind": "app",
+  "status": "active",
+  "tag": "v0.100.0",
+  "title": "MitCad 0.100.0: easier sketching and assemblies, steadier rounding, and new CAM tools",
+  "url": "https://github.com/mitcad/Mitcad/releases/tag/v0.100.0",
+  "date": "2027-01-01T11:52:18Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "Sketches can follow a body's silhouette and carry their own tolerances,\ncomponents can be copied from one design to another with their features,\nand drawings can list parameters and turn a PDF page into editable\nlines. There are also many repairs to rounding, shells and joining\nbodies. Large assemblies and slow graphics get attention too. Many of\nthe changes come from your reports: thank you for every one.\n\nSimulate is still experimental: its results can be wrong. Check them by\nhand or with another program before you rely on them for a real part.\n\nCAM is still experimental too: check every toolpath and its machine code\nwith care before it runs on a machine. Some milling toolpaths change when\nyou generate them again.\n\nOlder versions of MitCad cannot open designs that use some of the new\nfeatures.\n\nNew\n- Simulate: a Path in the results of a study shows the chosen result in\n  a chart along edges or sketch curves that meet end to end.\n- Simulate: charts of External Flow Results show the pressure around a\n  section.\n- Simulate: point at the results of a structural study to read the\n  stress, strain and displacement at the nearest node. (reported in\n  MitCad Cloud)\n- Simulate: Averaging in Results switches between averaged and\n  unaveraged stress and strain. (reported in MitCad Cloud)\n- Simulate: the new Fan tab estimates the pressure, shaft power and\n  efficiency of a modeled fan over its flow.\n- Simulate: a Wind Turbine study tells how much power a rotor takes from\n  the wind, its best rotation speed and whether it starts by itself.\n- Simulate: Aircraft Load in the Loads menu puts the air's loads from an\n  Aircraft study on a wing, a tailplane or a fin in a strength study.\n- Simulate: the Static tab can change design parameters, and solve a\n  range of angles, speeds and sizes in one table.\n- Simulate: in a nonlinear study, Contact can make a body touch itself,\n  also in a study of one body. (#2114)\n- Simulate: Show Results and Hide Results, Mesh Edges, and Supports and\n  Loads are commands of their own, without the panel. (#2162)\n- CAM: the new operation Texture scoops an area into many short strokes,\n  as if carved by hand, with a ball end mill or a V-bit. (#2036)\n- CAM: Sanity Check on a setup shows one report of what to look at\n  before you post the program, such as toolpaths that are not up to date\n  and plunges into solid stock. (reported in MitCad Cloud)\n- CAM: Sanity Check can compare a saved program with the setup after\n  posting. (reported in MitCad Cloud)\n- CAM: Post Process… can write one program per tool from a milling\n  setup, numbered in the order to run them. (reported in MitCad Cloud)\n- CAM: one more post processor for mills and routers, with drilling\n  cycles and tapping. (#1976)\n- CAM: one more desktop router is among the built-in machines. (reported\n  in MitCad Cloud)\n- CAM: the stock of a mill setup can be a round bar, lying or upright.\n  (#2061)\n- CAM: Pocket and Contour can slow down in slots and tight corners.\n  (#2030)\n- CAM: Simulate can color the toolpath by feed. (#2030)\n- CAM: a mill or router can have its own highest feed and acceleration\n  for the Z axis, and calculated feeds stay within them. (reported in\n  MitCad Cloud)\n- CAM: Raster, Waterline, Round Finishing and 3D Roughing can cut with a\n  tapered mill that has a ball tip.\n- CAM: Trace can fade open lines in and out, for flutes and tapered\n  engraving. (#2143)\n- CAM: Inlay cuts a pocket and the matching mirrored piece from the same\n  outlines, with a V-bit or a flat end mill. (#2017)\n- CAM: Texture can follow a curved surface or run along picked curves,\n  and the same Seed gives the same pattern again. (#2036)\n- CAM: Slope Finishing has Contact Only, which leaves out passes with\n  nothing to cut. It is on for new operations.\n- Sketch: Project can take a whole body and give its silhouette, and a\n  linked one follows the body. (#2195)\n- Sketch: Shift + right-click while you draw opens the Object snap menu,\n  to turn single snaps on or off or to ch",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "datadrivenconstruction/OpenConstructionDesign@v2.1.5",
+  "repo": "datadrivenconstruction/OpenConstructionDesign",
+  "name": "OpenConstructionDesign",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.1.5",
+  "title": "OpenConstructionDesign v2.1.5",
+  "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/tag/v2.1.5",
+  "date": "2027-01-01T16:59:23Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "OpenConstructionDesign v2.1.5.\n\n## Which file to download\n| Your computer | File |\n|---|---|\n| **Windows 10 or 11**: the installer (start here) | `OpenConstructionDesign-2.1.5-windows-x64-setup.exe` |\n| Windows 10 or 11, without installation: unzip, then run `ddc-app.exe` | `OpenConstructionDesign-v2.1.5-windows-x64.zip` |\n| **Mac with an Apple chip** (M1, M2, M3 or later), beta | `OpenConstructionDesign-v2.1.5-macos-arm64-beta.dmg` |\n| **Mac with an Intel processor**, beta | `OpenConstructionDesign-v2.1.5-macos-x64-beta.dmg` |\n| **Linux**, ordinary PC (x64): unpack, then run `./ddc-app` | `OpenConstructionDesign-v2.1.5-linux-x64.tar.gz` |\n| Linux on an ARM64 (aarch64) computer, beta | `OpenConstructionDesign-v2.1.5-linux-arm64-beta.tar.gz` |\n| Mac with an Apple chip, plain archive instead of the `.dmg` | `OpenConstructionDesign-v2.1.5-macos-arm64-beta.tar.gz` |\n| Mac with Intel, plain archive instead of the `.dmg` | `OpenConstructionDesign-v2.1.5-macos-x64-beta.tar.gz` |\n\nTo see which Mac you have: Apple menu > About This Mac. \"Chip: Apple M...\" is an Apple chip, \"Processor: ... Intel\" is Intel.\nThe web page [openconstructiondesign.com/download.html](https://openconstructiondesign.com/download.html) offers the same files.\n\n## What you will see at the first start\nThe program is not code-signed yet, so Windows and macOS warn at the first start. Get the file only from this page or the website.\n- **Windows:** the browser may ask whether to keep the download; keep it. Starting the file shows \"Windows protected your PC\" with an unknown publisher: choose **More info**, then **Run anyway**. This allows this one file; leave the protection of your computer switched on. If there is no **Run anyway** button (a work computer, or Smart App Control), Windows will not start unsigned programs there: use the [web editor](https://openconstructiondesign.com/demo/) instead. To update, close the program first, and any AI client that runs `ddc`.\n- **Mac:** the beta is ad-hoc signed, not notarized. The release build checks the signature and starts the command-line tool on a Mac build machine; it does not open the window. Drag the app to Applications and open it. If it is blocked, choose **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/OpenConstructionDesign.app`.\n- **Linux:** needs glibc 2.35 or newer (Ubuntu 22.04, Debian 12 or later), an X11 or Wayland desktop and a graphics driver with Vulkan or OpenGL. If the window stays empty on Ubuntu: `sudo apt install mesa-vulkan-drivers`.\n- **Linux AppImage:** where the files below include one ending in `.AppImage`, it is the Linux program in one file: `chmod +x` it, then start it. If it says that FUSE is missing, start it with `--appimage-extract-and-run`. The source of the libraries in its starter is the file ending in `-appimage-runtime-sources.tar.gz`.\n- **Linux ARM64:** the beta is built by CI and was not tested on real ARM hardware yet. Please tell us how it runs on your device.\n\nNo account is needed. To check a download, compare its SHA-256 (shown beside each file below, and listed in `SHA256SUMS.txt`).\n\n## What is new\n### What changes in existing projects\n\nOpening a project does not rewrite it, but figures, drawings and results listed here can differ from 2.1.4.\n\n- A schedule filtered, grouped or sorted by a column that is not shown now keeps that filter, grouping and order on sheets, in the project schedules window and in its XLSX file, so totals on sheets can differ from earlier prints.\n- Schedules, estimates and area reports leave out design options that are not chosen; category totals do the same and also give roof, ceiling and stair figures.\n- A parapet under a stair head steps down. A roof lining stops at the wall cores inside it. A thin covering no longer counts as the structure of a roof.\n- Torsion of tubes and rectangular sections in the frame and bridge checks is calculated anew: thick walls are no longer rated too strong. Result",
+  "last_covered": "v1.4.1",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "laurent512/opencalque@v2.32.0",
+  "repo": "laurent512/opencalque",
+  "name": "OpenCalque",
+  "kind": "app",
+  "status": "active",
+  "tag": "v2.32.0",
+  "title": "OpenCalque 2.32.0",
+  "url": "https://github.com/laurent512/opencalque/releases/tag/v2.32.0",
+  "date": "2027-01-01T16:48:27Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "### New\n- A Mirror tool (N, with Rotate, Move and Copy): click two points of an axis, and a mirrored copy goes on the other side, the original kept; with Alt, the selection itself is mirrored.\n- Sheets can be dragged into the order they print in, at the Sheets step of a PDF export; the order is kept with the drawing.\n- Circuits: a Circuits panel (View › Panels) lists the circuits C1, C2… under their residual current devices, with use, breaker, cable, the points on each out of what NF C 15-100 allows, its power and a warning in amber (too many points, a cable too small for its breaker, an appliance that needs a circuit of its own, an RCD of the wrong type, more than 8 circuits under one); a click selects its objects.\n- Every electrical object and appliance has a Circuit in Properties, for several at once, with New circuit, and Circuit on plan writes \"C3\" beside its symbol; while the Circuits panel is open the plan is coloured by circuit, and what is on no circuit is marked.\n- Two new tables to put on a sheet: the circuits with the power balance, and the single-line diagram of the consumer unit; the electrician's trade sheet has both, and the electrician expert can put objects on circuits.\n- Fifteen objects for offices in the object library: a reception counter, a waiting bench, an L-shaped desk, a window counter and a high table with stools, a table with benches, a meeting booth, a phone booth, a filing cabinet, a cabinet, lockers, a copier, a water cooler, a whiteboard and a projection screen, each drawn on the plan, in elevations and in 3D (#84).\n- Shift held while dragging what is selected moves it level or upright only, whichever way the pointer has gone further, pressed before the drag or during it. A click with Shift on something selected still takes it out of the selection, now when the button is let go.\n- A table of areas added and taken away, for a permit: each closed shape or room marked under Area in Properties (Add it, Take it away) is listed by its name, with how it is worked out (5.80 × 0.75) and its area, and the total is what is left (Object library › Tables of quantities, #88).\n- The Door tool shows the ways a door can open as pictures in the bar above the tools: the one chosen is kept from either side of a wall, and for the next doors, until another tool is taken. By the pointer, the first choice, opens it to the side of the wall the pointer is on, as before.\n- A Stair button under the arrow of Door in the toolbar, beside Window and Roof: its shape (straight, L-shaped, U-shaped, spiral) is chosen in the bar above the tools, with its width (a spiral's radius), the way it turns and whether it goes up or down, kept for the next one.\n\n### Improved\n- The Trim tool cuts rectangles and polygons too, leaving them open; clicked where nothing crosses them, they lose the side clicked, as does a polyline nothing crosses.\n- A DXF export lists the drawing's layers to tick, hidden ones too; furniture and components are written as blocks, one for each model, inserted wherever they are placed.\n- The drawing check looks at stairs too: a stair whose flight goes through a wall, or that overlaps another stair or a floor opening on its plan (unless they are the same stairwell), is listed in the Problems panel (File › Check the drawing) and told to the Assistant after its edits (#153).\n\n### Fixed\n- A command typed as soon as the command palette (Ctrl+K) opens is the one run: the palette sometimes cleared what was just typed, and Enter then ran another command.\n- Stopping the Assistant in the desktop app says Stopped, no longer that the service could not be reached (Ollama and other services).\n- The Assistant still sees a picture attached earlier in a conversation after the model or the thinking effort is changed, the conversation reopened or the app started again.\n- When a model spends its whole answer thinking and writes nothing, the Assistant says so and suggests a lower thinking effort, instead of ending as if it had finished; a ",
+  "last_covered": "v2.2.0",
+  "behind": null,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "tangency-labs/solidcraft@v0.80.0",
+  "repo": "tangency-labs/solidcraft",
+  "name": "SolidCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v0.80.0",
+  "title": "SolidCraft v0.80.0",
+  "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.80.0",
+  "date": "2027-01-01T19:53:05Z",
+  "found_at": "2027-01-01T19:53:22Z",
+  "notes": "SolidCraft is open-source parametric 3D CAD in Rust: sketch, constrain, extrude, and change a\nparameter to watch the timeline rebuild. [Documentation](https://docs.solidcraft.io/)\n· [try it in the browser](https://solidcraft.io/app) ·\n[contributing](https://github.com/tangency-labs/solidcraft/blob/main/CONTRIBUTING.md) ·\n[issues](https://github.com/tangency-labs/solidcraft/issues). AI agents can model with it over MCP:\n`solidcraft-cli mcp` ([how](https://docs.solidcraft.io/guide/mcp.html)).\n\n**What's new** in SolidCraft 0.80.0 is listed below, and the\n[roadmap detail](https://github.com/tangency-labs/solidcraft/blob/main/docs/roadmap-detail.md#known-limitations) lists\nthe known limitations.\n\n**Highlights** (thank you to everyone named beside a change)\n- New:\n  - Welds: many more joints can be welded. Fillet welds build on tubes, rods and domes and run on past a notch, hole or slot ([#43087](https://github.com/tangency-labs/solidcraft/pull/43087), @AlexanderMech). Folded box corners are filled whole, and surface bodies can be welded ([#43088](https://github.com/tangency-labs/solidcraft/pull/43088)). Edge, butt, groove, flare, plug and slot welds build on unequal plates, pipes and stacks of sheets ([#43095](https://github.com/tangency-labs/solidcraft/pull/43095)). Stud, tack, spot and seam welds go on curved and stacked sheets, and a groove's depth can change along the joint ([#43096](https://github.com/tangency-labs/solidcraft/pull/43096)).\n  - Weld symbols: JIS Z 3021, GB/T 324 and GOST 2.312 beside ISO 2553 and AWS A2.4. The symbol, the status and the weld list say what is built ([#43097](https://github.com/tangency-labs/solidcraft/pull/43097)). **Edit Welds** changes several welds at once, and From and To can be a face, a corner or a plane you pick ([#43098](https://github.com/tangency-labs/solidcraft/pull/43098)).\n  - **Weld Check**, in the Inspect tab, colours each bead by its grade and lists what it found. **Weld-on Parts** places studs, weld nuts and pins together with their weld. You can enter your own welding procedures and test results, and welds are in the Bill of Materials ([#43099](https://github.com/tangency-labs/solidcraft/pull/43099)).\n  - Sketch Fillet: **Continuity** can be Curvature (G2), a smoother round than an arc ([#44412](https://github.com/tangency-labs/solidcraft/pull/44412), @dymokomi). Sketch Offset: **Ends** closes an open offset with lines or arcs ([#43821](https://github.com/tangency-labs/solidcraft/pull/43821), @theironchef). **Mirror while drawing**, in the Sketch Palette under More, repeats each new curve across a line; it is off unless you turn it on ([#44435](https://github.com/tangency-labs/solidcraft/pull/44435), @theironchef).\n  - Sketch Text: drag out a box, and the text breaks its lines to fit it ([#44386](https://github.com/tangency-labs/solidcraft/pull/44386), @theironchef). **Rebuild Spline** makes a spline with many points into one with fewer, within a tolerance you set ([#34994](https://github.com/tangency-labs/solidcraft/pull/34994), @thocsmith).\n  - Shortcuts: two keys one after the other, such as N then C, for any command ([#43944](https://github.com/tangency-labs/solidcraft/pull/43944), @theironchef). The 3D mouse has its own Orbit style, so it can turn freely while the mouse stays on Turntable ([#45182](https://github.com/tangency-labs/solidcraft/pull/45182), @clawntl). The view navigator's right-click menu sets its size ([#41602](https://github.com/tangency-labs/solidcraft/pull/41602), @ElPaule).\n  - Selecting: **Select Tangent Faces** and **Select Region**, in a face's right-click menu, take a whole run of faces, such as the walls of a pocket ([#39595](https://github.com/tangency-labs/solidcraft/pull/39595), @KG-droid). **Select All Instances** takes every placement of a component, nested ones too ([#43655](https://github.com/tangency-labs/solidcraft/pull/43655), @theironchef).\n  - Planes: Tangent Plane can touch two cylinders ([#44373](https://github.com/tangency-labs/solidc",
+  "last_covered": "v0.66.0",
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "ChanMeng666/archlang@v1.88.0",
   "repo": "ChanMeng666/archlang",
   "name": "ArchLang",
