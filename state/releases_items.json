@@ -1,5 +1,43 @@
 [
  {
+  "id": "ChanMeng666/archlang@v1.88.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.88.0",
+  "title": "v1.88.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.88.0",
+  "date": "2027-01-01T05:19:49Z",
+  "found_at": "2027-01-01T06:51:17Z",
+  "notes": "### Changed\n\n- When two straight `face` walls meet flush at a change of thickness, the step now falls at the\n  written point (#2613). For a 720 mm wall followed by a 450 mm wall at 5 m, the thick part\n  ends at 5 m, even with a return or partition just beyond the step. If another wall crosses or\n  ends exactly at that point, the thick part can still run past it, as in 1.87.0. `W_WALL_FACE_OVERRUN`\n  now suggests endpoint coordinates and identifies coordinates local to a placed component.\n- **Behaviour change.** If you moved **both** measured endpoints back to 4640 mm to put the\n  720-to-450 mm step at 5000 mm in 1.87.0, the step now falls at 4640 mm. The wall area\n  changes with it. Set the shared point to the position you measured, here 5000 mm. Moving\n  only the thick wall's end back by half its thickness still gives the previous result.\n  If a partition ended on the part of the thick wall that used to extend past the step,\n  it may now leave a gap that joins two rooms inferred from the surrounding walls, so\n  extend the partition to meet the thinner wall.\n- **Behaviour change for doors, windows and cased openings placed by room.** If a wall stops at\n  an `open between` boundary and only a wall marked `status demolish` continues past it, a plan with\n  a jamb too close to that end used to compile and now fails with `E_OPENING_NIB`. Use the position\n  given in the hint. If none fits, make the opening narrower or move it to another wall.\n- After `allow` in a furniture clearance, the editor suggests furniture kinds and omits families\n  already allowed in that zone. Choosing a kind just before `within` keeps the limit.\n  The Plan JSON schema describes custom kinds, gives examples and names the words the compiler rejects.\n  `W_FURN_CLEAR_FRONT` and `W_FURN_CLEAR_SIDES` now report a shortfall that matches the displayed\n  distances and round the suggested move up to a whole number of grid steps.\n- `import --from openplan3d` now names the input and exits 2 without writing if the JSON contains\n  invalid UTF-8. Previously it could silently replace invalid bytes in a name. A single leading\n  UTF-8 byte order mark is now accepted.\n- `fix --refactor` with `--unsafe` or `--force` now reports the same usage error (exit 3) with\n  and without `--dry-run`, even on a file with invalid UTF-8. A malformed `--refactor` now exits 3\n  before checking the input, which previously gave exit 4 for a stale `--expected-hash`, exit 1\n  for a missing file or exit 2 for invalid UTF-8 on a write.\n- `transform --scale` now includes top-level functions and `let` declarations inside top-level\n  `zone` blocks in all its lists: scaled, left as written, following the scale and unread.\n  The scaled source stays the same.\n- Embedded drawings load less JavaScript up front. The player downloads support for dormers and measurements\n  to door or window jambs when a plan needs it.\n- A search result or a shared link for archlang.uk or the playground now says what ArchLang does for you, in the\n  same sentence as the home page. The VS Code extension's line in the stores opens with the home page's heading.\n- In the repository only: code PRs from this repository's `integration/` branches now run the full\n  platform matrix. When that run proves the merged tree, `main` skips the duplicate work.\n- In the repository only: tests compare a surveyed ground floor and its doors with hand-written centreline\n  plans. Separate window controls check both ends of the top wall. The tests also check floor and wall\n  outlines and opening cuts in the 3D preview.\n- In the repository only: when the release workflow succeeds but an extension store fails,\n  `release:ship` still checks each channel, publishes to ClawHub if approved and fetches the OpenAI ZIP.\n  It reports the failure and, while approval stands, shows how to retry the failed jobs and resume.\n- In the repository only: the net area, repair, lint hint and finish tests reuse repeated\n  calculations while keeping the same examples and ass",
+  "last_covered": "v1.74.1",
+  "behind": 17,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.87.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.87.0",
+  "title": "v1.87.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.87.0",
+  "date": "2026-12-31T23:55:27Z",
+  "found_at": "2027-01-01T06:51:17Z",
+  "notes": "### Added\n\n- An element can carry up to four `expect` prefixes, one for each warning you mean to keep. The front door of\n  an old house may stand close to a wall junction and also open across another doorway:\n  write an `expect` line with its own reason for each, and `--strict` passes. Each one is checked on\n  its own, so one that no longer applies is reported alone. The same code twice, or a fifth prefix, is an\n  error that points to it. `archlang lint` now suggests a further `expect` line for an element that already has\n  one. In `ast --json` the first stays in `expectation`, and the others are in the new `moreExpectations` (#2608).\n- A program that calls the library can leave out lint checks it doesn't use:\n  `lint(source, { skip: [\"W_ROOM_MISSING_DEFINING\"] })`. A rule is not run when all the codes it reports are left\n  out, which saves the time it takes. If only some are, it still runs and those findings are dropped. Every other\n  finding stays, though a hint or a fix may differ where it took account of a change a skipped rule offers, or of\n  a limit the rules share. `lintWithCoverage()` names the codes left out under `caller-skipped`, and an `expect`\n  for one of them is not judged. If a name is not the code of a lint rule, you get `E_UNKNOWN_LINT_CODE` and no\n  rule runs. The CLI and the MCP server don't take `skip` (#2771).\n\n### Changed\n\n- The moving picture at the top of the README now tells one short story: a text file becomes a floor plan, one\n  number changes, and ArchLang points out a bedroom with no door until the line is added. It then shows electrical\n  and plumbing sheets from a community package, and the 3D preview.\n- In the playground, the panel of sliders is called **Change a number** (it was \"Knobs\"), and each slider has one\n  box that both shows its value and takes a typed one. Before, the value was shown twice. The two examples made for\n  it say \"(adjustable)\" in their names. The line under the drawing also says why a hall, an entry, a storage or\n  utility space or a garage is not among the rooms: \"Entry is a hall, so it is not counted as a room\". On a phone,\n  tap the line to read it.\n- In the 3D preview, a `hob` or a `cooktop` no longer has an oven under it: it stands on a base cabinet with doors.\n  A `stove` keeps its oven (`@chanmeng666/archlang-3d` 0.21.0, #2781).\n- The playground and the embedded player no longer carry a small script that stands in for the browser's\n  `modulepreload` feature. Only a browser without its own (Safari before 17, Firefox before 115) used it, to fetch files a little early, and it loads the same files\n  without it. The player is about 220 bytes smaller, gzipped.\n",
+  "last_covered": "v1.74.1",
+  "behind": 16,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
   "id": "cekuhnen/blender-nurbs@v0.21.1",
   "repo": "cekuhnen/blender-nurbs",
   "name": "NURBS Proto",
