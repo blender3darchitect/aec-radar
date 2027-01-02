@@ -1,5 +1,45 @@
 [
  {
+  "id": "maercioviana/ArchBIM@archbim-0.45.0",
+  "repo": "maercioviana/ArchBIM",
+  "name": "ArchBIM",
+  "kind": "app",
+  "status": "watch",
+  "tag": "archbim-0.45.0",
+  "title": "ArchBIM 0.45.0",
+  "url": "https://github.com/maercioviana/ArchBIM/releases/tag/archbim-0.45.0",
+  "date": "2027-01-01T22:56:55Z",
+  "found_at": "2027-01-02T06:06:15Z",
+  "notes": "Tutorial ilustrado de cada comando, arrastar e soltar e novos formatos de importação. Reúne tudo o que mudou desde a 0.43.0.\n\n## Baixar\n\n- `ArchBIM-0.45.0-instalador.exe` (234 MB): instala o programa por cima da versão anterior. Não é preciso ter Python.\n- `Manual_ArchBIM.pdf`: manual ilustrado, atualizado até a 0.45.0.\n\nO instalador não tem assinatura digital, e o Windows pode mostrar um aviso. Para conferir o arquivo, rode no PowerShell `Get-FileHash .\\ArchBIM-0.45.0-instalador.exe` e compare com este SHA-256:\n\n```\n1564516c3d34b0aab4936200e63386691b03dc5bf7a7262c7cef5fe811805d83\n```\n\n## Novidades\n\n- **Tutorial de cada comando:** uma janela flutuante com desenhos mostra o passo a passo e avança conforme você usa a ferramenta. Clique em «Ver tutorial» ao usar o comando, ou com o botão direito no botão. Para desligar o aviso, escolha «Não oferecer mais».\n- **Arrastar e soltar:** arquivos do Windows na janela e itens da biblioteca no desenho.\n- **Objetos e bibliotecas do ArchiCAD** (.gsm e .lcf).\n- **Famílias do Revit** (.rfa), lidas pelo Revit 2026 ou mais novo instalado no computador.\n- **Rhino** (.3dm) e modelos do **Google Earth** (.kmz).\n- **Paredes em construção** aparecem em raio X até o fim do comando.\n\n## Antes de usar em projeto real\n\nO programa está em desenvolvimento. Paredes trapezoidais, por contorno e de perfil complexo ainda não aceitam portas e janelas. Resistência térmica, transmitância e massa são cálculos preliminares, com valores de referência. O IFC e os quantitativos de paredes compostas ainda não foram conferidos. Os objetos do ArchiCAD e as famílias do Revit entram com medidas fixas. Os formatos .3dm e .kmz foram testados só com arquivos gerados para o teste. Veja os outros [limites conhecidos](https://github.com/maercioviana/ArchBIM#limites-conhecidos).\n\n## Licença e código-fonte\n\nO ArchBIM é uma versão modificada do [IngeTrazo](https://github.com/ingelibre/ingetrazo) 0.6.6, © 2026 Marco Sumari Tellez e colaboradores. Licença GPL-3.0-or-later, sem qualquer garantia.\n\nO código-fonte do ArchBIM está neste repositório e também vai junto na instalação (`codigo-fonte.zip`). As fontes das bibliotecas incluídas:\n\n- LibreDWG 0.15 (GPL-3.0-or-later): https://github.com/LibreDWG/libredwg/releases/tag/0.15\n- Qt 6.11.3 (LGPL-3.0): https://download.qt.io/official_releases/qt/6.11/6.11.3/\n- PySide6 6.11.3 (LGPL-3.0): https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.3-src/\n- IfcOpenShell (LGPL-3.0-or-later): https://github.com/IfcOpenShell/IfcOpenShell\n\nAs licenças das demais bibliotecas ficam na pasta `licencas` da instalação.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "anisiogoulart72/arkitetus@v1.3",
+  "repo": "anisiogoulart72/arkitetus",
+  "name": "arkitetus",
+  "kind": "app",
+  "status": "watch",
+  "tag": "v1.3",
+  "title": "ARKITETUS 1.3",
+  "url": "https://github.com/anisiogoulart72/arkitetus/releases/tag/v1.3",
+  "date": "2027-01-02T02:55:36Z",
+  "found_at": "2027-01-02T06:06:15Z",
+  "notes": "## ARKITETUS 1.3\n\nNovidades:\n\n- **Função Estrutural** (*Definições ▸ Classificação e Propriedades*), como no Archicad: Automática, Elemento Estrutural ou Elemento Não-Estrutural. A Automática já deixa o contrapiso e a sanca fora do cálculo, e a parede de vedação e o telhado entram só como peso. Há também o peso da cobertura pela NBR 6120.\n- **Conferir pela cor**: a Sobreposição Gráfica \"Função Estrutural (conferir pela cor)\" pinta de vermelho o que sustenta, de azul o que só pesa e de cinza o que fica fora, na planta e no 3D.\n- **Para VigaWeb Pro** (*Arquivo ▸ Exportar ▸ Para VigaWeb Pro…*): o projeto vai para o cálculo estrutural no VigaWeb Pro. Antes de salvar, a conferência mostra vigas soltas, paredes sem viga embaixo, pilares sem fundação e o resto, com o botão que seleciona cada elemento.\n- **IFC para o cálculo**: a opção \"Só a estrutura e as cargas\". Cada elemento sai com o LoadBearing pela Função Estrutural e com o nome da peça (P1, V1, VB1, L1), e a laje leva o sistema dela.\n- **Manual**: o capítulo \"Preparar o projeto para o cálculo estrutural\".\n\nCorreções:\n\n- No IFC, a viga mais larga que comprida não sai mais girada.\n\n## ARKITETUS 1.2\n\nNovidades:\n\n- **Editor de tramas vetoriais** (*Opções ▸ Atributos do Elemento ▸ Tramas…*): crie as suas tramas desenhando a unidade na grade ou colando um desenho da planta, e mude as de fábrica (tamanho, rotação, Repor de Fábrica).\n- **Ordem de Visualização** (*Edição ▸ Ordem de Visualização*), como no Archicad: Passar para a Frente, Passar um para a Frente, Passar um para Trás, Passar para Trás e Ordem por Padrão, para linhas, objetos, tramas, zonas, imagens, cotas e textos.\n- **Fonte dos textos** (*Opções ▸ Fonte dos textos…*): qualquer fonte instalada no computador, para o projeto inteiro ou para cada texto, zona, rótulo e estilo de cota; na prancha, a fonte do nome e a da escala de cada vista (*Título da vista*).\n- **Marcador da cota**: tique, bolinha cheia ou vazada, seta cheia ou aberta, com o tamanho de cada um.\n- **Insumos e Preços**: o custo da obra pelos quantitativos (traços de argamassa e concreto por fck, cimento, cal, areia, brita, aço, tijolos, perdas); o que falta preço aparece em amarelo nas Definições, na janela e no painel; a aba Insumos no Excel.\n- **Escada de três lances**, com as voltas de 90° e 180° e o giro em esquadro.\n- **Mais rápido**: abrir e trocar pranchas com muitas vistas, arrastar e dar zoom nos cortes, a vista 3D na prancha feita em segundo plano.\n- **Fundo da área de desenho escuro**: as linhas escuras dos elementos aparecem claras na tela (a prancha e o PDF não mudam).\n- **Peitoril e soleira opcionais** nos quantitativos e no orçamento.\n\nCorreções:\n\n- O nome e a escala das vistas na prancha sempre alinhados pela esquerda.\n- A imagem da capa do manual aparece inteira.\n- O corte ao longo de uma escada podia travar o programa.\n- A barra da junta armada não passa mais por dentro da verga de concreto; o rufo para nas portas, portões e janelas que chegam ao topo do muro; no 3D em Arame, as portas e janelas se selecionam.\n- A face do topo do muro não aparece mais dentro do vão da porta, do portão ou da janela mais alta que ele; o contorno do batente acima do muro aparece na fachada e no corte.\n\n## ARKITETUS 1.1.0\n\nNovidades:\n\n- **Do croqui à planta**: importe um croqui do AutoCAD ou do ZWCAD (DWG ou DXF) e o programa monta as paredes, portas, janelas, pisos, zonas com os nomes e o lote, pelas layers do desenho.\n- **DWG e DXF**: o zoom e os comandos 2D ficaram muito mais rápidos nos desenhos grandes; todo arquivo é verificado ao abrir (hachuras deformadas, objetos vazios ou perdidos); os blocos sem uso não pesam mais no projeto salvo.\n- **Brises e painéis**: verticais e horizontais, com modelos prontos, perfil, espaçamento e cor; esticam, curvam e ganham pontos como as paredes.\n- **Janela de Canto**: duas janelas que se encontram no canto das paredes, criadas com um clique.\n- **Paredes compostas**: o acabamento fecha a ponta da parede, na planta e nos qua",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
   "id": "MaciejPapke/arc@9f29172",
   "repo": "MaciejPapke/arc",
   "name": "Arc",
