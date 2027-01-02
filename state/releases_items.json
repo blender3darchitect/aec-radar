@@ -1,5 +1,104 @@
 [
  {
+  "id": "thoresenleo/flugwerk@90a10a3",
+  "repo": "thoresenleo/flugwerk",
+  "name": "Flugwerk",
+  "kind": "rhino-script",
+  "status": "watch",
+  "tag": "90a10a3",
+  "title": "Build(deps): Bump numpy from 2.5.5 to 2.6.0 (#4)",
+  "url": "https://github.com/thoresenleo/flugwerk/commit/90a10a30256bb258bd6063875684e42952148c93",
+  "date": "2027-01-02T10:10:07Z",
+  "found_at": "2027-01-02T13:41:21Z",
+  "notes": "Build(deps): Bump numpy from 2.5.5 to 2.6.0 (#4)\n\nBumps [numpy](https://github.com/numpy/numpy) from 2.5.5 to 2.6.0.\n- [Release notes](https://github.com/numpy/numpy/releases)\n- [Changelog](https://github.com/numpy/numpy/blob/main/doc/RELEASE_WALKTHROUGH.rst)\n- [Commits](https://github.com/numpy/numpy/compare/v2.5.5...v2.6.0)\n\n---\nupdated-dependencies:\n- dependency-name: numpy\n  dependency-version: 2.6.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH",
+   "COMMIT"
+  ],
+  "covered": false
+ },
+ {
+  "id": "maercioviana/ArchBIM@archbim-0.45.1",
+  "repo": "maercioviana/ArchBIM",
+  "name": "ArchBIM",
+  "kind": "app",
+  "status": "watch",
+  "tag": "archbim-0.45.1",
+  "title": "ArchBIM 0.45.1",
+  "url": "https://github.com/maercioviana/ArchBIM/releases/tag/archbim-0.45.1",
+  "date": "2027-01-02T12:52:47Z",
+  "found_at": "2027-01-02T13:41:21Z",
+  "notes": "Correção do aviso de tutorial: ele volta a cada comando, seja qual for a escolha no anterior.\n\n## Baixar\n\n- `ArchBIM-0.45.1-instalador.exe` (234 MB): instala o programa por cima da versão anterior. Não é preciso ter Python.\n- `Manual_ArchBIM.pdf`: manual ilustrado, atualizado até a 0.45.1.\n\nO instalador não tem assinatura digital, e o Windows pode mostrar um aviso. Para conferir o arquivo, rode no PowerShell `Get-FileHash .\\ArchBIM-0.45.1-instalador.exe` e compare com este SHA-256:\n\n```\n748a63f8ffa10547ebbd4bfbb2098837119c0567fbf14a9363ff48048dc3d445\n```\n\n## O que mudou desde a 0.45.0\n\n- **Aviso «Ver tutorial»:** volta a cada comando, mesmo depois de fechado, ignorado ou usado no comando anterior. O botão «Não oferecer mais» saiu do aviso, e quem tinha clicado nele volta a recebê-lo. Para desligar em todos os comandos, use Projeto › Oferecer tutorial.\n- **Comandos em sequência rápida:** o segundo comando também mostra o aviso.\n- **Tutorial fechado com uma janela do programa aberta:** continua fechado.\n\n## Novidades da 0.45\n\n- **Tutorial de cada comando:** uma janela flutuante com desenhos mostra o passo a passo e avança conforme você usa a ferramenta. Clique em «Ver tutorial» ao usar o comando, ou com o botão direito no botão.\n- **Arrastar e soltar:** arquivos do Windows na janela e itens da biblioteca no desenho.\n- **Objetos e bibliotecas do ArchiCAD** (.gsm e .lcf).\n- **Famílias do Revit** (.rfa), lidas pelo Revit 2026 ou mais novo instalado no computador.\n- **Rhino** (.3dm) e modelos do **Google Earth** (.kmz).\n- **Paredes em construção** aparecem em raio X até o fim do comando.\n\n## Antes de usar em projeto real\n\nO programa está em desenvolvimento. Paredes trapezoidais, por contorno e de perfil complexo ainda não aceitam portas e janelas. Resistência térmica, transmitância e massa são cálculos preliminares, com valores de referência. O IFC e os quantitativos de paredes compostas ainda não foram conferidos. Os objetos do ArchiCAD e as famílias do Revit entram com medidas fixas. Os formatos .3dm e .kmz foram testados só com arquivos gerados para o teste. Veja os outros [limites conhecidos](https://github.com/maercioviana/ArchBIM#limites-conhecidos).\n\n## Licença e código-fonte\n\nO ArchBIM é uma versão modificada do [IngeTrazo](https://github.com/ingelibre/ingetrazo) 0.6.6, © 2026 Marco Sumari Tellez e colaboradores. Licença GPL-3.0-or-later, sem qualquer garantia.\n\nO código-fonte do ArchBIM está neste repositório e também vai junto na instalação (`codigo-fonte.zip`). As fontes das bibliotecas incluídas:\n\n- LibreDWG 0.15 (GPL-3.0-or-later): https://github.com/LibreDWG/libredwg/releases/tag/0.15\n- Qt 6.11.3 (LGPL-3.0): https://download.qt.io/official_releases/qt/6.11/6.11.3/\n- PySide6 6.11.3 (LGPL-3.0): https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.3-src/\n- IfcOpenShell (LGPL-3.0-or-later): https://github.com/IfcOpenShell/IfcOpenShell\n\nAs licenças das demais bibliotecas ficam na pasta `licencas` da instalação.\n",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "FIRST LOOK",
+   "WATCH"
+  ],
+  "covered": false
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.92.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.92.0",
+  "title": "v1.92.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.92.0",
+  "date": "2027-01-02T09:57:39Z",
+  "found_at": "2027-01-02T13:41:21Z",
+  "notes": "### Added\n\n- In the repository only: the sources of the short npm names `archlang-mcp` and `archlang-3d`, in `short-names/`,\n  as published, with a test that holds them to those files and runs each one offline.\n- In the repository only: [tools/editor-host/delivery](https://github.com/ChanMeng666/archlang/blob/main/tools/editor-host/delivery/README.md#the-detail-of-one-door)\n  also draws a detail of one door to scale. The widths at the stop and at the handle each run between the two\n  faces they are taken from, apart from the plan's estimate. A width the records do not settle is left\n  off, with the reason. A sheet that comes back is measured, and a dimension on the wrong face is named.\n- In the repository only: [tools/quantity-review](https://github.com/ChanMeng666/archlang/blob/main/tools/quantity-review/README.md#it-was-measured-by-hand-and-now-it-is-drawn) also counts a\n  quantity once when a figure by hand is later drawn. A person confirms which figure stands in for which, every row is kept, and\n  a total with an open item is not given.\n- In the repository only: [tools/quantity-review](https://github.com/ChanMeng666/archlang/blob/main/tools/quantity-review/README.md#now-it-is-wanted-by-phase) also shares\n  measured lines out by phase or by trade as a CSV, without changing them. It names each line that is short, given twice or\n  over, and keeps a withdrawn phase in sight and out of the order.\n\n### Changed\n\n- The embed page now says what each bundler needs to put the compiler in a web page: nothing for Vite, webpack and\n  Next.js, a plugin for Rollup and two flags for esbuild.\n  [In a bundled app](https://archlang.uk/embed#in-a-bundled-app).\n- The install page names `pip install archlang`, the MCP page `npx -y archlang-mcp` and the 3D\n  page `npx -y archlang-3d`.\n- The README, both sites' footers, the MCP registry title and the descriptions of six npm packages, the VS Code\n  extension, the Gemini CLI extension and the Cursor marketplace files now say \"ArchLang by Chan Meng\" and give\n  <https://archlang.uk>. The README and the [related work page](https://archlang.uk/related-work) say that other\n  projects named ArchLang are not related.\n- In the repository only: two docs-site browser tests wait for the new page itself, not only its address, before\n  they check where it stopped and which sidebar group is open. A digest row whose plan name starts with `access`\n  keeps its comment on the line above, and a test says so, because the nightly secret scan read such a row with a\n  comment after it as a key.\n\n### Fixed\n\n- `W_DOORWAY_BLOCKED` and `describe --facts clearances` now measure a piece drawn with `polygon` on each side of the\n  wall by itself. An island with an arm 200 mm off each face of the wall was said to leave 0 mm of a doorway's\n  approach, 300 mm short. It now reads 200 mm and 100 mm short. The hint gives the distance that clears the\n  doorway, across the wall or along it: the shortest that puts the piece in no wall it is not in already, or the\n  shortest of all where each way does. It says which way, unless the piece is past one face of the wall and moves\n  straight off it. It no longer offers `archlang repair`, which never moves such a piece.\n  Within the work limit, which doorways are reported does not change, and pieces with a `size` read as before.\n- **Behaviour change.** `W_GARAGE_TOO_NARROW` now measures a garage's width between the inner\n  faces of its walls, as it already measured the depth. It used to compare the drawn size,\n  which runs to the wall centrelines, with the 2700 mm of clear width a parked car needs.\n  A garage drawn 2800 mm wide in 200 mm walls is 2600 mm clear and is now reported.\n  An existing plan can gain this warning and fail `lint --strict`.\n  `examples/hillside-villa.arch` is such a plan, and now says `expect` with the reason.\n- The GBNF grammar (`grammars/archlang.gbnf`) now accepts `expect <CODE> reason \"…\"` before an element.\n  A model held to it could not write an expected warning.\n- *",
+  "last_covered": "v1.74.1",
+  "behind": 21,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "ChanMeng666/archlang@v1.91.0",
+  "repo": "ChanMeng666/archlang",
+  "name": "ArchLang",
+  "kind": "app",
+  "status": "active",
+  "tag": "v1.91.0",
+  "title": "v1.91.0",
+  "url": "https://github.com/ChanMeng666/archlang/releases/tag/v1.91.0",
+  "date": "2027-01-02T06:08:57Z",
+  "found_at": "2027-01-02T13:41:21Z",
+  "notes": "### Added\n\n- A kitchen island can have stools along one side: `furniture island at (1200,1500) size 2400x1000 seating bottom\n  stools 3 overhang 300 clear behind 900`. An island drawn with `polygon` names the two corners of one edge,\n  `seating edge from (x,y) to (x,y)`. The size or outline you write is the finished worktop: the cabinets under it stop\n  `overhang` short of that side. The plan draws the stools and a dashed line at the cabinets, and Plan JSON and\n  `describe()` carry them (`seating` and `cabinet` on the piece). Lint and `repair` read each stool like any other piece, by its own outline.\n  `W_SEAT_SPACING` is new: it warns when each stool has less than 600 mm of the side (`seatPlaceWidthMm` in the\n  ruleset). `clear behind` asks for free floor behind the stools, which `W_FURN_CLEAR_FRONT` judges, and\n  `W_SEAT_DRAWN_TWICE` names a stool written on top of one of these. One island takes one seated side for now; a second\n  is `E_FURN_SEATING`. An island without the clause is unchanged. The outline must have no corner that turns inward.\n- A page on [what a passed check says, and what it does not](https://github.com/ChanMeng666/archlang/blob/main/docs/passed-check.md): what each family of checks looks\n  for, a numbered list of what `lint` leaves unchecked by design, what can make a pass misleading and how the\n  checks were tested. A small plan behind each limit, where one plan can show it, is run as a test.\n- Clearance and opening warnings carry the figures of their sentence as data (card AF125). `lint --json`,\n  `validate --json`, `lintReport` and the MCP `lint` and `validate` tools add a `values` key after `rule` and\n  `overprint` to 17 codes, `W_WC_SIDE_CLEARANCE`, `W_FURN_CLEARANCE` and `W_OPENING_AT_JUNCTION` among them. It holds\n  `subject` and, where the sentence states them, `measured_mm`, `limit_mm`, `residual_mm`, `overlap_mm`, `side`,\n  `other` and a `readings` list. Each number is the one the sentence prints, rounded, so a measured figure can equal\n  its limit. An element is `{ kind, id, authored }`, with `part` (`swing` or `stool`) where only\n  that part is meant. An `open between` boundary (`open-boundary`) has no `id`, and an id over 256 characters is left out\n  (`id_omitted: true`). `readings` holds at most 16; `readings_omitted` counts the rest.\n  `authored: false` marks an id the compiler assigned, which is\n  not one to edit by. Each code declares its fields in\n  `ERROR_CATALOG[code].values`, listed in [error codes](https://github.com/ChanMeng666/archlang/blob/main/docs/error-codes.md) and by `explain --json`. The messages and\n  what `lint()` returns are unchanged.\n- In the library, `diagnosticToJson(source, d, { values: diagnosticValues })` adds the same key. It is read where\n  `lint()` ran, as `rule` is, since a copy of a diagnostic has none. `codeActions` takes the same options as a fourth\n  argument. New types: `CatalogValueField`, `DiagnosticObjectJson`, `DiagnosticReadingJson`, `DiagnosticValuesJson`.\n- A Python package, [`archlang` on PyPI](https://pypi.org/project/archlang/): `pip install archlang` gives the `archlang`\n  command and a `compile()` function. Both run the npm package, so Node.js is needed too.\n- Two shorter names on npm, [`archlang-mcp`](https://www.npmjs.com/package/archlang-mcp) and\n  [`archlang-3d`](https://www.npmjs.com/package/archlang-3d). With `npx`, each starts the\n  `@chanmeng666/` package of that name.\n- New kinds of `overprint` in `lint --json`, `dim-text` and `opening-tag` (`OverprintKind`), for the two texts\n  `W_ANNOTATION_OVERLAP` now reports too. New exports for the seats: `SEATING_SIDES`, `SeatingSide`,\n  `FurnitureSeating` and `SeatingFact`.\n- In the repository only: [tools/editor-host/delivery](https://github.com/ChanMeng666/archlang/blob/main/tools/editor-host/delivery/README.md)\n  lists what is known of each door, part by part: opening, frame, leaf, hinge, handle and floor level. Each\n  figure carries its unit, method, revision and the file and line it comes ",
+  "last_covered": "v1.74.1",
+  "behind": 20,
+  "flags": [
+   "UPDATE"
+  ],
+  "covered": true
+ },
+ {
+  "id": "IPedrax/BIMCraft@v1.0.0",
+  "repo": "IPedrax/BIMCraft",
+  "name": "BIMCraft",
+  "kind": "app",
+  "status": "workshop",
+  "tag": "v1.0.0",
+  "title": "BIMCraft v1.0.0",
+  "url": "https://github.com/IPedrax/BIMCraft/releases/tag/v1.0.0",
+  "date": "2027-01-02T10:53:34Z",
+  "found_at": "2027-01-02T13:41:21Z",
+  "notes": "## What's Changed\n* Large projects: measured in the window, opened off its thread, the 3D view streamed, sharp zoom, compressed save as an option by @dansity in https://github.com/IPedrax/BIMCraft/pull/449\n* Addins, Python Player, Script to button, Agent skills by @dansity in https://github.com/IPedrax/BIMCraft/pull/172\n* A pattern based curtain wall tool by @dansity in https://github.com/IPedrax/BIMCraft/pull/258\n* Classification system and auto classification with AI agent by @dansity in https://github.com/IPedrax/BIMCraft/pull/299\n* Stairs: an advanced stair tool by @dansity in https://github.com/IPedrax/BIMCraft/pull/386\n* Groups, Grouping and Flexible groups by @dansity in https://github.com/IPedrax/BIMCraft/pull/460\n* Windows: present without the driver's vsync and pace frames to the monitor by @dansity in https://github.com/IPedrax/BIMCraft/pull/469\n* building_demand: a coefficient for each dwelling (Portugal, France, the NEC) by @ffishman in https://github.com/IPedrax/BIMCraft/pull/483\n* building_demand: a building's demand by a utility's or a country's method, as data by @ffishman in https://github.com/IPedrax/BIMCraft/pull/458\n* demand: CPFL's GED 13 to version 46.0 and Enel's GRI-0017 (the former ET 1569) to version 02 by @ffishman in https://github.com/IPedrax/BIMCraft/pull/474\n* Elements: filter by the element hosted in by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/396\n* Import CAD: a drawing with nothing in model space comes in from its paper space by @ffishman in https://github.com/IPedrax/BIMCraft/pull/398\n* Elements: filter by the room a component stands in by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/402\n* Text: a note's leader is straight, in two segments or curved by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/405\n* Site: a toposolid, its type and its top's pattern frame by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/407\n* Large IFC models: shared shapes, 3D orientation and exact extrusions (#264) by @ffishman in https://github.com/IPedrax/BIMCraft/pull/423\n* Space turns doors and windows when placing and selecting them by @dronov-dmitry in https://github.com/IPedrax/BIMCraft/pull/443\n* Derived: keep room plans and schedule tables for a model by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/446\n* IFC: a file read and written back keeps its project's, site's and building's GlobalIds by @ffishman in https://github.com/IPedrax/BIMCraft/pull/447\n* Detail lines: the cursor says which of a line's length and angle Enter takes by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/448\n* DXF: no degenerate entities, and layer names keep their letters by @ffishman in https://github.com/IPedrax/BIMCraft/pull/451\n* Drag hosted windows and wall location lines in 3D by @drsurfbum in https://github.com/IPedrax/BIMCraft/pull/455\n* Export: a PDF's Creator and Producer set or left out (`pdf.creator`, `pdf.producer`) by @shleycarter in https://github.com/IPedrax/BIMCraft/pull/466\n* Floor by pick walls: wall faces, Walls' Outline and offsets by @dronov-dmitry in https://github.com/IPedrax/BIMCraft/pull/471\n* Advanced underlay by @dansity in https://github.com/IPedrax/BIMCraft/pull/480\n* 3D: two coplanar faces of one mesh are picked apart by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/481\n* demand: other utilities' service categories as data by @ffishman in https://github.com/IPedrax/BIMCraft/pull/484\n* Snapping: a door lends its jamb ends and the middle of its opening by @harijsvucens in https://github.com/IPedrax/BIMCraft/pull/488\n* Enable drawing tools in sections and elevations by @drsurfbum in https://github.com/IPedrax/BIMCraft/pull/490\n* 3D view: Fly mode (FY), W A S D, Q and E, and the mouse by @dansity in https://github.com/IPedrax/BIMCraft/pull/491\n* Add Edit Profile for existing extrusion roofs by @drsurfbum in https://github.com/IPedrax/BIMCraft/pull/495\n* Guides: the refined look, and the references a hand marks by @harijsvuc",
+  "last_covered": null,
+  "behind": null,
+  "flags": [
+   "UPDATE",
+   "WORKSHOP"
+  ],
+  "covered": true
+ },
+ {
   "id": "maercioviana/ArchBIM@archbim-0.45.0",
   "repo": "maercioviana/ArchBIM",
   "name": "ArchBIM",
